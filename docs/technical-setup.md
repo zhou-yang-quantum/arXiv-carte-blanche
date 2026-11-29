@@ -57,6 +57,12 @@ details, background, and significance independently from the current sources.
 A dedicated editorial pass checks motivation, mechanism, targeted background,
 and significance before output. The example's subject or length is not a constraint.
 
+Version 6 narration also accepts optional English readings for exact bare
+assignments (`c=1`) and classical group labels (`SU(2)`, `SO(3)`, `U(1)`, and
+similar numeric labels). They must occur as whole tokens outside delimited math.
+The exporter uses the reading without changing the digest text. Missing source
+notation, partial-word matches, and missing delimited equations still fail validation.
+
 ```sh
 python tools/local_pipeline.py catalog YYYY-MM-DD
 python tools/local_pipeline.py paper YYYY-MM-DD ID1 ID2

@@ -14,6 +14,7 @@ import sys
 import unicodedata
 import urllib.error
 import urllib.request
+import uuid
 from zoneinfo import ZoneInfo
 
 if __package__:
@@ -521,8 +522,9 @@ def generate(day, snapshot, config):
         return prepare_generated_result(json.loads(output.read_text(encoding='utf-8')))
     pending_output = folder / 'result.pending.json'
     if pending_output.exists():
-        stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%f')
-        pending_output.replace(folder / f'result.incomplete-{stamp}.json')
+        # Windows clock ticks can coincide across fast retries; never replace
+        # an earlier interrupted result just because its timestamp is identical.
+        pending_output.replace(folder / f'result.incomplete-{uuid.uuid4().hex}.json')
     executable = find_codex()
     auth = subprocess.run([executable, '-c', 'forced_login_method="chatgpt"', 'login', 'status'],
                           capture_output=True, text=True, env=child_environment(), timeout=30)
@@ -692,8 +694,7 @@ def main():
                 raise SystemExit('Completed dates are protected')
             result = RUNTIME / 'runs' / args.date / 'result.json'
             if result.exists():
-                stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%f')
-                result.replace(result.with_name(f'result.previous-{stamp}.json'))
+                result.replace(result.with_name(f'result.previous-{uuid.uuid4().hex}.json'))
             state.setdefault('days', {}).pop(args.date, None)
             state.pop('pause_until', None)
             save_state(state)

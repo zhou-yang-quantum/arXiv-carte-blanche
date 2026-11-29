@@ -506,7 +506,9 @@ class StyleExampleTests(unittest.TestCase):
                 raise subprocess.TimeoutExpired(command, 1)
             return subprocess.CompletedProcess(command, current if isinstance(current, int) else 0)
         with patch.object(pipeline, 'find_codex', return_value='codex'), \
-             patch.object(pipeline.subprocess, 'run', side_effect=run):
+             patch.object(pipeline.subprocess, 'run', side_effect=run), \
+             patch.object(pipeline, 'datetime', wraps=datetime) as clock:
+            clock.now.return_value = datetime(2026, 10, 19, 12, tzinfo=timezone.utc)
             for _ in range(3):
                 with self.assertRaises((RuntimeError, subprocess.TimeoutExpired)):
                     pipeline.generate('2026-10-19', snapshot(day='2026-10-19'), config)

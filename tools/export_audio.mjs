@@ -14,7 +14,7 @@ function normalizeSpeech(text) {
     .replace(/\[\[/g, '[ [').replace(/\]\]/g, '] ]');
 }
 function speechPattern(substitutions) {
-  const bare = [...substitutions.keys()].filter(key => /^[A-Za-z][A-Za-z0-9_]*\s*=\s*-?\d+(?:\.\d+)?$/.test(key))
+  const bare = [...substitutions.keys()].filter(key => /^(?:[A-Za-z][A-Za-z0-9_]*\s*=\s*-?\d+(?:\.\d+)?|(?:SU|SO|Sp|U|O|USp|PSU)\([1-9]\d*\))$/.test(key))
     .sort((a, b) => b.length - a.length).map(key => key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
   return new RegExp(reading.mathPattern.source + (bare.length ? '|(?<![\\p{L}\\p{N}_\\\\])(?:' + bare.join('|') + ')(?![\\p{L}\\p{N}_]|\\.[0-9])' : ''), 'gu');
 }

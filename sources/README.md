@@ -14,6 +14,12 @@ candidate catalogs used in the first trials, including a few old cross-lists.
 All papers selected in those trials were newly announced on the respective day.
 Existing snapshots are never refreshed to newer paper versions.
 
+Version 4 schedule snapshots explicitly record a verified day without an
+announcement, supported by an official arXiv notice or holiday schedule. For
+example, the omitted Thanksgiving evening announcement on November 26, 2026
+means there is no November 27 morning batch; the delayed papers belong to the
+November 30 batch. An empty or missing feed alone is never sufficient evidence.
+
 Daily capture uses official arXiv Atom feeds, combining the configured categories
 into a request and splitting feeds that reach their documented 2000-entry limit.
 Version 3 snapshots use each entry's announcement date and explicit `new` label

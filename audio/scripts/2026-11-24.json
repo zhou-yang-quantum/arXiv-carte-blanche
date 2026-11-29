@@ -1,0 +1,168 @@
+{
+  "version": 6,
+  "date": "2026-11-24",
+  "source_hash": "bbb5acfde4b8c84def3a68e88db3a18d9b13aa1de3d1d3fb9a95dbb5e0bd2bc4",
+  "pronunciations": [
+    {
+      "latex": "$$C(t)=\\frac{1}{2D}\\sum_\\mu R_\\mu^2.$$",
+      "spoken": "C of T [p] equals [p] one divided by two D [p] times the sum over mu of R sub mu squared"
+    },
+    {
+      "latex": "$$\\partial_I A=G_{IJ}B^J.$$",
+      "spoken": "partial sub I of A [p] equals [p] G sub I J times B superscript J"
+    },
+    {
+      "latex": "$$d_\\sigma=2^{Q/2},\\qquad \\dim\\mathcal{H}_{\\rm def}=2^{(n-1)Q}.$$",
+      "spoken": "D sub sigma [p] equals [p] two to the power Q divided by two [p] and the dimension of H sub def [p] equals [p] two to the power (N minus one) times Q"
+    },
+    {
+      "latex": "$1/\\delta$",
+      "spoken": "one divided by delta"
+    },
+    {
+      "latex": "$1/\\delta^2$",
+      "spoken": "one divided by delta squared"
+    },
+    {
+      "latex": "$2^k$",
+      "spoken": "two to the K"
+    },
+    {
+      "latex": "$A$",
+      "spoken": "A"
+    },
+    {
+      "latex": "$A_t=[O_i(t),O_j]$",
+      "spoken": "A sub T [p] equals [p] the commutator of O sub I of T and O sub J"
+    },
+    {
+      "latex": "$B$",
+      "spoken": "B"
+    },
+    {
+      "latex": "$B^I$",
+      "spoken": "B superscript I"
+    },
+    {
+      "latex": "$C$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$D$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$E\\ll g^2m_W$",
+      "spoken": "E [p] much less than [p] G squared times M sub W"
+    },
+    {
+      "latex": "$M(A:B)=S_R(A:B)-I(A:B)$",
+      "spoken": "M of A and B [p] equals [p] S sub R of A and B [p] minus [p] the mutual information between A and B"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$O(N)$",
+      "spoken": "order N"
+    },
+    {
+      "latex": "$O(\\log N)$",
+      "spoken": "order log N"
+    },
+    {
+      "latex": "$Q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$R$",
+      "spoken": "R"
+    },
+    {
+      "latex": "$R_\\mu=\\langle[W_\\mu,A_t]\\rangle_\\psi$",
+      "spoken": "R sub mu [p] equals [p] the expectation in psi of the commutator of W sub mu and A sub T"
+    },
+    {
+      "latex": "$\\beta$",
+      "spoken": "beta"
+    },
+    {
+      "latex": "$\\delta$",
+      "spoken": "delta"
+    },
+    {
+      "latex": "$\\lceil r/2\\rceil$",
+      "spoken": "the ceiling of R divided by two"
+    },
+    {
+      "latex": "$\\mathrm{poly}(n,\\beta,\\log(1/\\delta))$",
+      "spoken": "a polynomial in N [p] beta [p] and log of one divided by delta"
+    },
+    {
+      "latex": "$\\phi^3$",
+      "spoken": "phi cubed"
+    },
+    {
+      "latex": "$\\widetilde{F}$",
+      "spoken": "F tilde"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$d-1$",
+      "spoken": "D minus one"
+    },
+    {
+      "latex": "$e^{-8\\pi^2/g^2}$",
+      "spoken": "E to the power negative eight pi squared divided by G squared"
+    },
+    {
+      "latex": "$g$",
+      "spoken": "G"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$k+1$",
+      "spoken": "K plus one"
+    },
+    {
+      "latex": "$k\\geq2$",
+      "spoken": "K [p] greater than or equal to two"
+    },
+    {
+      "latex": "$m_W$",
+      "spoken": "M sub W"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$p$",
+      "spoken": "P"
+    },
+    {
+      "latex": "$q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$r$",
+      "spoken": "R"
+    },
+    {
+      "latex": "$r-1$",
+      "spoken": "R minus one"
+    },
+    {
+      "latex": "SU(2)",
+      "spoken": "S U two"
+    }
+  ],
+  "phrase_groups": []
+}

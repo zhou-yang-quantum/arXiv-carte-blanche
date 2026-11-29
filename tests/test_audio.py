@@ -288,6 +288,40 @@ class AudioTests(unittest.TestCase):
             self.audio['speech_script_hash'] = audio_script_hash(script)
             self.assertIn(self.day['date'], self.read(self.audio)['days'])
 
+    @unittest.skipUnless(shutil.which('node'), 'Speech export requires Node.js')
+    def test_bare_group_reading_preserves_prose_and_whole_token_boundaries(self):
+        self.day['papers'][0]['title'] = 'Sourced SU(2) instantons'
+        self.day['papers'][0]['summary'] = 'Compare PSU(2), SU(20), SU(2)X, αSU(2), and SU(2).'
+        before = json.loads(json.dumps(self.day))
+        script = make_script(self.day, [{'latex': 'SU(2)', 'spoken': 'S U two'}])
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            source = folder / 'days.json'
+            source.write_text(json.dumps([self.day]), encoding='utf-8')
+            (folder / (self.day['date'] + '.json')).write_text(json.dumps(script), encoding='utf-8')
+            subprocess.run(['node', str(ROOT / 'tools/export_audio.mjs'), str(source), str(folder / 'text'), str(folder)],
+                           check=True, capture_output=True, timeout=60)
+            exported = json.loads((folder / 'text' / (self.day['date'] + '.json')).read_text(encoding='utf-8'))
+            heading = next(x for x in exported['items'][0]['sections'] if x['name'] == 'heading')
+            self.assertEqual(heading['text'], 'Sourced S U two instantons')
+            self.assertIn('Compare PSU(2), SU(20), SU(2)X, αSU(2), and S U two.', exported['text'])
+        self.assertEqual(self.day, before)
+
+    def test_group_readings_require_exact_source_outside_delimited_math(self):
+        self.day['papers'][0]['title'] = 'An SU(2) theory'
+        # Optional readings do not invalidate existing scripts without them.
+        make_script(self.day, [])
+        for expression in ('SU(3)', 'su(2)', 'X(2)', 'SU(2)X'):
+            with self.subTest(expression=expression), self.assertRaises(ValueError):
+                make_script(self.day, [{'latex': expression, 'spoken': 'a reading'}])
+        for label in ('SO(3)', 'Sp(4)', 'U(1)', 'O(2)', 'USp(4)', 'PSU(3)'):
+            self.day['papers'][0]['title'] = label + ' theory'
+            make_script(self.day, [{'latex': label, 'spoken': 'a group'}])
+        self.day['papers'][0]['title'] = 'An $SU(2)$ theory'
+        with self.assertRaises(ValueError):
+            make_script(self.day, [{'latex': 'SU(2)', 'spoken': 'S U two'}])
+        make_script(self.day, [{'latex': '$SU(2)$', 'spoken': 'S U two'}])
+
     def test_math_rhythm_rejects_invalid_or_legacy_controls(self):
         self.day['papers'][0]['summary'] = 'The result is $x$.'
         invalid = ['[pause] x', '[p]', '()', '(J (plus one))', '(J plus one',

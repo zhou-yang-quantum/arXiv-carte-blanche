@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-27",
+  "version": 4,
+  "metadata_version": "schedule",
+  "source_format": "arxiv-announcement-schedule",
+  "no_announcements": true,
+  "listing_sources": [
+    "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/"
+  ],
+  "papers": [],
+  "excluded_papers": [],
+  "schedule_evidence": {
+    "url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+    "confirmation_url": "https://info.arxiv.org/help/availability.html",
+    "checked_at": "2026-11-29T16:56:08.908781+00:00",
+    "notice": "arXiv deferred its Thanksgiving evening announcement on November 26, 2026. Submissions accepted from November 25 at 14:00 ET through November 27 before 14:00 ET are scheduled to be announced on November 29 at 20:00 ET.",
+    "explanation": "The omitted November 26 evening announcement produces no November 27 morning feed batch. The deferred papers belong to the November 30 morning batch, not November 27."
+  }
+}
