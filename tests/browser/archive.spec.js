@@ -39,6 +39,47 @@ test('dated digest, readable math, and complete paper sections', async ({ page }
   expect(errors).toEqual([]);
 });
 
+test('new and older cards link to PDFs beside their arXiv numbers in both views', async ({ page }) => {
+  await page.route('**/data/archive.json', async (route) => {
+    const { response, data } = await archiveFixture(route);
+    const old = data.days[0];
+    const { background, why, ...paper } = old.papers[0];
+    data.days.unshift({ ...old, date: '2026-11-30', title: 'arXiv-2026-11-30', papers: [
+      { ...paper, summary: 'One concise paragraph.', abstract: 'Full original abstract. <literal text>' },
+    ] });
+    await route.fulfill({ response, json: data });
+  });
+  await page.goto('/');
+  const card = page.locator('.paper-card').first();
+  await expect(card.locator('.paper-abstract')).toHaveText('Full original abstract. <literal text>');
+  await expect(card.locator('.paper-background, .paper-why')).toHaveCount(0);
+  const pdf = card.getByRole('link', { name: `arXiv:${originalDigest.papers[0].id}`, exact: true });
+  await expect(pdf).toHaveCount(1);
+  await expect(card.locator('.authors .arxiv-number')).toBeVisible();
+  await expect(card.locator('.paper-pdf, .paper-links')).toHaveCount(0);
+  await expect(card.getByRole('link', { name: 'arXiv', exact: true })).toHaveCount(0);
+  for (const width of [1440, 390, 320]) {
+    await page.setViewportSize({ width, height: 900 });
+    const summary = await card.locator('.paper-summary').boundingBox();
+    const abstract = await card.locator('.paper-abstract').boundingBox();
+    expect(summary.x).toBeCloseTo(abstract.x);
+    expect(summary.width).toBeCloseTo(abstract.width);
+  }
+  await page.getByRole('button', { name: 'Compact view' }).click();
+  await expect(card.locator('.paper-summary')).toBeVisible();
+  await expect(card.locator('.paper-abstract')).toBeHidden();
+  await expect(pdf).toBeVisible();
+  await expect(pdf).toHaveAttribute('href', `https://arxiv.org/pdf/${originalDigest.papers[0].id}`);
+  await page.goto('/#date=2026-10-06');
+  await page.getByRole('button', { name: 'Reading view' }).click();
+  await expect(card.locator('.paper-background')).toBeVisible();
+  await expect(card.locator('.paper-why')).toBeVisible();
+  await expect(card.locator('.authors .arxiv-number')).toBeVisible();
+  await page.getByRole('button', { name: 'Compact view' }).click();
+  await expect(card.locator('.paper-summary')).toBeHidden();
+  await expect(pdf).toBeVisible();
+});
+
 test('hiding the archive centers reading and remembers the choice across reloads', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto('/');

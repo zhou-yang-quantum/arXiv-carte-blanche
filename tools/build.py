@@ -1,4 +1,5 @@
 """Validate the digest archive and assemble the static GitHub Pages site."""
+import argparse
 import json
 import shutil
 from pathlib import Path
@@ -20,7 +21,8 @@ TOPICS = ["Quantum field theory", "Non-equilibrium", "Quantum error correction",
 
 def audio_source_hash(day):
     source = {key: day.get(key, '') for key in ('date', 'title', 'overview', 'notes')}
-    source['papers'] = [{key: paper.get(key, '') for key in ('rank', 'id', 'title', 'authors', 'summary', 'background', 'why')} for paper in day['papers']]
+    source['papers'] = [{key: paper.get(key, '') for key in ('rank', 'id', 'title', 'authors', 'summary',
+                         *(('abstract',) if 'abstract' in paper else ('background', 'why')))} for paper in day['papers']]
     return hashlib.sha256(json.dumps(source, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
 
@@ -62,12 +64,16 @@ def load_audio_index(days, path):
     return {'version': 1, 'days': allowed}
 
 
-def load_archive(folder, incoming_folder=None):
+def load_archive(folder, incoming_folder=None, preview_digest=None):
     entries = [(filename, json.loads(filename.read_text(encoding="utf-8")))
                for filename in folder.glob("*.json")]
     if incoming_folder is not None:
         entries.extend((filename, parse_digest(filename.read_text(encoding="utf-8-sig")))
                        for filename in incoming_folder.glob("*.md") if filename.name != "README.md")
+    if preview_digest is not None:
+        preview = parse_digest(preview_digest.read_text(encoding="utf-8-sig"))
+        entries = [(filename, day) for filename, day in entries if day['date'] != preview['date']]
+        entries.append((preview_digest, preview))
     by_date = {}
     for filename, day in entries:
         date = day["date"]
@@ -90,8 +96,9 @@ def load_archive(folder, incoming_folder=None):
                 raise ValueError(f"{date}: invalid arXiv ID")
             if paper["url"] != f"https://arxiv.org/abs/{paper['id']}":
                 raise ValueError(f"{date}: unexpected paper URL")
-            for section in ("title", "summary", "background", "why"):
-                if not isinstance(paper[section], str) or not paper[section].strip():
+            sections = ('abstract',) if 'abstract' in paper else ('background', 'why')
+            for section in ('title', 'summary', *sections):
+                if not isinstance(paper.get(section), str) or not paper[section].strip():
                     raise ValueError(f"{date}: missing {section}")
             if any(t not in TOPICS for t in paper["topics"]):
                 raise ValueError(f"{date}: unrecognized topic")
@@ -111,7 +118,12 @@ def load_archive(folder, incoming_folder=None):
 
 
 def main():
-    days = load_archive(ROOT / "content" / "digests", ROOT / "incoming")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--preview-digest', type=Path, help='Preview a local Markdown digest in place of the archived date')
+    parser.add_argument('--output', type=Path, default=DIST)
+    args = parser.parse_args()
+    dist = args.output
+    days = load_archive(ROOT / "content" / "digests", ROOT / "incoming", args.preview_digest)
     # Validate dependencies before touching a previous build.
     vendors = {
         "marked.umd.js": ROOT / "node_modules/marked/lib/marked.umd.js",
@@ -120,31 +132,31 @@ def main():
     for source in vendors.values():
         if not source.exists():
             raise SystemExit(f"Missing {source.name}; run npm ci first")
-    DIST.mkdir(exist_ok=True)
+    dist.mkdir(parents=True, exist_ok=True)
     for source in (ROOT / "site").iterdir():
         if source.is_file():
-            shutil.copy2(source, DIST / source.name)
-    vendor = DIST / "vendor"
+            shutil.copy2(source, dist / source.name)
+    vendor = dist / "vendor"
     vendor.mkdir(exist_ok=True)
     shutil.copy2(vendors["marked.umd.js"], vendor / "marked.umd.js")
     shutil.copytree(vendors["katex"], vendor / "katex", dirs_exist_ok=True)
     for package in ("marked", "katex"):
         license_name = "LICENSE.md" if package == "marked" else "LICENSE"
         shutil.copy2(ROOT / "node_modules" / package / license_name, vendor / f"{package}-LICENSE.txt")
-    (DIST / "data").mkdir(exist_ok=True)
-    (DIST / "data/archive.json").write_text(json.dumps({"topics": TOPICS, "days": days}, ensure_ascii=False) + "\n", encoding="utf-8")
-    (DIST / "data/preferences.json").write_text((ROOT / "preferences.json").read_text(encoding="utf-8"), encoding="utf-8")
-    audio_folder = DIST / 'data/audio'
+    (dist / "data").mkdir(exist_ok=True)
+    (dist / "data/archive.json").write_text(json.dumps({"topics": TOPICS, "days": days}, ensure_ascii=False) + "\n", encoding="utf-8")
+    (dist / "data/preferences.json").write_text((ROOT / "preferences.json").read_text(encoding="utf-8"), encoding="utf-8")
+    audio_folder = dist / 'data/audio'
     audio_folder.mkdir(exist_ok=True)
     (audio_folder / 'index.json').write_text(json.dumps(load_audio_index(days, ROOT / 'audio/index.json'), ensure_ascii=False) + '\n', encoding='utf-8')
-    (DIST / ".nojekyll").write_text("", encoding="utf-8")
+    (dist / ".nojekyll").write_text("", encoding="utf-8")
     # Include reusable source digests for voice reading and portable export.
-    exported = DIST / "data/digests"
+    exported = dist / "data/digests"
     exported.mkdir(exist_ok=True)
     for day in days:
         (exported / f"{day['date']}.json").write_text(
             json.dumps(day, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Built {len(days)} day(s), {sum(len(d['papers']) for d in days)} selections in dist/")
+    print(f"Built {len(days)} day(s), {sum(len(d['papers']) for d in days)} selections in {dist}")
 
 
 if __name__ == "__main__":

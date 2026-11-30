@@ -60,24 +60,36 @@ def parse_digest(text):
         priority = re.search(r"^\*\*Priority:\s*(.*?)\*\*[ \t]*$", chunk, re.M)
         background = re.search(r"\*\*Background[.:]?\*\*", chunk)
         why = re.search(r"\*\*Why it matters(?: for you)?[.?:]?\*\*", chunk)
-        if not all((title, metadata, arxiv, background, why)):
-            raise ValueError(f"Item {header.group(2)} is missing a title, arXiv metadata, background, or relevance section")
-        if not (title.end() < metadata.start() < metadata.end() < background.start() < why.start()):
-            raise ValueError("Summary, background, and relevance must appear in that order")
-        if priority and not (metadata.end() <= priority.start() < priority.end() < background.start()):
-            raise ValueError("Legacy priority line must precede the summary")
+        summary_label = re.search(r"^\*\*Summary[.:]?\*\*(?=\s|$)", chunk, re.M)
+        abstract_label = re.search(r"^\*\*Abstract[.:]?\*\*(?=\s|$)", chunk, re.M)
+        if not all((title, metadata, arxiv)) or title.end() >= metadata.start():
+            raise ValueError(f"Item {header.group(2)} needs a title followed by arXiv metadata")
         authors = re.sub(r"\s*[—–-]?\s*arXiv:.*", "", metadata.group(1), flags=re.I).strip()
-        summary = clean(chunk[priority.end() if priority else metadata.end():background.start()])
-        relevance = clean(chunk[why.end():])
-        relevance = re.sub(r"\n*\[arXiv[^\]]*\]\(https://arxiv.org/abs/[^)]+\)\s*$", "", relevance).strip()
+        if abstract_label or (summary_label and not (background and why)):
+            if not (summary_label and abstract_label and metadata.end() <= summary_label.start() < abstract_label.start()):
+                raise ValueError("New items must have Summary followed by Abstract")
+            summary = clean(chunk[summary_label.end():abstract_label.start()])
+            if re.search(r"\n\s*\n", summary):
+                raise ValueError("Summary must be one paragraph")
+            abstract = chunk[abstract_label.end():].strip()
+            abstract = re.sub(r"\n+\[arXiv[^\]]*\]\(https://arxiv.org/abs/[^)]+\)\s*$", "", abstract).strip()
+            sections = {"abstract": abstract}
+        else:
+            if not (background and why and metadata.end() < background.start() < why.start()):
+                raise ValueError("Summary, background, and relevance must appear in that order")
+            if priority and not (metadata.end() <= priority.start() < priority.end() < background.start()):
+                raise ValueError("Legacy priority line must precede the summary")
+            summary = clean(chunk[priority.end() if priority else metadata.end():background.start()])
+            relevance = clean(chunk[why.end():])
+            relevance = re.sub(r"\n*\[arXiv[^\]]*\]\(https://arxiv.org/abs/[^)]+\)\s*$", "", relevance).strip()
+            sections = {"background": clean(chunk[background.end():why.start()]), "why": relevance}
         tags = [tag for tag, pattern in TOPICS.items() if re.search(pattern, title.group(1) + " " + summary, re.I)]
         paper = {
             "rank": int(header.group(2)), "id": arxiv.group(1), "title": title.group(1),
             "authors": authors, "topics": tags,
-            "summary": summary, "background": clean(chunk[background.end():why.start()]),
-            "why": relevance, "url": f"https://arxiv.org/abs/{arxiv.group(1)}",
+            "summary": summary, **sections, "url": f"https://arxiv.org/abs/{arxiv.group(1)}",
         }
-        if not all(paper[key] for key in ("summary", "background", "why")):
+        if not summary or not all(sections.values()):
             raise ValueError(f"Item {header.group(2)} has an empty explanatory section")
         if priority:
             paper["priority"] = priority.group(1)

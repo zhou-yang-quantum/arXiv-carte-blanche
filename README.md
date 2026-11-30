@@ -10,8 +10,8 @@ I started this project because I wanted to listen to arXiv papers during my comm
 
 ## Le menu
 
-- **A daily digest to your taste.** AI selects and ranks 1–15 newly announced papers, explaining the main result, motivation, background, and why each paper matters. Both the selection and the depth of explanation are catered to the researcher's interests and knowledge.
-- **Audio for the commute.** Accompanying recordings include experimental maths pronunciations: equations are given spoken English readings, with pauses and phrasing to help them make sense by ear. Listen by paper or play the day's menu, with playback speed controls and downloadable MP3s.
+- **A daily digest to your taste.** Up to five papers cover quantum simulation of field theory, followed by ten picks from other areas plus any unused slots. Each item has a concise summary of the method, findings, and significance, followed by the full original abstract.
+- **Audio for the commute.** Recordings from November 30, 2026 onward read each paper’s title, summary, and full abstract. Equations are given spoken English readings. Listen by paper or play the day's menu, with playback speed controls and downloadable MP3s.
 - **Save something for later.** Bookmark papers from the page or audio player, and sync your saved papers across devices through your own Dropbox account.
 
 *Bon appétit!*
@@ -21,8 +21,8 @@ The published menu reflects my own knowledge and interests in theoretical physic
 ## What it does
 
 - Browse a monthly calendar with available digests highlighted, jump to a month or year, and filter by topic.
-- Read summaries with equations and links to the original arXiv papers.
-- Hide the archive sidebar, switch to compact view, or expand individual paper details.
+- Click the arXiv number under a title to open the paper’s PDF.
+- Hide the archive sidebar or switch views. For new digests, compact view shows the summary and reading view adds the abstract.
 - Switch between light and dark reading modes.
 - Ask GPT about any paper: open ChatGPT with only the arXiv abstract link to identify the paper and instructions to study the abstract and HTML or PDF full text before confirming readiness or answering questions. Answers should cite the paper. If the sources are inaccessible, the prompt asks for an upload or the missing text. You may need to sign in and press Send in ChatGPT.
 
@@ -74,13 +74,13 @@ The minimum changes for a personalized digest are:
 | [preferences.json](preferences.json) | Match the interests and criteria shown on the website to your prompt. This file does not control generation. |
 | [local-pipeline.json](local-pipeline.json) | Set the arXiv `categories` to scan. For automation, also choose your `start_date`, timezone, time, model, and effort. |
 
-For example, replace the prompt's topic paragraph with your preferred fields and ask for explanations at your own level. Assess and rank all qualifying papers, include all when fifteen or fewer qualify, and otherwise select the top fifteen. There is no minimum quota or preferred count. From November 20, 2026 onward, validation accepts nonempty digests of up to fifteen papers; earlier archived dates retain their twenty-paper limit. Edits affect future digests, so existing entries remain as examples until you replace them deliberately.
+For example, replace the prompt's topic paragraph with your preferred fields and ask for explanations at your own level. Rank the full batch before choosing the reserved QFT simulation picks and the broader selections. Digests dated November 20, 2026 or later can contain up to fifteen papers, and earlier dates can contain up to twenty.
 
 To host your own copy, enable Actions in your fork and select **Settings → Pages → Source → GitHub Actions**. Push to `main` to publish. Update the repository link in `site/index.html` and this README's website link. The [technical setup guide](docs/technical-setup.md#fork-specific-settings) lists the additional repository URLs to change before enabling automatic publishing or audio.
 
 For interests outside the current physics topics, the same guide explains how to adjust the topic filters.
 
-Future digests use motivation-first summaries, paper-specific background explanations calibrated to the profile, and a reasoned assessment of scientific significance in **Why it matters?** Update the prompt or profile to carry reading feedback into later runs.
+Update the prompt or profile to carry feedback about selection and summary depth into later runs.
 
 ## Add digests
 
@@ -97,10 +97,8 @@ See **[Technical setup and agent reference](docs/technical-setup.md)** for the r
   - [ ] Paginate with 10 papers per page.
   - [ ] Display papers without numbering.
 - [ ] Use a dedicated maths and physics speech engine, or develop a standalone engine for this purpose.
-- [ ] show arxiv and pdf link in compact view
 - [ ] return to top of page button when browsing down
 - [ ] add a button in the audio player to go to the corresponding text
-- [ ] Current digest might feel a little verbose, should I make it more compact and also display arxiv abstract directly, with also the audio for the arxiv abstract? 
 
 ## Credits
 

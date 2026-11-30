@@ -107,7 +107,7 @@ def cached_release(tag):
     manifest = json.loads(command(['gh', 'api', f'repos/{REPOSITORY}/releases/assets/{asset["id"]}', '-H', 'Accept: application/octet-stream']))
     manifest = canonical_audio_manifest(manifest)
     required = {'day.mp3'} | {f'item-{item["rank"]:02}.mp3' for item in manifest['items']}
-    if manifest.get('version') in (2, 3, 4, 5, 6):
+    if manifest.get('version') in (2, 3, 4, 5, 6, 7):
         required.add('speech.txt')
     if not required <= names:
         return None
@@ -190,10 +190,16 @@ def render(prepared, tag, voice):
     for item in prepared['items']:
         name = f'item-{item["rank"]:02}'
         sections = item['sections']
-        expected = ['heading', 'authors', 'summary', 'background', 'why'] if prepared['version'] >= 3 else ['heading', 'summary', 'background', 'why']
-        if prepared['version'] >= 4:
-            expected.insert(0, 'item')
-        if [section['name'] for section in sections] != expected:
+        version = prepared['version']
+        if version == 7:
+            allowed = [['heading', 'summary', 'abstract']]
+        else:
+            expected = ['heading', 'authors', 'summary'] if version >= 3 else ['heading', 'summary']
+            if version >= 4:
+                expected.insert(0, 'item')
+            allowed = [expected + ['background', 'why'], expected + ['abstract']]
+        names = [section['name'] for section in sections]
+        if names not in allowed:
             raise ValueError('Speech sections are missing or out of order')
         section_paths = []
         for section in sections:

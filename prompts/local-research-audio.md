@@ -1,8 +1,11 @@
 # Audio annotation instructions
 
+Each recording reads the paper's title, summary, and full abstract. The reader
+omits the item number, author names, and arXiv number.
+
 Also return math_pronunciations as a list: one object with latex and spoken fields for each
-distinct math expression in the item titles, summaries, backgrounds, and relevance
-sections. latex must copy the exact expression including its delimiters and any
+distinct math expression in the item titles, summaries, and abstracts.
+latex must copy the exact expression including its delimiters and any
 sentence punctuation inside them: for $$x^2.$$ copy $$x^2.$$, including the period.
 Copy from the final digest after editing, not an earlier draft. spoken
 must be a faithful, natural English reading of that exact expression, as a
@@ -57,7 +60,7 @@ Apart from [p] and these grouping parentheses, spoken must remain plain English,
 without TeX, SSML, or other markup.
 
 Also return phrase_groups, a list of groups for technical terminology in the
-titles, summaries, backgrounds, and relevance sections. Each entry is a list
+titles, summaries, and abstracts. Each entry is a list
 of one or more exact source-text parts. Joining its parts with one space must
 reproduce a contiguous phrase from the digest exactly, including any Markdown
 or math delimiters. One part means speak the whole phrase as one continuous

@@ -1,9 +1,9 @@
 {
-  "prioritize": ["Quantum field theory", "Non-equilibrium physics", "Quantum error correction", "Quantum simulation", "Quantum algorithms", "Exactly solvable models"],
-  "exclude": ["Materials", "Quantum chemistry", "Bilayer graphene", "TMDs", "High-temperature superconductivity", "Most experiments unless they demonstrate an important theoretical principle", "Overly mathematical string theory", "Overly computer-science-heavy quantum algorithms"],
-  "principles": ["Broaden beyond topics closely related to my own publications", "Rank by conceptual interest and personal relevance", "Explain unfamiliar concepts with brief background and motivation"],
-  "selection": {"maximum_count": 15, "count_policy": "From November 20, 2026 onward, rank all qualifying papers from the complete batch; include all if fifteen or fewer qualify, otherwise select the top fifteen", "additional_papers": "No minimum quota or preferred count; fewer than ten is acceptable; do not pad or add redundant contributions"},
-  "format": "Clean numerical ranking and daily overview; summary, background, and why it matters for each selected paper, up to fifteen, without priority verdicts",
+  "prioritize": ["Quantum simulation of quantum field theory", "Quantum field theory", "Non-equilibrium physics", "Quantum error correction", "Quantum simulation", "Quantum algorithms", "Exactly solvable models"],
+  "exclude": ["Materials", "Quantum chemistry", "Bilayer graphene", "TMDs", "High-temperature superconductivity", "Overly mathematical string theory", "Overly computer-science-heavy quantum algorithms"],
+  "principles": ["Reserve up to five places for quantum simulation of field theory, including theory, experiments, and tensor networks", "Choose ten papers from other areas and give that group any unused reserved places", "Rank by conceptual interest, then provide a concise summary and the original abstract"],
+  "selection": {"maximum_count": 15, "count_policy": "Up to five QFT simulation papers followed by ten other papers plus any unused QFT simulation slots", "additional_papers": "Include fewer when there are fewer qualifying papers"},
+  "format": "A one-paragraph summary of the method, findings, and significance, followed by the complete original abstract",
   "date_title": "arXiv-YYYY-MM-DD",
   "item_label": "arXiv-YYYY-MM-DD — Item N"
 }

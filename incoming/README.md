@@ -7,13 +7,14 @@ Create one UTF-8 Markdown file here for each daily selection:
 Start with `# arXiv-YYYY-MM-DD` and a brief daily overview, followed by 1–15 consecutively ranked item headings:
 `## arXiv-YYYY-MM-DD — Item N`.
 
-Each item must include a `###` paper title, authors and `arXiv:YYMM.NNNNN`,
-summary paragraphs, `**Background.**`, and
-`**Why it matters?**`. The older `**Why it matters for you:**` heading remains accepted for existing digests.
+Each new item starts with a `###` paper title, authors and `arXiv:YYMM.NNNNN`,
+followed by `**Summary.**` and `**Abstract.**`. Write one concise summary
+paragraph, then copy the complete abstract from the dated source snapshot.
+The archive still accepts existing items with Background and Why it matters? sections.
 
-From November 20, 2026 onward, rank the complete batch and keep at most fifteen
-qualifying papers. Include fewer when fewer qualify; do not pad the list.
-Earlier archived dates retain their original limit of twenty. Do not include priority verdicts such as “must read” or
+Rank the complete batch, selecting up to five papers on QFT simulation and ten
+from other areas, plus any unfilled QFT simulation slots. Include fewer when
+fewer qualify. Do not include priority verdicts such as “must read” or
 “high.” Legacy digests containing priority lines remain supported.
 
 The existing GitHub Pages workflow automatically parses, validates, and publishes

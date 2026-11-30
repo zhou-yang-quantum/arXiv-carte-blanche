@@ -97,9 +97,9 @@ remain allowed. These are delivery controls, not limits on scientific study or p
 
 Its current editorial rules prioritize quantum field theory, non-equilibrium physics, quantum error correction, quantum simulation, quantum algorithms, and exactly solvable models. They exclude materials, quantum chemistry, bilayer graphene, TMDs, high-temperature superconductivity, most experiments, overly mathematical string theory, and overly computer-science-heavy algorithms. Change these paragraphs and the assumed background to match the intended reader, and mirror the public criteria in `preferences.json`.
 
-The prompt also instructs each fresh generator to read [prompts/researcher-profile.md](../prompts/researcher-profile.md). Keep durable interests and knowledge calibration there; confirmed reader feedback takes precedence over publication-based inferences. Summaries begin with motivation and the existing obstacle before explaining the mechanism and results. Background fills paper-specific conceptual gaps, and **Why it matters?** assesses scientific significance, potential impact, and connections to durable interests. Save lasting reading feedback in the prompt or profile; the generator does not inherit previous conversations or refresh the profile from the web on every run.
+The prompt also instructs each fresh generator to read [prompts/researcher-profile.md](../prompts/researcher-profile.md). Keep durable interests and knowledge calibration there. New digests give each paper one concise summary paragraph covering its method, findings, and significance, followed by the complete stored abstract. Save lasting reading feedback in the prompt or profile.
 
-The model screens the catalog, reads saved announcement abstracts for plausible candidates, and consults original arXiv sources as needed. It uses the frozen source version recorded in the metadata: `source_v1` for legacy snapshots or `versioned_url` for Atom snapshots. The generator assesses the complete batch and ranks all qualifying papers. From **November 20, 2026 onward**, it includes all when fifteen or fewer qualify; otherwise it selects the top fifteen. Earlier dates retain their twenty-paper limit. There is no minimum quota or preferred count, and fewer than ten is acceptable. It must not stop screening when ten or fifteen candidates have been found or pad the selection with weak or redundant contributions. The controller supplies the exact date-specific limit at startup. The generator's saved `reason` explains its selection size. Only distinct IDs from that date's verified first-announcement batch are eligible. Historical catch-up uses the historical batch. Replacement announcements and old papers newly cross-listed on the date are excluded; a new announcement may already be v2. Explanations include summary, background/motivation, and personal relevance, with numerical ranking and no priority verdicts.
+The model screens the entire catalog and studies selected papers in the recorded source version (`source_v1` or `versioned_url`). It reserves up to five slots for quantum simulation of QFT, followed by ten other picks plus any unused reserved slots. Selection includes theory, experiments, tensor networks, and other quantum information methods related to simulating QFT. Only distinct IDs from the verified first-announcement batch are eligible. Historical catch-up uses the historical batch. Replacement announcements and old papers newly cross-listed on the date are excluded. The controller verifies that the abstract matches the dated source snapshot exactly.
 
 The controller requests `status` (`ready` or `insufficient`), `reason`, `markdown`, `math_pronunciations`, and `phrase_groups`. The pronunciation list provides an exact English reading for each distinct item equation; phrase groups mark source-exact terminology and optional pauses between meaningful parts. Both come from the same research run without duplicating the prose or making another model call. An insufficient selection becomes `needs-review` rather than padded content. Validation checks the date, 1–15 distinct consecutive ranks from November 20 onward (up to twenty for earlier dates), required sections, catalog membership, exact stored titles, complete pronunciation coverage, and nonoverlapping phrase groups that preserve whole equations. These checks do not independently verify every scientific claim, the semantics of every spoken formula, or the intended modifier scope of a technical phrase.
 
@@ -130,13 +130,13 @@ Keep `main` as the publishing branch, or update both the workflow branch filter 
 
 The archive sidebar groups dates under month/year headings. Readers can hide it, and a date dropdown remains available when it is hidden or on narrow screens. **Latest** returns to the newest digest; topic filters and **Saved** browse across the archive. **Compact view** collapses paper details, and each paper has its own **Show details / Hide details** button. The search field and mark-as-read controls have been removed.
 
-Paper cards show a numerical rank beside the title, authors and arXiv ID, then **Summary**, **Background**, and **Why it matters?** sections. Redundant inline v1 source links are omitted from rendering and copied text; arXiv and PDF footer links remain. The browser tab uses the selected digest title (`arXiv-YYYY-MM-DD`) even in Saved or filtered views, with `site/quantum-chip.svg` as both the favicon and brand icon.
+Compact view shows the concise **Summary** on new cards. Reading view adds the **Abstract**. Older digests have **Summary**, **Background**, and **Why it matters?** in reading view and collapsed prose in compact view. The arXiv number itself links directly to the PDF in both views. The browser tab uses the selected digest title (`arXiv-YYYY-MM-DD`) even in Saved or filtered views.
 
 Bookmarks persist in browser storage and can optionally sync through each reader's own Dropbox account. The site remains static; no paid backend or model API is involved. Configure the public app key and redirect URLs using [the Dropbox setup guide](dropbox-sync.md), then connect from **Saved → Dropbox sync** on each device. An empty key leaves local saves enabled and Dropbox connection disabled.
 
 The theme follows the operating system until the reader chooses light or dark; that choice and the archive-sidebar preference persist in browser storage. The calendar picker and paginated **All** view remain future work, tracked in the [README to-do list](../README.md#to-do-future-implementations).
 
-**Play day** and **Play item** open the same continuous day recording, using item boundaries as chapters. The player offers track selection, previous/next, seeking within the current item, speed controls, Media Session controls, and automatic recovery after stalled playback. **Download playlist (ZIP)** appears when the published audio index includes the archive of dated individual MP3s. New narration uses version 6: item number, a pause, then the title without repeating the digest date, plus optional short pauses and slightly faster groups within equations, and normal-speed grouping for multiword technical terms. See [audio/README.md](../audio/README.md) for generation, recovery limits, and the remaining physical-device lock-screen check.
+**Play day** and **Play item** open the same continuous day recording, using item boundaries as chapters. The player offers track selection, previous/next, seeking within the current item, speed controls, Media Session controls, and automatic recovery after stalled playback. **Download playlist (ZIP)** appears when the published audio index includes the archive of dated individual MP3s. From November 30, 2026, narration version 7 reads only the title, summary, and full abstract. Earlier recordings retain their original format. See [audio/README.md](../audio/README.md) for generation, recovery limits, and the remaining physical-device lock-screen check.
 
 ## Local installation and schedule
 
@@ -251,16 +251,21 @@ Brief overview identifying the announcement batch.
 ### Exact paper title
 **Authors — arXiv:YYMM.NNNNN**
 
-Source-grounded summary.
+**Summary.** One paragraph covering the method, key findings, and significance.
 
-**Background.** Paper-specific concepts and unfamiliar jargon.
-
-**Why it matters?** Scientific significance, potential impact, and connection to durable interests.
+**Abstract.** The complete abstract from the dated source snapshot.
 
 [arXiv YYMM.NNNNN](https://arxiv.org/abs/YYMM.NNNNN)
 ```
 
 Repeat items 1–N with 1–15 unique IDs and consecutive ranks for November 20, 2026 onward. Earlier dates may retain up to twenty items. Use the same real date in the filename, title, and every item heading. An optional reading-order note can follow the final item. For manual additions, build locally, commit the Markdown, and push. The optional `python tools/import_digest.py FILE.md` command writes structured JSON instead; importing is unnecessary for files already in `incoming/`.
+
+For a local preview that substitutes a draft for an archived date, build into a separate directory. The draft filename must match its date.
+
+```powershell
+python tools/build.py --preview-digest .cache/preview/2026-11-30/2026-11-30.md --output .cache/preview/2026-11-30/site
+python -m http.server 4174 --directory .cache/preview/2026-11-30/site --bind 127.0.0.1
+```
 
 ## Inspection, recovery, and verification
 

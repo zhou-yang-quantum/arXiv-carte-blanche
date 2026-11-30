@@ -444,12 +444,17 @@ def prepare_style_example(day, folder):
             if digest['date'] != previous:
                 continue
             papers = [paper for paper in digest['papers']
-                      if all(paper.get(key) for key in ('rank', 'id', 'title', 'authors', 'summary', 'background', 'why', 'url'))]
+                      if all(paper.get(key) for key in ('rank', 'id', 'title', 'authors', 'summary', 'url'))
+                      and (paper.get('abstract') or (paper.get('background') and paper.get('why')))]
+            if day >= '2026-11-30':
+                papers = [paper for paper in papers if 'abstract' in paper]
             if not papers:
                 continue
         except (OSError, ValueError, KeyError, TypeError):
             continue
         paper = random.choice(papers)
+        body = (f'**Summary.** {paper["summary"]}\n\n**Abstract.** {paper["abstract"]}' if 'abstract' in paper else
+                f'{paper["summary"]}\n\n**Background.** {paper["background"]}\n\n**Why it matters?** {paper["why"]}')
         example = (
             '# Style and format reference only\n\n'
             f'One randomly selected item from the {previous} digest. '
@@ -458,8 +463,7 @@ def prepare_style_example(day, folder):
             'or a source of technical claims for the new digest.\n\n'
             f'## arXiv-{previous} — Item {paper["rank"]}\n\n'
             f'### {paper["title"]}\n**{paper["authors"]} — arXiv:{paper["id"]}**\n\n'
-            f'{paper["summary"]}\n\n**Background.** {paper["background"]}\n\n'
-            f'**Why it matters?** {paper["why"]}\n\n[arXiv {paper["id"]}]({paper["url"]})\n'
+            f'{body}\n\n[arXiv {paper["id"]}]({paper["url"]})\n'
         )
         folder.mkdir(parents=True, exist_ok=True)
         target.write_text(example, encoding='utf-8')
@@ -580,6 +584,9 @@ def validate_result(result, snapshot, day):
             raise ValueError(f"Title does not match verified announcement metadata for {paper['id']}")
         if 'priority' in paper:
             raise ValueError('New digests must omit priority verdicts')
+        if day >= '2026-11-30' or 'abstract' in paper:
+            if paper.get('abstract') != candidates[paper['id']].get('abstract'):
+                raise ValueError(f"Abstract must match the complete archived abstract for {paper['id']}")
     make_script(digest, result.get('math_pronunciations', []), phrase_groups=result.get('phrase_groups', []))
     return text, digest
 

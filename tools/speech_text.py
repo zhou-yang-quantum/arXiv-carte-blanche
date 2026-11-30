@@ -9,10 +9,15 @@ else:
 MATH = re.compile(r'\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$\$[\s\S]*?\$\$|(?<!\\)\$(?!\$)(?:\\.|[^$\n])+?\$')
 
 
+def narrated_fields(paper):
+    sections = ('abstract',) if 'abstract' in paper else ('background', 'why')
+    return (paper[field] for field in ('title', 'summary', *sections))
+
+
 def expressions(day):
     return sorted({match.group() for paper in day['papers']
-                   for field in ('title', 'summary', 'background', 'why')
-                   for match in MATH.finditer(paper[field])})
+                   for source in narrated_fields(paper)
+                   for match in MATH.finditer(source)})
 
 
 def is_source_bare_math(day, expression):
@@ -22,8 +27,7 @@ def is_source_bare_math(day, expression):
         return False
     pattern = re.compile(r'(?<![\w\\])' + re.escape(expression) + r'(?!\w|\.\d)')
     for paper in day['papers']:
-        for field in ('title', 'summary', 'background', 'why'):
-            source = paper[field]
+        for source in narrated_fields(paper):
             math = [(match.start(), match.end()) for match in MATH.finditer(source)]
             if any(not any(left < match.end() and match.start() < right for left, right in math)
                    for match in pattern.finditer(source)):
@@ -88,8 +92,7 @@ def source_phrase_groups(day, phrase_groups, *, skip_missing_prose=False, on_ski
     Generation may skip stale prose-only delivery hints with a logged event;
     the text is still narrated normally, using all verified equation readings.
     """
-    sources = [paper[field] for paper in day['papers']
-               for field in ('title', 'summary', 'background', 'why')]
+    sources = [source for paper in day['papers'] for source in narrated_fields(paper)]
     groups = []
     for phrase, parts in phrase_map(phrase_groups).items():
         if any(phrase in source for source in sources):
@@ -119,8 +122,7 @@ def validate_phrase_groups(day, phrase_groups):
     found = phrase_map(phrase_groups)
     matched = set()
     for paper in day['papers']:
-        for field in ('title', 'summary', 'background', 'why'):
-            source = paper[field]
+        for source in narrated_fields(paper):
             math = [(match.start(), match.end()) for match in MATH.finditer(source)]
             spans = []
             for phrase, parts in found.items():
@@ -147,9 +149,13 @@ def validate_phrase_groups(day, phrase_groups):
     return [found[phrase] for phrase in sorted(found)]
 
 
-def make_script(day, pronunciations, version=6, phrase_groups=None):
-    if version not in (2, 3, 4, 5, 6):
+def make_script(day, pronunciations, version=None, phrase_groups=None):
+    if version is None:
+        version = 7 if day['date'] >= '2026-11-30' else 6
+    if version not in (2, 3, 4, 5, 6, 7):
         raise ValueError('Unsupported narration version')
+    if version == 7 and not all(paper.get('abstract') for paper in day['papers']):
+        raise ValueError('Narration version 7 requires a summary and abstract for every paper')
     if not isinstance(pronunciations, list):
         raise ValueError('Audio needs an equation pronunciation list')
     found = {}

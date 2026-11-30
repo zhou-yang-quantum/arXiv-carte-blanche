@@ -151,7 +151,8 @@ class DigestTests(unittest.TestCase):
             self.assertLessEqual(len(day['papers']), max_papers_for_date(day['date']))
             self.assertEqual(sorted(day['reading_order']), list(range(1, len(day['papers']) + 1)))
             for paper in day['papers']:
-                for key in ('summary', 'background', 'why'):
+                sections = ('summary', 'abstract') if 'abstract' in paper else ('summary', 'background', 'why')
+                for key in sections:
                     self.assertNotIn('\ue200', paper[key])
 
     def test_incoming_markdown_is_published_without_json_commit(self):

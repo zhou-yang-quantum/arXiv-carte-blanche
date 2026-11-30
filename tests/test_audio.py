@@ -225,6 +225,41 @@ class AudioTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             make_script(self.day, script['pronunciations'] * 2)
 
+    @unittest.skipUnless(shutil.which('node'), 'Speech export requires Node.js')
+    def test_new_digest_exports_summary_and_entire_abstract_for_narration(self):
+        text = '''# arXiv-2026-11-30
+
+## arXiv-2026-11-30 — Item 1
+
+### A result
+**Author — arXiv:2611.00001**
+
+**Summary.** A concise summary.
+
+**Abstract.** We find $x^2$.
+
+This is the final paragraph with A < B.
+'''
+        day = parse_digest(text)
+        script = make_script(day, [{'latex': '$x^2$', 'spoken': 'x squared'}])
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            source = folder / 'days.json'
+            source.write_text(json.dumps([day]), encoding='utf-8')
+            (folder / (day['date'] + '.json')).write_text(json.dumps(script), encoding='utf-8')
+            subprocess.run(['node', str(ROOT / 'tools/export_audio.mjs'), str(source), str(folder / 'text'), str(folder)],
+                           check=True, capture_output=True, timeout=60)
+            exported = json.loads((folder / 'text' / (day['date'] + '.json')).read_text(encoding='utf-8'))
+        sections = exported['items'][0]['sections']
+        self.assertEqual(script['version'], 7)
+        self.assertEqual(exported['version'], 7)
+        self.assertEqual([section['name'] for section in sections], ['heading', 'summary', 'abstract'])
+        self.assertEqual(sections[0]['text'], 'A result')
+        self.assertNotIn('Authors:', exported['text'])
+        self.assertNotIn('arXiv number', exported['text'])
+        self.assertNotIn('Item 1.', exported['text'])
+        self.assertIn('We find x squared.\n\nThis is the final paragraph with A < B.', sections[-1]['text'])
+
     def test_generated_equation_key_can_copy_unique_source_sentence_punctuation(self):
         formula = r'$$V(B)=\frac{1}{2}\left(B^{4}+\tau B^{2}\right)$$'
         source = formula[:-2] + '.$$'

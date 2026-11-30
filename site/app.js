@@ -7,7 +7,6 @@ const icons = {
   plus: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>',
   minus: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>',
   bookmark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
-  arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>',
 };
 const state = { archive: null, date: '', query: '', topic: '', savedOnly: false, compact: false };
 const calendarToday = new Date();
@@ -281,7 +280,7 @@ function matches(paper) {
   if (state.savedOnly && !saved.has(paper.id)) return false;
   if (state.topic && !paper.topics.includes(state.topic)) return false;
   if (state.query) {
-    const haystack = [paper.id, paper.title, paper.authors, paper.summary, paper.background, paper.why, ...paper.topics].join(' ').toLowerCase();
+    const haystack = [paper.id, paper.title, paper.authors, paper.summary, paper.abstract, paper.background, paper.why, ...paper.topics].join(' ').toLowerCase();
     if (!state.query.toLowerCase().split(/\s+/).filter(Boolean).every((word) => haystack.includes(word))) return false;
   }
   return true;
@@ -291,9 +290,22 @@ function renderPaper(day, paper) {
   card.className = 'paper-card';
   card.id = 'paper-' + day.date + '-' + paper.rank;
   card.dataset.date = day.date; card.dataset.rank = paper.rank; card.dataset.id = paper.id;
-  card.innerHTML = '<div class="paper-header"><div class="paper-content"><div class="paper-title-row"><span class="paper-rank">' + String(paper.rank).padStart(2, '0') + '</span><h3></h3></div><p class="authors"></p></div></div><details class="paper-detail"' + (!state.compact ? ' open' : '') + '><summary hidden>Paper details</summary><h4 class="section-label">SUMMARY</h4><div class="prose paper-summary"></div><section class="background-note"><h4 class="section-label">BACKGROUND</h4><div class="prose paper-background"></div></section><section class="why-note"><h4 class="section-label">WHY IT MATTERS?</h4><div class="prose paper-why"></div></section><div class="paper-footer"><div class="paper-links"><a href="' + paper.url + '" target="_blank" rel="noopener noreferrer">arXiv ' + icons.arrow + '</a><a class="secondary" href="https://arxiv.org/pdf/' + paper.id + '" target="_blank" rel="noopener noreferrer">PDF ' + icons.arrow + '</a></div></div></details>';
+  const hasAbstract = typeof paper.abstract === 'string';
+  const summary = '<h4 class="section-label">SUMMARY</h4><div class="prose paper-summary"></div>';
+  const extraSections = hasAbstract
+    ? '<section class="abstract-note"><h4 class="section-label">ABSTRACT</h4><div class="prose paper-abstract"></div></section>'
+    : summary + '<section class="background-note"><h4 class="section-label">BACKGROUND</h4><div class="prose paper-background"></div></section><section class="why-note"><h4 class="section-label">WHY IT MATTERS?</h4><div class="prose paper-why"></div></section>';
+  card.innerHTML = `<div class="paper-header"><div class="paper-content"><div class="paper-title-row">
+    <span class="paper-rank">${String(paper.rank).padStart(2, '0')}</span><h3></h3></div>
+    <p class="authors"><span class="author-names"></span><a class="arxiv-number" target="_blank" rel="noopener noreferrer" title="Open PDF"></a></p></div></div>
+    ${hasAbstract ? `<div class="summary-preview">${summary}</div>` : ''}
+    <details class="paper-detail"${state.compact ? '' : ' open'}><summary hidden>Paper details</summary>
+    ${extraSections}</details>`;
   card.querySelector('h3').textContent = paper.title; math(card.querySelector('h3'));
-  card.querySelector('.authors').textContent = (paper.authors ? paper.authors + '  ·  ' : '') + 'arXiv:' + paper.id;
+  card.querySelector('.author-names').textContent = paper.authors ? paper.authors + '  ·  ' : '';
+  const pdf = card.querySelector('.arxiv-number');
+  pdf.textContent = 'arXiv:' + paper.id;
+  pdf.href = 'https://arxiv.org/pdf/' + paper.id;
   const actions = document.createElement('div');
   actions.className = 'reading-actions paper-actions';
   actions.innerHTML = '<button class="text-button paper-action" data-action="play" aria-label="Play item ' + paper.rank + '" title="Play item ' + paper.rank + '">' + icons.play + '</button><button class="text-button bookmark-button paper-action" data-action="save" aria-label="' + (saved.has(paper.id) ? 'Unsave' : 'Save') + ' item ' + paper.rank + '" title="' + (saved.has(paper.id) ? 'Unsave' : 'Save') + ' item ' + paper.rank + '" aria-pressed="' + saved.has(paper.id) + '">' + icons.bookmark + '</button><a class="text-button paper-action" data-action="ask" target="_blank" rel="noopener noreferrer" aria-label="Ask GPT about item ' + paper.rank + '" title="Ask GPT about this paper">' + icons.bot + '</a><button class="text-button paper-action" data-action="details"></button>';
@@ -308,8 +320,14 @@ function renderPaper(day, paper) {
   details.addEventListener('toggle', () => syncDetails(card));
   syncDetails(card);
   markdown(card.querySelector('.paper-summary'), paper.summary);
-  markdown(card.querySelector('.paper-background'), paper.background);
-  markdown(card.querySelector('.paper-why'), paper.why);
+  if (hasAbstract) {
+    const abstract = card.querySelector('.paper-abstract');
+    abstract.textContent = paper.abstract;
+    math(abstract);
+  } else {
+    markdown(card.querySelector('.paper-background'), paper.background);
+    markdown(card.querySelector('.paper-why'), paper.why);
+  }
   return card;
 }
 function syncDetails(card) {

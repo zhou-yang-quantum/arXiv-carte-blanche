@@ -18,22 +18,21 @@ pronunciation list and source-exact terminology groups. They add some output
 tokens but no second model call or paid speech API. The controller publishes the digest and
 `audio/scripts/YYYY-MM-DD.json` together in one protected Git commit. Validation
 requires every distinct item equation exactly once. Code creates the spoken
-version from the original title, authors, ID, summary, background, and relevance.
+version from the original title, summary, and full abstract. Earlier
+recordings retain their original narration.
 Only math notation, acronym pronunciation, and annotated phrase delivery change.
-Redundant inline v1 source
-links are omitted from rendering and speech; the footer arXiv link remains.
+The arXiv number beside each paper title links directly to the PDF on the website.
 `speech.txt` in each new release contains the actual English narration.
 
 The generator checks the source and pronunciation hashes. A changed equation
 reading cannot silently use an old recording. Missing or stale pronunciation
 metadata stops new audio rather than falling back to symbol-by-symbol reading.
-Existing pronunciation companions use narration version 4. New daily deliveries
-use version 6, which adds terminology grouping to version 5's math rhythm while
-retaining “Item 1”, a 0.6-second pause,
-then the title, without a repeated digest date. The title-to-authors pause and
-tested letter-A pronunciation inside equations are retained. Updating a companion
-invalidates its previous recording; the publication workflow generates a new
-immutable release on its next run.
+Daily deliveries from November 30, 2026 use narration version 7. Each track reads
+the title, summary, and full abstract. The player still displays item numbers.
+Version 7 keeps the equation rhythm controls and terminology grouping. Versions
+2 through 6 retain their original export and playback behavior. Updating a
+companion invalidates its previous recording and the publication workflow creates
+a new release with the revised audio.
 
 Future math readings follow the preferences in `prompts/local-research.md`:
 `[[4,2,2]]` is “four two two” in a QEC context, and creation operators use the
@@ -86,9 +85,8 @@ uses this continuous native stream with the manifest's item boundaries as chapte
 A sleeping page does not have to load another file or run JavaScript between
 papers. Changing tracks seeks within that stream, while the player and lock-screen
 timeline show the position within the selected item. There are 1.5 seconds of real
-silence between summary, background, and relevance, a 0.6-second pause between
-the item number and title, a 0.75-second pause between
-title and authors, a 0.5-second pause before summary, and an item-end pause.
+silence between the summary and abstract, a 0.5-second pause after the title,
+and an item-end pause. Older narration versions keep their original timing.
 **Download playlist (ZIP)** saves all the individual item MP3s in rank order,
 named `arxiv-YYYY-MM-DD-item-01.mp3`, `arxiv-YYYY-MM-DD-item-02.mp3`, and so on.
 The release publisher builds the ZIP for both new and reused recordings without
