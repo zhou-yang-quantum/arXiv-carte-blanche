@@ -1,0 +1,366 @@
+{
+  "version": 6,
+  "date": "2026-11-30",
+  "source_hash": "f3354eca6d6b849cda588698e87eb8fae55cdce763b3a46ea3d3bbd4f0121d58",
+  "pronunciations": [
+    {
+      "latex": "$F/V=-fT^3,\\ \\langle\\epsilon\\rangle=b_\\epsilon T^{\\Delta_\\epsilon}$",
+      "spoken": "capital F divided by V [p] equals [p] minus lowercase f times T cubed [p] and the expectation value of epsilon [p] equals [p] b sub epsilon times T to the (Delta sub epsilon)"
+    },
+    {
+      "latex": "$G$",
+      "spoken": "G"
+    },
+    {
+      "latex": "$G_L\\times G_R$",
+      "spoken": "G sub L [p] times [p] G sub R"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$L+1$",
+      "spoken": "L plus one"
+    },
+    {
+      "latex": "$L_1^4+L_2^4+L_3^4$",
+      "spoken": "L sub one to the fourth [p] plus [p] L sub two to the fourth [p] plus [p] L sub three to the fourth"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$O(N)$",
+      "spoken": "O N"
+    },
+    {
+      "latex": "$S_3(t)\\sim t^{-\\beta_3}$",
+      "spoken": "S sub three of T [p] is asymptotic to [p] T to the (minus beta sub three)"
+    },
+    {
+      "latex": "$\\Delta<15,\\ J\\leq4$",
+      "spoken": "Delta less than fifteen [p] J less than or equal to four"
+    },
+    {
+      "latex": "$\\Delta=1/2$",
+      "spoken": "Delta [p] equals [p] one half"
+    },
+    {
+      "latex": "$\\Delta=\\cos(\\pi p/q)$",
+      "spoken": "Delta [p] equals [p] cosine of (pi times P divided by Q)"
+    },
+    {
+      "latex": "$\\Delta\\gtrsim9$",
+      "spoken": "Delta [p] greater than or approximately equal to [p] nine"
+    },
+    {
+      "latex": "$\\beta_3=0.912878502087\\ldots$",
+      "spoken": "beta sub three [p] equals [p] zero point nine one two eight seven eight five zero two zero eight seven [p] and so on"
+    },
+    {
+      "latex": "$\\mathcal{O}(t\\log^{2+o(1)}(Nt/\\varepsilon))$",
+      "spoken": "order T times the logarithm of (N T divided by epsilon) raised to the (two plus little o of one)"
+    },
+    {
+      "latex": "$\\rho$",
+      "spoken": "rho"
+    },
+    {
+      "latex": "$\\sqrt{L}$",
+      "spoken": "square root of L"
+    },
+    {
+      "latex": "$\\varepsilon$",
+      "spoken": "epsilon"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$d/(d+1)$",
+      "spoken": "D divided by (D plus one)"
+    },
+    {
+      "latex": "$f=0.146(2),\\ b_\\epsilon=0.70(2)$",
+      "spoken": "f [p] equals [p] zero point one four six with uncertainty two in the last digit [p] and b sub epsilon [p] equals [p] zero point seven zero with uncertainty two in the last digit"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$n+L\\leq9$",
+      "spoken": "N plus L [p] is less than or equal to [p] nine"
+    },
+    {
+      "latex": "$p_i=x_{i+1}-x_i$",
+      "spoken": "P sub I [p] equals [p] X sub (I plus one) [p] minus [p] X sub I"
+    },
+    {
+      "latex": "$t$",
+      "spoken": "T"
+    },
+    {
+      "latex": "N=4",
+      "spoken": "N [p] equals [p] four"
+    },
+    {
+      "latex": "U(1)",
+      "spoken": "U one"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "Affleck–Ludwig"
+    ],
+    [
+      "Aharonov–Bohm cage"
+    ],
+    [
+      "BCFW recursion"
+    ],
+    [
+      "Born reweighting"
+    ],
+    [
+      "Born–Oppenheimer approximation"
+    ],
+    [
+      "Brownian motion"
+    ],
+    [
+      "CSS stabilizer data"
+    ],
+    [
+      "Cartesian spin product state"
+    ],
+    [
+      "Catalan's constant"
+    ],
+    [
+      "Coulomb gauge"
+    ],
+    [
+      "Counterdiabatic driving"
+    ],
+    [
+      "Dirac sea"
+    ],
+    [
+      "Dual conformal symmetry"
+    ],
+    [
+      "First-passage probabilities"
+    ],
+    [
+      "Haar-random vectors"
+    ],
+    [
+      "Hamiltonian truncation"
+    ],
+    [
+      "Hilbert-space dimension"
+    ],
+    [
+      "Ishibashi state"
+    ],
+    [
+      "JT gravity"
+    ],
+    [
+      "Lieb–Robinson bounds"
+    ],
+    [
+      "Majorana zero mode"
+    ],
+    [
+      "N=4 super Yang-Mills theory"
+    ],
+    [
+      "Nishimori line"
+    ],
+    [
+      "Peierls argument"
+    ],
+    [
+      "R\\'enyi entropy"
+    ],
+    [
+      "Reflection positivity"
+    ],
+    [
+      "Richardson extrapolation"
+    ],
+    [
+      "Rényi order $d/(d+1)$"
+    ],
+    [
+      "Schwarzian action"
+    ],
+    [
+      "Schwinger model"
+    ],
+    [
+      "Scrooge ensemble"
+    ],
+    [
+      "Suzuki formula"
+    ],
+    [
+      "Trotter steps"
+    ],
+    [
+      "Villain variables"
+    ],
+    [
+      "Wess–Zumino term"
+    ],
+    [
+      "Wess–Zumino–Witten critical theory"
+    ],
+    [
+      "XXZ chain"
+    ],
+    [
+      "Yao–Kivelson model"
+    ],
+    [
+      "adiabatic gauge potential"
+    ],
+    [
+      "alternating permutations"
+    ],
+    [
+      "ancilla-free circuits"
+    ],
+    [
+      "angular harmonics"
+    ],
+    [
+      "anyon-chain formalism"
+    ],
+    [
+      "bivariate bicycle families"
+    ],
+    [
+      "boundary CFT"
+    ],
+    [
+      "chiral gauge theory"
+    ],
+    [
+      "continued fraction"
+    ],
+    [
+      "counterdiabatic driving"
+    ],
+    [
+      "deep thermalization"
+    ],
+    [
+      "dual-conformal rational integrands"
+    ],
+    [
+      "dynamical holonomy"
+    ],
+    [
+      "forward-scattering approximation"
+    ],
+    [
+      "four-dimensional toric code"
+    ],
+    [
+      "free resolution"
+    ],
+    [
+      "fuzzy sphere"
+    ],
+    [
+      "fuzzy-sphere methods"
+    ],
+    [
+      "gauge charges"
+    ],
+    [
+      "hard-rod gas"
+    ],
+    [
+      "high-temperature expansion"
+    ],
+    [
+      "large gauge transformations"
+    ],
+    [
+      "local gauge structure"
+    ],
+    [
+      "local indistinguishability"
+    ],
+    [
+      "matrix-product steady state"
+    ],
+    [
+      "microcanonical averages"
+    ],
+    [
+      "mixed-state topological protection"
+    ],
+    [
+      "mobility gap"
+    ],
+    [
+      "negative-helicity gluons"
+    ],
+    [
+      "non-Abelian chiral symmetry"
+    ],
+    [
+      "noncommuting error terms"
+    ],
+    [
+      "on-shell factorization"
+    ],
+    [
+      "open–closed consistency"
+    ],
+    [
+      "operator-norm error"
+    ],
+    [
+      "out-of-time-ordered correlator"
+    ],
+    [
+      "postselected local filtering"
+    ],
+    [
+      "principal chiral model"
+    ],
+    [
+      "quantum billiard"
+    ],
+    [
+      "random-cluster models"
+    ],
+    [
+      "reflection positivity"
+    ],
+    [
+      "scaling limits"
+    ],
+    [
+      "semiclassical tunneling time"
+    ],
+    [
+      "thermal conformal blocks"
+    ],
+    [
+      "thermal-bootstrap results"
+    ],
+    [
+      "three-dimensional color code"
+    ]
+  ]
+}
