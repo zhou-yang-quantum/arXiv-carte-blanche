@@ -3,7 +3,10 @@
   'use strict';
   const mathPattern = /\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$\$[\s\S]*?\$\$|(?<!\\)\$(?!\$)(?:\\.|[^$\n])+?\$/g;
   function removeSourceLinks(source) {
-    return (source || '').replace(/\s*\[v1\b[^\]]*\]\(https:\/\/arxiv\.org\/(?:html|abs)\/[^)]+\)/gi, '');
+    return (source || '')
+      .replace(/\s*\[v1\b[^\]]*\]\(https:\/\/arxiv\.org\/(?:html|abs)\/[^)]+\)/gi, '')
+      .replace(/([.!?])?[ \t]*\[recorded version\]\(https:\/\/arxiv\.org\/(?:html|abs|pdf)\/[^)\s]+\)(\.(?=\s|$))?/gi,
+        (_, sentenceEnd, linkEnd) => sentenceEnd || linkEnd || '');
   }
   function decode(value) {
     const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—' };

@@ -294,7 +294,7 @@ test('twenty-paper days support mobile direct links without a reading-order bar 
 test('Ask GPT identifies the paper only by its abstract link and omits all digest content', async ({ page }) => {
   await page.route('**/data/archive.json', async (route) => {
     const { response, data } = await archiveFixture(route);
-    data.days[0].papers[0].summary = 'Exact **claim**, with \\(x^2+1\\), $z=3/2$, and [a source](https://arxiv.org/abs/2610.03864). [v1 paper](https://arxiv.org/html/2610.03864v1)';
+    data.days[0].papers[0].summary = 'Exact **claim**, with \\(x^2+1\\), $z=3/2$, and [a source](https://arxiv.org/abs/2610.03864). [v1 paper](https://arxiv.org/html/2610.03864v1) [Recorded version](https://arxiv.org/html/2610.03864v1).';
     await route.fulfill({ response, json: data });
   });
   await page.goto('/');
@@ -309,6 +309,9 @@ test('Ask GPT identifies the paper only by its abstract link and omits all diges
   expect(full).not.toContain('$z=3/2$');
   expect(full).not.toContain('v1 paper');
   await expect(page.getByRole('link', { name: 'v1 paper', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'Recorded version', exact: true })).toHaveCount(0);
+  await expect(page.locator('.paper-summary').first()).toContainText('and a source.');
+  await expect(page.getByRole('link', { name: 'a source', exact: true })).toHaveAttribute('href', 'https://arxiv.org/abs/2610.03864');
   expect(full).not.toContain('**');
   expect(full).not.toContain('DIGESTMATH');
   await expect(page.locator('.katex-error')).toHaveCount(0);

@@ -10,6 +10,8 @@ the authors do, what they find, and what is new or significant about the result.
 Distinguish demonstrated results from proposals and conjectures. Include a key
 limitation or a quantitative result when needed to put the contribution in context.
 Keep the paper title exact and preserve its original arXiv identifier.
+Keep the Summary in prose. Put the paper link on the separate line shown below.
+Use the recorded source version for research without adding its link to the Summary.
 
 Return only the final JSON matching the controller's schema. If no appropriate
 papers can be supported, set status to "insufficient", explain why, and leave
