@@ -1,0 +1,413 @@
+{
+  "version": 7,
+  "date": "2026-12-01",
+  "source_hash": "1d3e6f8b721e57448bf832a9c97258ca319fe1402a7a717a4073c4f371135400",
+  "pronunciations": [
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$L\\times L$",
+      "spoken": "L times L"
+    },
+    {
+      "latex": "$O(4)$",
+      "spoken": "O four"
+    },
+    {
+      "latex": "$O(L)$",
+      "spoken": "order L"
+    },
+    {
+      "latex": "$O(n)$",
+      "spoken": "O N"
+    },
+    {
+      "latex": "$SO(5)$",
+      "spoken": "S O five"
+    },
+    {
+      "latex": "$S^2\\times \\mathbb{R}$",
+      "spoken": "the two-sphere [p] times [p] R"
+    },
+    {
+      "latex": "$Sp(n)$",
+      "spoken": "S P N"
+    },
+    {
+      "latex": "$W_{\\mathrm{ex}}\\sim\\tau^{-\\eta}$",
+      "spoken": "W sub excess [p] scales as [p] tau to the minus eta"
+    },
+    {
+      "latex": "$[[783,1,4]]$",
+      "spoken": "seven hundred eighty-three one four"
+    },
+    {
+      "latex": "$\\Delta>1$",
+      "spoken": "delta [p] is greater than [p] one"
+    },
+    {
+      "latex": "$\\Omega(L)$",
+      "spoken": "Omega of L"
+    },
+    {
+      "latex": "$\\eta=\\min(2\\Delta-1,2k+2)$",
+      "spoken": "eta [p] equals [p] the minimum of (two delta minus one) and (two K plus two)"
+    },
+    {
+      "latex": "$\\mathbb{CP}^2$",
+      "spoken": "C P two"
+    },
+    {
+      "latex": "$\\mathbb{CP}^3$",
+      "spoken": "C P three"
+    },
+    {
+      "latex": "$\\mathcal N=4$",
+      "spoken": "N [p] equals [p] four"
+    },
+    {
+      "latex": "$\\mathfrak{sl}(2)$",
+      "spoken": "S L two"
+    },
+    {
+      "latex": "$\\phi^4$",
+      "spoken": "phi to the fourth"
+    },
+    {
+      "latex": "$\\textit{limit}$",
+      "spoken": "limit"
+    },
+    {
+      "latex": "$c_L$",
+      "spoken": "C sub L"
+    },
+    {
+      "latex": "$c_R$",
+      "spoken": "C sub R"
+    },
+    {
+      "latex": "$c_{LR}$",
+      "spoken": "C sub (L R)"
+    },
+    {
+      "latex": "$c_{LR}\\leq c_{\\mathrm{eff}}$",
+      "spoken": "C sub (L R) [p] is less than or equal to [p] C sub effective"
+    },
+    {
+      "latex": "$c_{LR}\\leq c_{\\mathrm{eff}}\\leq\\min(c_L,c_R)$",
+      "spoken": "C sub (L R) [p] is less than or equal to [p] C sub effective [p] is less than or equal to [p] the minimum of C sub L and C sub R"
+    },
+    {
+      "latex": "$c_{\\mathrm{eff}}$",
+      "spoken": "C sub effective"
+    },
+    {
+      "latex": "$d\\geq5$",
+      "spoken": "D [p] is greater than or equal to [p] five"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$z=2$",
+      "spoken": "Z [p] equals [p] two"
+    },
+    {
+      "latex": "U(1)",
+      "spoken": "U one"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "2-Form $\\mathbb{CP}^3$ Code"
+    ],
+    [
+      "2-form $\\mathbb{CP}^2$ code"
+    ],
+    [
+      "2-form $\\mathbb{CP}^3$ code"
+    ],
+    [
+      "Anderson localization"
+    ],
+    [
+      "Berry connection term"
+    ],
+    [
+      "Bethe-state norms"
+    ],
+    [
+      "Bloch projectors"
+    ],
+    [
+      "Bose-Hubbard Hamiltonians"
+    ],
+    [
+      "Bosonic Fuzzy Sphere CFTs"
+    ],
+    [
+      "Chern number"
+    ],
+    [
+      "Clifford twirl"
+    ],
+    [
+      "Digital Quantum Simulation"
+    ],
+    [
+      "Floquet-Anderson"
+    ],
+    [
+      "G\\\"opfert and Mack"
+    ],
+    [
+      "Gaudin determinant"
+    ],
+    [
+      "Gaudin norm formula"
+    ],
+    [
+      "Georgi--Glashow model"
+    ],
+    [
+      "Ginibre's inequality"
+    ],
+    [
+      "Hubbard-Stratonovich fields"
+    ],
+    [
+      "Jordan-Lee-Preskill"
+    ],
+    [
+      "Kitaev-honeycomb bond pulses"
+    ],
+    [
+      "Lieb-Robinson"
+    ],
+    [
+      "Luttinger-liquid universality class"
+    ],
+    [
+      "PPT Weyl channels"
+    ],
+    [
+      "Pauli frame"
+    ],
+    [
+      "Peierls estimate"
+    ],
+    [
+      "Q-functions"
+    ],
+    [
+      "Shannon sampling"
+    ],
+    [
+      "Shannon wavelets"
+    ],
+    [
+      "Shannon-wavelet bands"
+    ],
+    [
+      "Tenfold Way"
+    ],
+    [
+      "Tong-Albert-McClean-Preskill-Su"
+    ],
+    [
+      "Villain action"
+    ],
+    [
+      "Villain weights"
+    ],
+    [
+      "Werner family"
+    ],
+    [
+      "Wigner negativity"
+    ],
+    [
+      "Wigner-Negative Bound Magic States"
+    ],
+    [
+      "Wilson action"
+    ],
+    [
+      "Wilson loops"
+    ],
+    [
+      "Wootters' formula"
+    ],
+    [
+      "ancilla-free circuits"
+    ],
+    [
+      "bi-scalar fishnet CFT"
+    ],
+    [
+      "bulk-boundary correspondence"
+    ],
+    [
+      "catalyst-free stabilizer operations"
+    ],
+    [
+      "chiral edge transport"
+    ],
+    [
+      "conditional bath support"
+    ],
+    [
+      "conformal interfaces"
+    ],
+    [
+      "constant-depth circuits"
+    ],
+    [
+      "constant-depth local unitary"
+    ],
+    [
+      "convex roof"
+    ],
+    [
+      "correction-and-detection decoding"
+    ],
+    [
+      "discrete Wigner function"
+    ],
+    [
+      "effective central charge"
+    ],
+    [
+      "energy transmission coefficient"
+    ],
+    [
+      "energy-constrained classical capacity"
+    ],
+    [
+      "entanglement bootstrap"
+    ],
+    [
+      "entanglement of formation"
+    ],
+    [
+      "exact PPT entanglement cost"
+    ],
+    [
+      "fuzzy sphere Hamiltonians"
+    ],
+    [
+      "higher Landau levels"
+    ],
+    [
+      "information-convex sets"
+    ],
+    [
+      "level-one WZ term"
+    ],
+    [
+      "linear response theory"
+    ],
+    [
+      "local extendibility"
+    ],
+    [
+      "local operations and classical communication"
+    ],
+    [
+      "local purifiability"
+    ],
+    [
+      "local topological quantum order"
+    ],
+    [
+      "lowest Landau level"
+    ],
+    [
+      "magic-state preparation"
+    ],
+    [
+      "momentum conservation"
+    ],
+    [
+      "multicycle adaptive QEC"
+    ],
+    [
+      "noise-adapted QEC"
+    ],
+    [
+      "non-Markovian noise"
+    ],
+    [
+      "nonlinear sigma model"
+    ],
+    [
+      "optical honeycomb lattices"
+    ],
+    [
+      "planar $\\mathcal N=4$ SYM"
+    ],
+    [
+      "positive partial transpose (PPT)"
+    ],
+    [
+      "quantum Shannon theory"
+    ],
+    [
+      "quantum signal processing"
+    ],
+    [
+      "scaling dimension"
+    ],
+    [
+      "self-correcting quantum memory"
+    ],
+    [
+      "separation of variables"
+    ],
+    [
+      "single-letter semidefinite programs"
+    ],
+    [
+      "sparse Hamiltonian simulation"
+    ],
+    [
+      "stress-tensor correlation function"
+    ],
+    [
+      "string tension"
+    ],
+    [
+      "strong subadditivity"
+    ],
+    [
+      "strong superadditivity"
+    ],
+    [
+      "strong topological index"
+    ],
+    [
+      "system-bath interaction"
+    ],
+    [
+      "time-dependent density-matrix renormalization group"
+    ],
+    [
+      "topological entanglement entropy"
+    ],
+    [
+      "topological quantum field theory"
+    ],
+    [
+      "triple cup product"
+    ],
+    [
+      "twisted spin chain"
+    ],
+    [
+      "vacuum dominance"
+    ]
+  ]
+}
