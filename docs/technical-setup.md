@@ -223,7 +223,7 @@ New research writes `result.pending.json` and promotes it to the reusable `resul
 
 ## Source capture and website publication
 
-[`.github/workflows/collect-arxiv.yml`](../.github/workflows/collect-arxiv.yml) runs the source collector at **02:17, 04:17, 06:17, 08:17, and 10:17 on weekdays in America/New_York**, or manually. It reads categories from `local-pipeline.json`, captures the official Atom feeds, and commits complete dated snapshots to `sources/`. Once the day's snapshot exists, later scheduled capture windows skip downloading. It uses no AI model and continues independently of the local machine and its paused or active research task.
+[`.github/workflows/collect-arxiv.yml`](../.github/workflows/collect-arxiv.yml) runs the source collector at **07:17, 09:17, 11:17, 13:17, and 15:17 UTC on weekdays**, or manually. This puts the first run at 02:17 Eastern standard time or 03:17 Eastern daylight time, after the midnight feed update. It reads categories from `local-pipeline.json`, captures the official Atom feeds, and commits complete dated snapshots to `sources/`. Once the day's snapshot exists, later scheduled capture windows skip downloading. It uses no AI model and continues independently of the local machine and its paused or active research task.
 
 Feed entries labeled `new` establish first-announcement eligibility. Cross-lists are checked against their original subject feeds; replacements and older cross-lists are excluded. Captured metadata includes the exact feed version without per-paper API lookups. Completed downloads are cached for recovery after a later failure, and existing snapshots remain unchanged. See [sources/README.md](../sources/README.md) for the snapshot formats and collector behavior.
 
