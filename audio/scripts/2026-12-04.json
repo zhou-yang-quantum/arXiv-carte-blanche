@@ -1,0 +1,391 @@
+{
+  "version": 7,
+  "date": "2026-12-04",
+  "source_hash": "f09784bdc7937b088deea266352b23ca965a8570d19ea48d6607229b74483c47",
+  "pronunciations": [
+    {
+      "latex": "$(-1)^{F_R}$",
+      "spoken": "the quantity minus one [p] raised to F sub R"
+    },
+    {
+      "latex": "$(3{+}1)$",
+      "spoken": "three plus one"
+    },
+    {
+      "latex": "$0<\\nu<1$",
+      "spoken": "zero [p] is less than [p] nu [p] which is less than [p] one"
+    },
+    {
+      "latex": "$0\\leq\\nu\\leq1$",
+      "spoken": "zero [p] is less than or equal to [p] nu [p] which is less than or equal to [p] one"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one-half"
+    },
+    {
+      "latex": "$13$",
+      "spoken": "thirteen"
+    },
+    {
+      "latex": "$178$",
+      "spoken": "one hundred seventy-eight"
+    },
+    {
+      "latex": "$256$",
+      "spoken": "two hundred fifty-six"
+    },
+    {
+      "latex": "$2\\times2\\times2$",
+      "spoken": "two by two by two"
+    },
+    {
+      "latex": "$3+1$",
+      "spoken": "three plus one"
+    },
+    {
+      "latex": "$30$",
+      "spoken": "thirty"
+    },
+    {
+      "latex": "$384$",
+      "spoken": "three hundred eighty-four"
+    },
+    {
+      "latex": "$4\\times4\\times4$",
+      "spoken": "four by four by four"
+    },
+    {
+      "latex": "$72$",
+      "spoken": "seventy-two"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N-1$",
+      "spoken": "N minus one"
+    },
+    {
+      "latex": "$O(n)$",
+      "spoken": "O of N"
+    },
+    {
+      "latex": "$SO(8)$",
+      "spoken": "S O eight"
+    },
+    {
+      "latex": "$SU(2)$",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$\\Delta=0$",
+      "spoken": "delta [p] equals [p] zero"
+    },
+    {
+      "latex": "$\\gamma=2-2\\nu$",
+      "spoken": "gamma [p] equals [p] two [p] minus [p] two nu"
+    },
+    {
+      "latex": "$\\hbar$",
+      "spoken": "h bar"
+    },
+    {
+      "latex": "$\\mathbb{Z}_2\\times\\mathbb{Z}_2$",
+      "spoken": "Z two direct product Z two"
+    },
+    {
+      "latex": "$\\mathbb{Z}_4$",
+      "spoken": "Z four"
+    },
+    {
+      "latex": "$\\mathrm{U}(1)$",
+      "spoken": "U one"
+    },
+    {
+      "latex": "$\\nu$",
+      "spoken": "nu"
+    },
+    {
+      "latex": "$\\nu(1-\\nu)$",
+      "spoken": "nu times the quantity one minus nu"
+    },
+    {
+      "latex": "$\\nu=1$",
+      "spoken": "nu [p] equals [p] one"
+    },
+    {
+      "latex": "$\\omega$",
+      "spoken": "omega"
+    },
+    {
+      "latex": "$\\widetilde{\\gamma}=2-(2+\\omega)\\nu$",
+      "spoken": "gamma tilde [p] equals [p] two [p] minus [p] the quantity two plus omega [p] times nu"
+    },
+    {
+      "latex": "$g \\approx 1.2$",
+      "spoken": "G [p] is approximately [p] one point two"
+    },
+    {
+      "latex": "$g$",
+      "spoken": "G"
+    },
+    {
+      "latex": "$g\\approx1.2$",
+      "spoken": "G [p] is approximately [p] one point two"
+    },
+    {
+      "latex": "$g\\approx1.25$",
+      "spoken": "G [p] is approximately [p] one point two five"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$t\\sim\\Delta^{-6}$",
+      "spoken": "T [p] scales as [p] delta to the minus sixth power"
+    },
+    {
+      "latex": "$t^{-n^2/3}$",
+      "spoken": "T to the power (minus N squared divided by three)"
+    },
+    {
+      "latex": "$t^{1/3}$",
+      "spoken": "T to the one-third power"
+    },
+    {
+      "latex": "SU(2)",
+      "spoken": "S U two"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "Bernoulli reservoir"
+    ],
+    [
+      "Bianchi type-I cosmological geometry"
+    ],
+    [
+      "Bianchi-I"
+    ],
+    [
+      "Bogoliubov coefficients"
+    ],
+    [
+      "Calderbank-Shor-Steane codes"
+    ],
+    [
+      "Clifford-augmented matrix product states"
+    ],
+    [
+      "Fidkowski-Kitaev"
+    ],
+    [
+      "Fredholm determinant representation"
+    ],
+    [
+      "Gaudin--Izergin--Korepin determinant"
+    ],
+    [
+      "Gaussian-state formalism"
+    ],
+    [
+      "Gordon optical metric"
+    ],
+    [
+      "Gottesman, Kitaev and Preskill"
+    ],
+    [
+      "Gross-Neveu"
+    ],
+    [
+      "Hamiltonian simulation"
+    ],
+    [
+      "Hubbard-Holstein"
+    ],
+    [
+      "Jackiw-Teitelboim gravity"
+    ],
+    [
+      "Jordan--Wigner fermions"
+    ],
+    [
+      "Maldacena-Ludwig"
+    ],
+    [
+      "Mukhanov-Sasaki"
+    ],
+    [
+      "Page time"
+    ],
+    [
+      "Periodic Jones-Wenzl projectors"
+    ],
+    [
+      "Steiner PEPS"
+    ],
+    [
+      "Steiner trees"
+    ],
+    [
+      "Tanner graph"
+    ],
+    [
+      "Wen-plaquette ground state"
+    ],
+    [
+      "XXZ spin chain"
+    ],
+    [
+      "Yang--Mills"
+    ],
+    [
+      "bivariate bicycle codes"
+    ],
+    [
+      "boundary hyperscaling"
+    ],
+    [
+      "charge-density-wave"
+    ],
+    [
+      "chiral fermion parity"
+    ],
+    [
+      "chiral triality"
+    ],
+    [
+      "conjugate quadrature variables"
+    ],
+    [
+      "duality-preserving boundary conditions"
+    ],
+    [
+      "elastic scattering"
+    ],
+    [
+      "electron-phonon entanglement"
+    ],
+    [
+      "extended global symmetry"
+    ],
+    [
+      "fermionic modified Villain model"
+    ],
+    [
+      "finite-energy regularization"
+    ],
+    [
+      "four-outcome regional readouts"
+    ],
+    [
+      "four-point structure constants"
+    ],
+    [
+      "gauge-invariant dressed sites"
+    ],
+    [
+      "hardcore-gluon truncation"
+    ],
+    [
+      "infinite modular tensor category"
+    ],
+    [
+      "instanton fluctuation series"
+    ],
+    [
+      "inverse hyperbolic grid code"
+    ],
+    [
+      "logarithmic grid code"
+    ],
+    [
+      "logarithmic negativity"
+    ],
+    [
+      "maximum-likelihood decoding"
+    ],
+    [
+      "nonlocal magic"
+    ],
+    [
+      "nonstabilizer entanglement width"
+    ],
+    [
+      "opposite-helicity photon modes"
+    ],
+    [
+      "perturbative linked-cluster theory"
+    ],
+    [
+      "phonon-induced quantum Zeno effect"
+    ],
+    [
+      "phonon-number measurements"
+    ],
+    [
+      "projected entangled-pair state"
+    ],
+    [
+      "quantum Riemann bilinear identities"
+    ],
+    [
+      "quantum eraser"
+    ],
+    [
+      "quantum low-density parity-check codes"
+    ],
+    [
+      "replica wormholes"
+    ],
+    [
+      "replica-defect formulation"
+    ],
+    [
+      "ring-shaped dc-SQUID array"
+    ],
+    [
+      "second stabilizer R\\'enyi entropy"
+    ],
+    [
+      "self-dual potentials"
+    ],
+    [
+      "spinor twist operators"
+    ],
+    [
+      "squeezing-invariant bosonic code"
+    ],
+    [
+      "stabilizer R\\'enyi entropies"
+    ],
+    [
+      "symmetry-averaged density matrices"
+    ],
+    [
+      "symplectic form"
+    ],
+    [
+      "thinned Airy point process"
+    ],
+    [
+      "tree tensor networks"
+    ],
+    [
+      "two-mode squeezing"
+    ],
+    [
+      "two-port microwave quadrature measurements"
+    ],
+    [
+      "weighted Airy kernel"
+    ]
+  ]
+}
