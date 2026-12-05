@@ -324,11 +324,19 @@ This is the final paragraph with A < B.
             self.assertIn(self.day['date'], self.read(self.audio)['days'])
 
     @unittest.skipUnless(shutil.which('node'), 'Speech export requires Node.js')
-    def test_bare_group_reading_preserves_prose_and_whole_token_boundaries(self):
-        self.day['papers'][0]['title'] = 'Sourced SU(2) instantons'
+    def test_bare_notation_readings_preserve_prose_and_whole_token_boundaries(self):
+        self.day['date'] = '2026-12-02'
+        self.day['papers'] = self.day['papers'][:1]
+        self.day['papers'][0]['title'] = 'Sourced SU(2) and Spin(10) instantons'
         self.day['papers'][0]['summary'] = 'Compare PSU(2), SU(20), SU(2)X, αSU(2), and SU(2).'
+        self.day['papers'][0]['abstract'] = 'We study the [[7,1,3]] and [[30, 8, 3]] codes.'
         before = json.loads(json.dumps(self.day))
-        script = make_script(self.day, [{'latex': 'SU(2)', 'spoken': 'S U two'}])
+        script = make_script(self.day, [
+            {'latex': 'SU(2)', 'spoken': 'S U two'},
+            {'latex': 'Spin(10)', 'spoken': 'spin ten'},
+            {'latex': '[[7,1,3]]', 'spoken': 'seven one three'},
+            {'latex': '[[30, 8, 3]]', 'spoken': 'thirty eight three'},
+        ])
         with tempfile.TemporaryDirectory() as folder:
             folder = Path(folder)
             source = folder / 'days.json'
@@ -338,8 +346,9 @@ This is the final paragraph with A < B.
                            check=True, capture_output=True, timeout=60)
             exported = json.loads((folder / 'text' / (self.day['date'] + '.json')).read_text(encoding='utf-8'))
             heading = next(x for x in exported['items'][0]['sections'] if x['name'] == 'heading')
-            self.assertEqual(heading['text'], 'Sourced S U two instantons')
+            self.assertEqual(heading['text'], 'Sourced S U two and spin ten instantons')
             self.assertIn('Compare PSU(2), SU(20), SU(2)X, αSU(2), and S U two.', exported['text'])
+            self.assertIn('We study the seven one three and thirty eight three codes.', exported['text'])
         self.assertEqual(self.day, before)
 
     def test_group_readings_require_exact_source_outside_delimited_math(self):
@@ -356,6 +365,11 @@ This is the final paragraph with A < B.
         with self.assertRaises(ValueError):
             make_script(self.day, [{'latex': 'SU(2)', 'spoken': 'S U two'}])
         make_script(self.day, [{'latex': '$SU(2)$', 'spoken': 'S U two'}])
+        self.day['papers'][0]['title'] = 'A $[[7,1,3]]$ code'
+        reading = {'latex': '$[[7,1,3]]$', 'spoken': 'seven one three'}
+        with self.assertRaises(ValueError):
+            make_script(self.day, [reading, {**reading, 'latex': '[[7,1,3]]'}])
+        make_script(self.day, [reading])
 
     def test_math_rhythm_rejects_invalid_or_legacy_controls(self):
         self.day['papers'][0]['summary'] = 'The result is $x$.'

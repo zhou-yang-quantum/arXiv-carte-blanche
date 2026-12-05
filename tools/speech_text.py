@@ -21,9 +21,10 @@ def expressions(day):
 
 
 def is_source_bare_math(day, expression):
-    """Allow exact bare assignments and classical group labels such as SU(2)."""
+    """Allow exact bare assignments, group labels, and quantum code parameters."""
     if not re.fullmatch(r'(?:[A-Za-z][A-Za-z0-9_]*\s*=\s*-?\d+(?:\.\d+)?'
-                        r'|(?:SU|SO|Sp|U|O|USp|PSU)\([1-9]\d*\))', expression):
+                        r'|(?:SU|SO|Sp|U|O|USp|PSU|Spin)\([1-9]\d*\)'
+                        r'|\[\[[0-9]+,[ \t]*[0-9]+,[ \t]*[0-9]+\]\])', expression):
         return False
     pattern = re.compile(r'(?<![\w\\])' + re.escape(expression) + r'(?!\w|\.\d)')
     for paper in day['papers']:

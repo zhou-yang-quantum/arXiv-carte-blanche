@@ -18,11 +18,11 @@ Include every distinct expression exactly once; use an empty list if there are
 none or status is insufficient. This small list supplies an audio version by
 replacing only math; do not duplicate or paraphrase the digest's prose.
 
-For exact bare assignments such as c=1 or classical group labels such as SU(2),
-you may also supply an exact source key without math delimiters when that text
-occurs outside an equation. For example, SU(2) can be read as "S U two". Do not
-add a bare key when the notation occurs only inside delimited math: copy that
-whole delimited expression instead. Ordinary prose is not an equation key.
+Optional bare readings cover exact numeric assignments such as c=1, supported
+group labels such as SU(2) or Spin(10), and quantum code parameters such as
+[[7,1,3]]. Copy the exact source key, including its spacing, when it occurs
+outside delimited math. Copy the entire delimited expression when the notation
+occurs inside math. Use bare keys only for these forms.
 
 Use the reader's preferred compact math pronunciation. In a QEC context,
 $[[4,2,2]]$ is "four two two": do not read the brackets, insert "comma", or
