@@ -1,0 +1,108 @@
+{
+  "version": 7,
+  "date": "2026-12-03",
+  "source_hash": "c8ecc8e7c9eca3a8a17fab2417506298dae55da098ca446a769d8e440268a1e9",
+  "pronunciations": [
+    {
+      "latex": "$(2+1)$",
+      "spoken": "two plus one"
+    },
+    {
+      "latex": "$+1$",
+      "spoken": "plus one"
+    },
+    {
+      "latex": "$-1$",
+      "spoken": "minus one"
+    },
+    {
+      "latex": "$2+1$",
+      "spoken": "two plus one"
+    },
+    {
+      "latex": "$2S$",
+      "spoken": "two S"
+    },
+    {
+      "latex": "$K/\\Gamma=1$",
+      "spoken": "K divided by gamma [p] equals [p] one"
+    },
+    {
+      "latex": "$N=4$",
+      "spoken": "N [p] equals [p] four"
+    },
+    {
+      "latex": "$N\\ge 4$",
+      "spoken": "N [p] is greater than or equal to [p] four"
+    },
+    {
+      "latex": "$P(\\omega,k)$",
+      "spoken": "P of omega and k"
+    },
+    {
+      "latex": "$R$",
+      "spoken": "R"
+    },
+    {
+      "latex": "$S \\geq 1$",
+      "spoken": "S [p] is greater than or equal to [p] one"
+    },
+    {
+      "latex": "$\\alpha=1/(2N)$",
+      "spoken": "alpha [p] equals [p] one divided by (two N)"
+    },
+    {
+      "latex": "$\\alpha=1/8$",
+      "spoken": "alpha [p] equals [p] one eighth"
+    },
+    {
+      "latex": "$\\langle v^2\\rangle_\\infty\\sim(J-J_c)^{1/2}$",
+      "spoken": "the expectation value of v squared sub infinity [p] scales as [p] the square root of (J minus J sub C)"
+    },
+    {
+      "latex": "$\\mathbb Z_2$",
+      "spoken": "Z sub two"
+    },
+    {
+      "latex": "$\\mathbb{Z}_N$",
+      "spoken": "Z sub N"
+    },
+    {
+      "latex": "$\\mathcal{C}$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$\\mathrm{Im}~\\omega(k)\\leq\\lvert\\mathrm{Im}~k\\rvert$",
+      "spoken": "the imaginary part of omega of k [p] is less than or equal to [p] the absolute value of the imaginary part of k"
+    },
+    {
+      "latex": "$\\omega(k)$",
+      "spoken": "omega of k"
+    },
+    {
+      "latex": "$\\theta$",
+      "spoken": "theta"
+    },
+    {
+      "latex": "$g$",
+      "spoken": "g"
+    },
+    {
+      "latex": "$h$",
+      "spoken": "h"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "k"
+    },
+    {
+      "latex": "$n\\sim t^{-1/2}$",
+      "spoken": "n [p] scales as [p] t to the minus one half"
+    },
+    {
+      "latex": "$n\\sim t^{-1}$",
+      "spoken": "n [p] scales as [p] t to the minus one"
+    }
+  ],
+  "phrase_groups": []
+}
