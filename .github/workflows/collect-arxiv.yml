@@ -2,6 +2,11 @@ name: Archive arXiv announcements
 
 on:
   workflow_dispatch:
+    inputs:
+      historical_since:
+        description: Recover missing past batches beginning on this date (YYYY-MM-DD)
+        type: string
+        required: false
   schedule:
     # Use UTC hours that fall after the midnight Eastern feed update year-round.
     - cron: '17 7,9,11,13,15 * * 1-5'
@@ -16,7 +21,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
@@ -48,8 +53,32 @@ jobs:
       - name: Capture official arXiv feeds
         id: capture
         if: steps.freshness.outputs.run == 'true'
-        timeout-minutes: 15
-        run: python -u tools/collect_arxiv.py
+        timeout-minutes: ${{ inputs.historical_since && 30 || 15 }}
+        env:
+          HISTORICAL_SINCE: ${{ inputs.historical_since }}
+        run: |
+          if [ -z "$HISTORICAL_SINCE" ]; then
+            python -u tools/collect_arxiv.py
+          else
+            python -u - <<'PY'
+          from datetime import date, datetime, timedelta
+          import json
+          import os
+          from zoneinfo import ZoneInfo
+          from tools import collect_arxiv
+
+          today = datetime.now(ZoneInfo('America/New_York')).date()
+          since = date.fromisoformat(os.environ['HISTORICAL_SINCE'])
+          if not today - timedelta(days=7) <= since < today:
+              raise SystemExit('Select a past date from the last seven calendar days.')
+          root = collect_arxiv.ROOT
+          config = json.loads((root / 'local-pipeline.json').read_text(encoding='utf-8'))
+          start = max(since.isoformat(), config['start_date'])
+          result = collect_arxiv.collect(config['categories'], start, root / 'sources',
+                                         through=(today - timedelta(days=1)).isoformat())
+          print(json.dumps({'captured': result}))
+          PY
+          fi
       - name: Preserve completed downloads even after a later failure
         if: always()
         uses: actions/cache/save@v4
