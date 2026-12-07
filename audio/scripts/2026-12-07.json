@@ -1,0 +1,493 @@
+{
+  "version": 7,
+  "date": "2026-12-07",
+  "source_hash": "1ce9791e48855d81124f3b45b760748227dc2510f32ed3d36e93e3e043c336b9",
+  "pronunciations": [
+    {
+      "latex": "$(1+1)$",
+      "spoken": "one plus one"
+    },
+    {
+      "latex": "$(2+1)$",
+      "spoken": "two plus one"
+    },
+    {
+      "latex": "$(2+1)d$",
+      "spoken": "two plus one dimensional"
+    },
+    {
+      "latex": "$(G,\\chi)$",
+      "spoken": "the ordered pair G and chi"
+    },
+    {
+      "latex": "$0.52$",
+      "spoken": "zero point five two"
+    },
+    {
+      "latex": "$0.59$",
+      "spoken": "zero point five nine"
+    },
+    {
+      "latex": "$0.66$",
+      "spoken": "zero point six six"
+    },
+    {
+      "latex": "$1+1$",
+      "spoken": "one plus one"
+    },
+    {
+      "latex": "$1.22$",
+      "spoken": "one point two two"
+    },
+    {
+      "latex": "$1.27$",
+      "spoken": "one point two seven"
+    },
+    {
+      "latex": "$1.40$",
+      "spoken": "one point four zero"
+    },
+    {
+      "latex": "$1/L$",
+      "spoken": "one divided by L"
+    },
+    {
+      "latex": "$2\\times2$",
+      "spoken": "two by two"
+    },
+    {
+      "latex": "$3 \\times 3$",
+      "spoken": "three by three"
+    },
+    {
+      "latex": "$3d$",
+      "spoken": "three dimensional"
+    },
+    {
+      "latex": "$4$",
+      "spoken": "four"
+    },
+    {
+      "latex": "$7\\%$",
+      "spoken": "seven percent"
+    },
+    {
+      "latex": "$A_{k+1}$",
+      "spoken": "A sub (K plus one)"
+    },
+    {
+      "latex": "$D$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$F$",
+      "spoken": "F"
+    },
+    {
+      "latex": "$G$",
+      "spoken": "G"
+    },
+    {
+      "latex": "$GW$",
+      "spoken": "G W"
+    },
+    {
+      "latex": "$H_1,\\ldots,H_N$",
+      "spoken": "H sub one through H sub N"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N=3$",
+      "spoken": "N [p] equals [p] three"
+    },
+    {
+      "latex": "$N_b$",
+      "spoken": "N sub B"
+    },
+    {
+      "latex": "$N_b=1$",
+      "spoken": "N sub B [p] equals [p] one"
+    },
+    {
+      "latex": "$O(4)$",
+      "spoken": "O four"
+    },
+    {
+      "latex": "$O(N_b^0)$",
+      "spoken": "order (N sub B to the zeroth power)"
+    },
+    {
+      "latex": "$Q_\\alpha$",
+      "spoken": "Q sub alpha"
+    },
+    {
+      "latex": "$SO(4)_{1,-1}$",
+      "spoken": "S O four [p] at levels one and minus one"
+    },
+    {
+      "latex": "$S_{Q_\\alpha}$",
+      "spoken": "S sub (Q sub alpha)"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$\\Lambda = 9.5(2)$",
+      "spoken": "Lambda [p] equals [p] nine point five plus or minus zero point two"
+    },
+    {
+      "latex": "$\\alpha=1/2$",
+      "spoken": "alpha [p] equals [p] one half"
+    },
+    {
+      "latex": "$\\bar g_{ab}$",
+      "spoken": "G bar sub (A B)"
+    },
+    {
+      "latex": "$\\boldsymbol{\\kappa}$",
+      "spoken": "kappa"
+    },
+    {
+      "latex": "$\\chi_a$",
+      "spoken": "chi sub A"
+    },
+    {
+      "latex": "$\\delta n\\!=\\!-2\\bar g_{ab}\\,\\partial_a\\kappa^b$",
+      "spoken": "delta N [p] equals [p] minus two G bar sub (A B) times partial sub A of kappa superscript B"
+    },
+    {
+      "latex": "$\\frac12$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$\\kappa$",
+      "spoken": "kappa"
+    },
+    {
+      "latex": "$\\kappa=2$",
+      "spoken": "kappa [p] equals [p] two"
+    },
+    {
+      "latex": "$\\kappa=k/N_b$",
+      "spoken": "kappa [p] equals [p] K divided by N sub B"
+    },
+    {
+      "latex": "$\\mathbb{Z}_2$",
+      "spoken": "Z sub two"
+    },
+    {
+      "latex": "$\\mathbb{Z}_2\\times\\mathbb{Z}_2$",
+      "spoken": "Z sub two times Z sub two"
+    },
+    {
+      "latex": "$\\mathbb{Z}_N$",
+      "spoken": "Z sub N"
+    },
+    {
+      "latex": "$\\mathcal{R}_\\alpha$",
+      "spoken": "R sub alpha"
+    },
+    {
+      "latex": "$\\mathcal{R}_\\alpha\\equiv S_{Q_\\alpha}\\sigma/(2Q_\\alpha^2)\\ge c_\\star$",
+      "spoken": "R sub alpha [p] is defined as [p] S sub (Q sub alpha) times sigma divided by (two Q sub alpha squared) [p] greater than or equal to [p] C sub star"
+    },
+    {
+      "latex": "$\\mathrm{II}$",
+      "spoken": "two"
+    },
+    {
+      "latex": "$\\mathrm{II}_\\infty$",
+      "spoken": "two infinity"
+    },
+    {
+      "latex": "$\\mathrm{Rep}(D_8)\\simeq\\mathrm{TY}(\\mathbb{Z}_2\\times\\mathbb{Z}_2,\\chi_a,+1)$",
+      "spoken": "the representation category of D sub eight [p] is equivalent to [p] the Tambara Yamagami category of (Z sub two times Z sub two, chi sub A, and plus one)"
+    },
+    {
+      "latex": "$\\mathrm{SO}(4)_{k,-k}$",
+      "spoken": "S O four [p] at levels K and minus K"
+    },
+    {
+      "latex": "$\\mathrm{TY}(G,\\chi,+1)$",
+      "spoken": "the Tambara Yamagami category of (G, chi, and plus one)"
+    },
+    {
+      "latex": "$\\mu=\\frac{3\\pi}{4}$",
+      "spoken": "mu [p] equals [p] three pi divided by four"
+    },
+    {
+      "latex": "$\\nu=1$",
+      "spoken": "nu [p] equals [p] one"
+    },
+    {
+      "latex": "$\\partial P^a/\\partial\\kappa^b\\!=\\!2\\bar g_{ab}$",
+      "spoken": "the partial derivative of P superscript A with respect to kappa superscript B [p] equals [p] two G bar sub (A B)"
+    },
+    {
+      "latex": "$\\sigma$",
+      "spoken": "sigma"
+    },
+    {
+      "latex": "$\\tan(\\frac{\\pi}{2}D)$",
+      "spoken": "the tangent of (pi divided by two times D)"
+    },
+    {
+      "latex": "$^1$",
+      "spoken": "one"
+    },
+    {
+      "latex": "$^2$",
+      "spoken": "two"
+    },
+    {
+      "latex": "$^3$",
+      "spoken": "three"
+    },
+    {
+      "latex": "$c\\approx1$",
+      "spoken": "C [p] is approximately [p] one"
+    },
+    {
+      "latex": "$c\\simeq0.344$",
+      "spoken": "C [p] is approximately [p] zero point three four four"
+    },
+    {
+      "latex": "$c_\\star$",
+      "spoken": "C sub star"
+    },
+    {
+      "latex": "$c_\\star\\simeq0.932$",
+      "spoken": "C sub star [p] is approximately [p] zero point nine three two"
+    },
+    {
+      "latex": "$d = 15$",
+      "spoken": "D [p] equals [p] fifteen"
+    },
+    {
+      "latex": "$d = 5$",
+      "spoken": "D [p] equals [p] five"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$k=1$",
+      "spoken": "K [p] equals [p] one"
+    },
+    {
+      "latex": "$k=2$",
+      "spoken": "K [p] equals [p] two"
+    },
+    {
+      "latex": "$p = 0.2$",
+      "spoken": "P [p] equals [p] zero point two"
+    },
+    {
+      "latex": "$p_{\\text{th}} = 0.962(3)$",
+      "spoken": "P sub threshold [p] equals [p] zero point nine six two plus or minus zero point zero zero three"
+    },
+    {
+      "latex": "$z=1/2$",
+      "spoken": "Z [p] equals [p] one half"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "Ashkin-Teller phase diagram"
+    ],
+    [
+      "Baxter's eight-vertex model"
+    ],
+    [
+      "Berry curvature"
+    ],
+    [
+      "Bose-Einstein condensates"
+    ],
+    [
+      "Chern-Simons-Higgs theories"
+    ],
+    [
+      "Euclidean path integral"
+    ],
+    [
+      "Gaussian continuous quantum measurements"
+    ],
+    [
+      "Ising zig-zag chain"
+    ],
+    [
+      "Jarzynski equality"
+    ],
+    [
+      "Kashiwara--Miwa model"
+    ],
+    [
+      "Keldysh contour"
+    ],
+    [
+      "Klein-Gordon equation"
+    ],
+    [
+      "Kramers-Wannier duality"
+    ],
+    [
+      "Landau--Zener Hamiltonians"
+    ],
+    [
+      "Levin-Wen path integral"
+    ],
+    [
+      "Majorana fermions"
+    ],
+    [
+      "Markovian feedback"
+    ],
+    [
+      "Neural Quantum States"
+    ],
+    [
+      "Pokrovsky--Talapov transition"
+    ],
+    [
+      "Schwinger model"
+    ],
+    [
+      "St\\v{r}eda-type relation"
+    ],
+    [
+      "Standard Model Effective Field Theory"
+    ],
+    [
+      "Thermodynamic uncertainty relations"
+    ],
+    [
+      "Type $\\mathrm{II}_\\infty$ crossed-product factor"
+    ],
+    [
+      "Wilson-Fisher fixed point"
+    ],
+    [
+      "Wiseman-Milburn feedback master equation"
+    ],
+    [
+      "Yang-Baxter equation"
+    ],
+    [
+      "cluster-swap decoder"
+    ],
+    [
+      "conditional stochastic normalising flows"
+    ],
+    [
+      "coupled Temperley--Lieb algebra"
+    ],
+    [
+      "dynamically screened ladder"
+    ],
+    [
+      "effective central charge"
+    ],
+    [
+      "fidelity susceptibility"
+    ],
+    [
+      "first-order phase transition"
+    ],
+    [
+      "fully anisotropic Ashkin--Teller model"
+    ],
+    [
+      "fully chiral transport"
+    ],
+    [
+      "fusion-channel projectors"
+    ],
+    [
+      "generalized entropy"
+    ],
+    [
+      "hard-core polymer gas"
+    ],
+    [
+      "imaginary vector potential"
+    ],
+    [
+      "maximum-likelihood decoder"
+    ],
+    [
+      "minimum-weight clustering"
+    ],
+    [
+      "minimum-weight perfect matching"
+    ],
+    [
+      "modular energy"
+    ],
+    [
+      "multistate Landau--Zener (MLZ) Hamiltonians"
+    ],
+    [
+      "neural quantum states"
+    ],
+    [
+      "non-Markovian bath"
+    ],
+    [
+      "particle-particle $T$-matrix plus exchange"
+    ],
+    [
+      "phase-space integrals"
+    ],
+    [
+      "quantum Zeno crossover"
+    ],
+    [
+      "quantum error correction"
+    ],
+    [
+      "quantum geometric tensor"
+    ],
+    [
+      "real-space renormalisation group"
+    ],
+    [
+      "restricted solid-on-solid realizations"
+    ],
+    [
+      "right ground state"
+    ],
+    [
+      "self-dual toric-code transition"
+    ],
+    [
+      "state-operator correspondence"
+    ],
+    [
+      "statistical mechanics"
+    ],
+    [
+      "string tension"
+    ],
+    [
+      "symmetry-preserving tensor-network renormalization"
+    ],
+    [
+      "tensor-network simulations"
+    ],
+    [
+      "thermodynamic uncertainty relation"
+    ],
+    [
+      "time-reversal-symmetric conductors"
+    ],
+    [
+      "variational quantum dynamics"
+    ]
+  ]
+}
