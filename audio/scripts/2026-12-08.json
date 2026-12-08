@@ -1,0 +1,428 @@
+{
+  "version": 7,
+  "date": "2026-12-08",
+  "source_hash": "fd0a6310162de19ea202a5eeeebd4b01875f0b887ade937566186d6296d75c0a",
+  "pronunciations": [
+    {
+      "latex": "$(Bs^\\kappa)^s$",
+      "spoken": "the quantity (B times S to the kappa) [p] raised to S"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$1/4$",
+      "spoken": "one quarter"
+    },
+    {
+      "latex": "$10^{-2}$",
+      "spoken": "ten to the minus two"
+    },
+    {
+      "latex": "$10^{-3}$",
+      "spoken": "ten to the minus three"
+    },
+    {
+      "latex": "$16$",
+      "spoken": "sixteen"
+    },
+    {
+      "latex": "$18$",
+      "spoken": "eighteen"
+    },
+    {
+      "latex": "$2M\\ge4$",
+      "spoken": "two M [p] is greater than or equal to [p] four"
+    },
+    {
+      "latex": "$3/7$",
+      "spoken": "three sevenths"
+    },
+    {
+      "latex": "$8\\times$",
+      "spoken": "eight times"
+    },
+    {
+      "latex": "$B$",
+      "spoken": "B"
+    },
+    {
+      "latex": "$C (N-2)$",
+      "spoken": "C times (N minus two)"
+    },
+    {
+      "latex": "$C$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$C=7/60$",
+      "spoken": "C [p] equals [p] seven divided by sixty"
+    },
+    {
+      "latex": "$D$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N-2$",
+      "spoken": "N minus two"
+    },
+    {
+      "latex": "$N=2$",
+      "spoken": "N [p] equals [p] two"
+    },
+    {
+      "latex": "$N\\ge 3$",
+      "spoken": "N [p] is greater than or equal to [p] three"
+    },
+    {
+      "latex": "$N_f$",
+      "spoken": "N sub F"
+    },
+    {
+      "latex": "$N_f=4$",
+      "spoken": "N sub F [p] equals [p] four"
+    },
+    {
+      "latex": "$O(N)$",
+      "spoken": "O N"
+    },
+    {
+      "latex": "$O(t\\log^2(t/\\epsilon))$",
+      "spoken": "big O of T times the squared logarithm of (T divided by epsilon)"
+    },
+    {
+      "latex": "$O(t^3)$",
+      "spoken": "big O of T cubed"
+    },
+    {
+      "latex": "$Q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$S^{N-1}$",
+      "spoken": "S to the (N minus one)"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$T_c$",
+      "spoken": "T sub C"
+    },
+    {
+      "latex": "$U(1)$",
+      "spoken": "U one"
+    },
+    {
+      "latex": "$\\beta_{\\rm eff}$",
+      "spoken": "beta sub effective"
+    },
+    {
+      "latex": "$\\beta_{\\rm eff}\\gg 1$",
+      "spoken": "beta sub effective [p] is much greater than [p] one"
+    },
+    {
+      "latex": "$\\ell\\in \\mathbb{Z}^+$",
+      "spoken": "ell [p] belongs to [p] the positive integers"
+    },
+    {
+      "latex": "$\\epsilon$",
+      "spoken": "epsilon"
+    },
+    {
+      "latex": "$\\epsilon:=(4-D)/2$",
+      "spoken": "epsilon [p] is defined as [p] (four minus D) divided by two"
+    },
+    {
+      "latex": "$\\frac{1}{2\\ell+1}$",
+      "spoken": "one divided by (two ell plus one)"
+    },
+    {
+      "latex": "$\\gamma_A$",
+      "spoken": "gamma sub A"
+    },
+    {
+      "latex": "$\\gamma_A^*=-1$",
+      "spoken": "gamma sub A star [p] equals [p] minus one"
+    },
+    {
+      "latex": "$\\gamma_A^*\\geq-\\epsilon$",
+      "spoken": "gamma sub A star [p] is greater than or equal to [p] minus epsilon"
+    },
+    {
+      "latex": "$\\gamma_A^*\\geq0$",
+      "spoken": "gamma sub A star [p] is greater than or equal to [p] zero"
+    },
+    {
+      "latex": "$\\kappa$",
+      "spoken": "kappa"
+    },
+    {
+      "latex": "$\\kappa=4$",
+      "spoken": "kappa [p] equals [p] four"
+    },
+    {
+      "latex": "$\\langle x^2(t)\\rangle=2\\mathfrak{D}t+\\mathcal{O}(1)$",
+      "spoken": "the expectation value of X squared at T [p] equals [p] two D T [p] plus [p] big O of one"
+    },
+    {
+      "latex": "$\\mathrm{T} \\bar{\\mathrm{T}}$",
+      "spoken": "T T bar"
+    },
+    {
+      "latex": "$\\phi^4$",
+      "spoken": "phi to the fourth"
+    },
+    {
+      "latex": "$\\phi_i\\phi_j$",
+      "spoken": "phi sub I times phi sub J"
+    },
+    {
+      "latex": "$\\sim10^{-17}$",
+      "spoken": "approximately ten to the minus seventeen"
+    },
+    {
+      "latex": "$\\sim2\\times10^{-11}$",
+      "spoken": "approximately two times ten to the minus eleven"
+    },
+    {
+      "latex": "$\\tfrac{1}{2}$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$p=1\\times 10^{-3}$",
+      "spoken": "P [p] equals [p] one times ten to the minus three"
+    },
+    {
+      "latex": "$q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$s$",
+      "spoken": "S"
+    },
+    {
+      "latex": "$s\\ge1$",
+      "spoken": "S [p] is greater than or equal to [p] one"
+    },
+    {
+      "latex": "U(1)",
+      "spoken": "U one"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "$Q$-system"
+    ],
+    [
+      "Becchi--Rouet--Stora--Tyutin"
+    ],
+    [
+      "Bethe ansatz equations"
+    ],
+    [
+      "Bose-Hubbard-type models"
+    ],
+    [
+      "CDD factors"
+    ],
+    [
+      "Callan--Rubakov monopole scattering"
+    ],
+    [
+      "Charge-Conserving Circuits"
+    ],
+    [
+      "Chern insulator"
+    ],
+    [
+      "Clifford corrections"
+    ],
+    [
+      "Clifford errors"
+    ],
+    [
+      "Hagedorn branch point"
+    ],
+    [
+      "Hagedorn singularity"
+    ],
+    [
+      "Kagome Rydberg atom array"
+    ],
+    [
+      "Lieb-Robinson"
+    ],
+    [
+      "Magic-state preparation"
+    ],
+    [
+      "Maldacena--Ludwig"
+    ],
+    [
+      "Maldacena-Ludwig"
+    ],
+    [
+      "Maldacena–Ludwig"
+    ],
+    [
+      "Matrix product state simulations"
+    ],
+    [
+      "Non-Normal Kinetic Theory"
+    ],
+    [
+      "Nonlinear Sigma Model"
+    ],
+    [
+      "Out-of-time-ordered correlators"
+    ],
+    [
+      "Pauli stabilizer operations"
+    ],
+    [
+      "Pauli term"
+    ],
+    [
+      "Pauli-path"
+    ],
+    [
+      "Polyakov action"
+    ],
+    [
+      "Reflection positivity"
+    ],
+    [
+      "Rydberg quantum simulator"
+    ],
+    [
+      "Schwinger bosons"
+    ],
+    [
+      "Schwinger model"
+    ],
+    [
+      "Steane code"
+    ],
+    [
+      "Trapped-Ion Processor"
+    ],
+    [
+      "U(1) lattice gauge theory"
+    ],
+    [
+      "Wilsonian renormalization group flow"
+    ],
+    [
+      "Wronskian formulation"
+    ],
+    [
+      "XYZ spin chain"
+    ],
+    [
+      "atomic buses"
+    ],
+    [
+      "bivariate bicycle codes"
+    ],
+    [
+      "bulk-boundary entanglement"
+    ],
+    [
+      "controlled-NOT"
+    ],
+    [
+      "deconfined quantum criticality"
+    ],
+    [
+      "detector error model"
+    ],
+    [
+      "digital quantum simulation algorithm"
+    ],
+    [
+      "erasure-dominated gate noise"
+    ],
+    [
+      "finite projective geometry"
+    ],
+    [
+      "hidden gaplessness"
+    ],
+    [
+      "hypergraph-product codes"
+    ],
+    [
+      "local displacement operator"
+    ],
+    [
+      "magic state preparation protocols"
+    ],
+    [
+      "magic-state preparation"
+    ],
+    [
+      "matrix product state wavepacket simulations"
+    ],
+    [
+      "matrix product states"
+    ],
+    [
+      "memory kernel"
+    ],
+    [
+      "nonlinear sigma model"
+    ],
+    [
+      "out-of-time-ordered correlators"
+    ],
+    [
+      "pseudospectral gap"
+    ],
+    [
+      "quantum low-density parity-check codes"
+    ],
+    [
+      "quantum spin liquids"
+    ],
+    [
+      "spinon--string dynamics"
+    ],
+    [
+      "spinon–antispinon annihilation"
+    ],
+    [
+      "spinon–string collisions"
+    ],
+    [
+      "symmetry-protected topological phase"
+    ],
+    [
+      "syndrome-extraction schedule"
+    ],
+    [
+      "thermodynamic Bethe ansatz"
+    ],
+    [
+      "time vortices"
+    ],
+    [
+      "trace anomaly"
+    ],
+    [
+      "transfer-matrix fusion"
+    ],
+    [
+      "twisted-sector excitation"
+    ],
+    [
+      "two-channel Kondo"
+    ]
+  ]
+}
