@@ -35,20 +35,27 @@ jobs:
           restore-keys: arxiv-feeds-v1-
       - name: Check collector and recovery handling
         run: python -m unittest discover -s tests -p 'test_collector*.py'
-      - name: Check daily archive freshness
+      - name: Select the requested announcement date
         id: freshness
         env:
           EVENT_NAME: ${{ github.event_name }}
+          HISTORICAL_SINCE: ${{ inputs.historical_since }}
         run: |
           python - <<'PY'
-          from datetime import datetime
+          from datetime import date, datetime, timedelta
           from pathlib import Path
           from zoneinfo import ZoneInfo
           import os
-          today = datetime.now(ZoneInfo('America/New_York')).date().isoformat()
-          run = os.environ['EVENT_NAME'] != 'schedule' or not Path('sources', today + '.json').exists()
+          today = datetime.now(ZoneInfo('America/New_York')).date()
+          historical = os.environ['HISTORICAL_SINCE']
+          requested = date.fromisoformat(historical) if historical else today
+          if historical and not today - timedelta(days=7) <= requested < today:
+              raise SystemExit('Select a past date from the last seven calendar days.')
+          run = os.environ['EVENT_NAME'] != 'schedule' or not Path('sources', f'{requested}.json').exists()
+          print(f'Requested announcement date: {requested}')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
-              output.write('run=' + str(run).lower() + '\n')
+              output.write(f'requested={requested}\nyesterday={today - timedelta(days=1)}\n')
+              output.write(f'run={str(run).lower()}\n')
           PY
       - name: Capture official arXiv feeds
         id: capture
@@ -56,26 +63,22 @@ jobs:
         timeout-minutes: ${{ inputs.historical_since && 30 || 15 }}
         env:
           HISTORICAL_SINCE: ${{ inputs.historical_since }}
+          REQUESTED_DATE: ${{ steps.freshness.outputs.requested }}
+          YESTERDAY: ${{ steps.freshness.outputs.yesterday }}
         run: |
           if [ -z "$HISTORICAL_SINCE" ]; then
             python -u tools/collect_arxiv.py
           else
             python -u - <<'PY'
-          from datetime import date, datetime, timedelta
           import json
           import os
-          from zoneinfo import ZoneInfo
           from tools import collect_arxiv
 
-          today = datetime.now(ZoneInfo('America/New_York')).date()
-          since = date.fromisoformat(os.environ['HISTORICAL_SINCE'])
-          if not today - timedelta(days=7) <= since < today:
-              raise SystemExit('Select a past date from the last seven calendar days.')
           root = collect_arxiv.ROOT
           config = json.loads((root / 'local-pipeline.json').read_text(encoding='utf-8'))
-          start = max(since.isoformat(), config['start_date'])
+          start = max(os.environ['REQUESTED_DATE'], config['start_date'])
           result = collect_arxiv.collect(config['categories'], start, root / 'sources',
-                                         through=(today - timedelta(days=1)).isoformat())
+                                         through=os.environ['YESTERDAY'])
           print(json.dumps({'captured': result}))
           PY
           fi
@@ -99,3 +102,23 @@ jobs:
             if git push; then exit 0; fi
           done
           exit 1
+      - name: Verify the requested snapshot on GitHub main
+        env:
+          REQUESTED_DATE: ${{ steps.freshness.outputs.requested }}
+        run: |
+          git fetch --no-tags origin main
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+          from tools.local_pipeline import validate_snapshot
+
+          day = os.environ['REQUESTED_DATE']
+          path = f'sources/{day}.json'
+          archived = subprocess.run(['git', 'show', f'FETCH_HEAD:{path}'], capture_output=True, check=False)
+          if archived.returncode:
+              raise SystemExit(f'::error::The requested source snapshot {path} is missing from GitHub main.')
+          snapshot = validate_snapshot(json.loads(archived.stdout), day)
+          outcome = 'verified no announcements' if snapshot.get('no_announcements') else f'{len(snapshot["papers"])} eligible papers'
+          print(f'Verified {path} on GitHub main with {outcome}.')
+          PY

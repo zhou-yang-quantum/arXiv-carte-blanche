@@ -32,6 +32,8 @@ jobs:
     outputs:
       audio_result: ${{ steps.audio.outcome }}
       audio_dependencies_result: ${{ steps.audio_dependencies.outcome }}
+      archive_sha256: ${{ steps.archive.outputs.sha256 }}
+      latest_date: ${{ steps.archive.outputs.latest_date }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v4
@@ -89,6 +91,20 @@ jobs:
             python tools/generate_audio.py "${audio_options[@]}"
           fi
       - run: npm run build
+      - name: Record the archive being deployed
+        id: archive
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          import json
+          import os
+
+          payload = Path('dist/data/archive.json').read_bytes()
+          latest = json.loads(payload)['days'][0]['date']
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write(f'sha256={hashlib.sha256(payload).hexdigest()}\nlatest_date={latest}\n')
+          PY
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
@@ -104,6 +120,29 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Verify the archive served by GitHub Pages
+        timeout-minutes: 5
+        shell: bash
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+          ARCHIVE_SHA256: ${{ needs.build.outputs.archive_sha256 }}
+          LATEST_DATE: ${{ needs.build.outputs.latest_date }}
+        run: |
+          archive=$(mktemp)
+          trap 'rm -f -- "$archive"' EXIT
+          for attempt in {1..8}; do
+            url="${PAGES_URL%/}/data/archive.json?verify=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-${attempt}"
+            if curl --fail --silent --show-error --location --connect-timeout 10 --max-time 20 \
+                --header 'Cache-Control: no-cache' --output "$archive" "$url" &&
+                printf '%s  %s\n' "$ARCHIVE_SHA256" "$archive" | sha256sum --check --status; then
+              echo "Verified the live archive for ${LATEST_DATE}."
+              exit 0
+            fi
+            echo "Waiting for the deployed archive to reach GitHub Pages (attempt ${attempt}/8)."
+            if [ "$attempt" -lt 8 ]; then sleep 12; fi
+          done
+          echo "::error::GitHub Pages did not serve the expected digest archive for ${LATEST_DATE}."
+          exit 1
   audio-status:
     name: Verify audio outcome
     runs-on: ubuntu-24.04
