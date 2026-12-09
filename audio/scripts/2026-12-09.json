@@ -1,0 +1,212 @@
+{
+  "version": 7,
+  "date": "2026-12-09",
+  "source_hash": "eb624afb6226dab97c9b22af6b943adad21b836c0aa047e0b02d3700f0b4b595",
+  "pronunciations": [
+    {
+      "latex": "$1$",
+      "spoken": "one"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$10^{-3}$",
+      "spoken": "ten to the minus three"
+    },
+    {
+      "latex": "$2r$",
+      "spoken": "two R"
+    },
+    {
+      "latex": "$K=2$",
+      "spoken": "K [p] equals [p] two"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N=2$",
+      "spoken": "N [p] equals [p] two"
+    },
+    {
+      "latex": "$N=3$",
+      "spoken": "N [p] equals [p] three"
+    },
+    {
+      "latex": "$O(2)$",
+      "spoken": "O two"
+    },
+    {
+      "latex": "$O(N)$",
+      "spoken": "O of N"
+    },
+    {
+      "latex": "$O(Wf+f^{3/2})$",
+      "spoken": "big O of (W times F plus F to the three halves)"
+    },
+    {
+      "latex": "$O(n)$",
+      "spoken": "O of N"
+    },
+    {
+      "latex": "$R$",
+      "spoken": "R"
+    },
+    {
+      "latex": "$SU(2)$",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$V_{(r,s)}$",
+      "spoken": "V sub (R S)"
+    },
+    {
+      "latex": "$W$",
+      "spoken": "W"
+    },
+    {
+      "latex": "$W=\\Omega(\\sqrt{f})$",
+      "spoken": "W [p] equals [p] big Omega of the square root of F"
+    },
+    {
+      "latex": "$X$",
+      "spoken": "X"
+    },
+    {
+      "latex": "$Z$",
+      "spoken": "Z"
+    },
+    {
+      "latex": "$[[27,1,3]]$",
+      "spoken": "twenty seven one three"
+    },
+    {
+      "latex": "$[[n,k]]$",
+      "spoken": "N K"
+    },
+    {
+      "latex": "$\\Omega(L)$",
+      "spoken": "big Omega of L"
+    },
+    {
+      "latex": "$\\Omega(N^3)$",
+      "spoken": "big Omega of N cubed"
+    },
+    {
+      "latex": "$\\Omega(d)$",
+      "spoken": "big Omega of D"
+    },
+    {
+      "latex": "$\\Theta(f)$",
+      "spoken": "Theta of F"
+    },
+    {
+      "latex": "$\\Theta(f^2)$",
+      "spoken": "Theta of F squared"
+    },
+    {
+      "latex": "$\\lvert+\\rangle$",
+      "spoken": "ket plus"
+    },
+    {
+      "latex": "$\\mathbb{Z}_N$",
+      "spoken": "Z sub N"
+    },
+    {
+      "latex": "$\\mathcal N=4$",
+      "spoken": "N [p] equals [p] four"
+    },
+    {
+      "latex": "$\\mathsf{T}$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$\\mathsf{T}^\\dagger$",
+      "spoken": "T dagger"
+    },
+    {
+      "latex": "$\\rho(p)=(1-p)\\rho_a+p\\rho_b$",
+      "spoken": "rho of P [p] equals [p] (one minus P) times rho sub A [p] plus [p] P times rho sub B"
+    },
+    {
+      "latex": "$\\rho(p)\\not\\longrightarrow\\rho(q)$",
+      "spoken": "rho of P [p] cannot be transformed into [p] rho of Q"
+    },
+    {
+      "latex": "$\\rho_a$",
+      "spoken": "rho sub A"
+    },
+    {
+      "latex": "$\\rho_b$",
+      "spoken": "rho sub B"
+    },
+    {
+      "latex": "$\\varepsilon$",
+      "spoken": "epsilon"
+    },
+    {
+      "latex": "$\\widetilde{O}(n^4)$",
+      "spoken": "O tilde of N to the fourth"
+    },
+    {
+      "latex": "$_2$",
+      "spoken": "sub two"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$d=2+1$",
+      "spoken": "D [p] equals [p] two plus one"
+    },
+    {
+      "latex": "$d=\\Theta(N^2)$",
+      "spoken": "D [p] equals [p] Theta of N squared"
+    },
+    {
+      "latex": "$f=O(\\log(WT/\\varepsilon))$",
+      "spoken": "F [p] equals [p] big O of the logarithm of (W times T divided by epsilon)"
+    },
+    {
+      "latex": "$k=\\Theta(N)$",
+      "spoken": "K [p] equals [p] Theta of N"
+    },
+    {
+      "latex": "$kd=O(n)$",
+      "spoken": "K times D [p] equals [p] O of N"
+    },
+    {
+      "latex": "$n=\\Theta(N^3)$",
+      "spoken": "N [p] equals [p] Theta of N cubed"
+    },
+    {
+      "latex": "$p$",
+      "spoken": "P"
+    },
+    {
+      "latex": "$r=0$",
+      "spoken": "R [p] equals [p] zero"
+    },
+    {
+      "latex": "$r>0$",
+      "spoken": "R [p] greater than [p] zero"
+    },
+    {
+      "latex": "U(1)",
+      "spoken": "U one"
+    },
+    {
+      "latex": "\\(s\\)",
+      "spoken": "S"
+    }
+  ],
+  "phrase_groups": []
+}
