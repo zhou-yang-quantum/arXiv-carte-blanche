@@ -1,0 +1,509 @@
+{
+  "version": 7,
+  "date": "2026-12-10",
+  "source_hash": "417c95a69a6edab6c053d55d4f60209690dfce2bbd536a540c99fc93683f3a1d",
+  "pronunciations": [
+    {
+      "latex": "$(\\sqrt{N})^4$",
+      "spoken": "the square root of N [p] raised to the fourth power"
+    },
+    {
+      "latex": "$-(1+2\\sigma)$",
+      "spoken": "minus the quantity (one plus two sigma)"
+    },
+    {
+      "latex": "$0$",
+      "spoken": "zero"
+    },
+    {
+      "latex": "$0.07$",
+      "spoken": "zero point zero seven"
+    },
+    {
+      "latex": "$0.504302607\\ldots$",
+      "spoken": "zero point five zero four three zero two six zero seven [p] and so on"
+    },
+    {
+      "latex": "$1.0\\times10^{-4}$",
+      "spoken": "one point zero times ten to the minus four"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$1/4\\leq\\sigma\\leq2$",
+      "spoken": "one quarter [p] is less than or equal to sigma [p] which is less than or equal to two"
+    },
+    {
+      "latex": "$2d-1$",
+      "spoken": "two D [p] minus [p] one"
+    },
+    {
+      "latex": "$3.00\\pm0.01$",
+      "spoken": "three point zero zero [p] plus or minus [p] zero point zero one"
+    },
+    {
+      "latex": "$5\\times10^{-6}$",
+      "spoken": "five times ten to the minus six"
+    },
+    {
+      "latex": "$6\\times10^{-5}$",
+      "spoken": "six times ten to the minus five"
+    },
+    {
+      "latex": "$A_4^*$",
+      "spoken": "A sub four star"
+    },
+    {
+      "latex": "$G$",
+      "spoken": "G"
+    },
+    {
+      "latex": "$J$",
+      "spoken": "J"
+    },
+    {
+      "latex": "$J=0$",
+      "spoken": "J [p] equals [p] zero"
+    },
+    {
+      "latex": "$J\\ne 0$",
+      "spoken": "J [p] is not equal to [p] zero"
+    },
+    {
+      "latex": "$K$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$L=2048$",
+      "spoken": "L [p] equals [p] two thousand forty-eight"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N=\\infty$",
+      "spoken": "N [p] equals [p] infinity"
+    },
+    {
+      "latex": "$N_f$",
+      "spoken": "N sub F"
+    },
+    {
+      "latex": "$N_f/N$",
+      "spoken": "N sub F divided by N"
+    },
+    {
+      "latex": "$N_s$",
+      "spoken": "N sub S"
+    },
+    {
+      "latex": "$O(1/r^\\alpha)$",
+      "spoken": "order (one divided by R to the power alpha)"
+    },
+    {
+      "latex": "$R$",
+      "spoken": "R"
+    },
+    {
+      "latex": "$R< K$",
+      "spoken": "R [p] is less than [p] K"
+    },
+    {
+      "latex": "$R>1$",
+      "spoken": "R [p] is greater than [p] one"
+    },
+    {
+      "latex": "$R\\to 0$",
+      "spoken": "R [p] tends to [p] zero"
+    },
+    {
+      "latex": "$R\\to 1$",
+      "spoken": "R [p] tends to [p] one"
+    },
+    {
+      "latex": "$T\\bar T$",
+      "spoken": "T T bar"
+    },
+    {
+      "latex": "$T\\bar{T}$",
+      "spoken": "T T bar"
+    },
+    {
+      "latex": "$\\alpha$",
+      "spoken": "alpha"
+    },
+    {
+      "latex": "$\\alpha>2$",
+      "spoken": "alpha [p] is greater than [p] two"
+    },
+    {
+      "latex": "$\\eta$",
+      "spoken": "eta"
+    },
+    {
+      "latex": "$\\hbar c_s/k_B R$",
+      "spoken": "h bar times C sub S [p] divided by (K sub B times R)"
+    },
+    {
+      "latex": "$\\kappa$",
+      "spoken": "kappa"
+    },
+    {
+      "latex": "$\\kappa=4G$",
+      "spoken": "kappa [p] equals [p] four G"
+    },
+    {
+      "latex": "$\\ln^2 L$",
+      "spoken": "the square of the natural logarithm of L"
+    },
+    {
+      "latex": "$\\mathcal{N}=4$",
+      "spoken": "N [p] equals [p] four"
+    },
+    {
+      "latex": "$\\mathscr{J}$",
+      "spoken": "J"
+    },
+    {
+      "latex": "$\\mathscr{J}_\\lambda$",
+      "spoken": "J sub lambda"
+    },
+    {
+      "latex": "$\\mu$",
+      "spoken": "micro"
+    },
+    {
+      "latex": "$\\nu \\simeq 1.80$",
+      "spoken": "nu [p] is approximately [p] one point eight zero"
+    },
+    {
+      "latex": "$\\nu \\simeq 2.4$",
+      "spoken": "nu [p] is approximately [p] two point four"
+    },
+    {
+      "latex": "$\\nu$",
+      "spoken": "nu"
+    },
+    {
+      "latex": "$\\phi^4$",
+      "spoken": "phi to the fourth"
+    },
+    {
+      "latex": "$\\tau_{\\mathrm{mem}} \\sim\\exp(aN_s^b)$",
+      "spoken": "tau sub mem [p] scales as [p] the exponential of (A times N sub S to the power B)"
+    },
+    {
+      "latex": "$\\theta$",
+      "spoken": "theta"
+    },
+    {
+      "latex": "$^+$",
+      "spoken": "plus"
+    },
+    {
+      "latex": "$b=\\log_K R$",
+      "spoken": "B [p] equals [p] log base K of R"
+    },
+    {
+      "latex": "$c$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$c=-2$",
+      "spoken": "C [p] equals [p] minus two"
+    },
+    {
+      "latex": "$c^2$",
+      "spoken": "C squared"
+    },
+    {
+      "latex": "$c_s$",
+      "spoken": "C sub S"
+    },
+    {
+      "latex": "$c_{\\rm eff}$",
+      "spoken": "C sub effective"
+    },
+    {
+      "latex": "$c_{\\rm eff}=1$",
+      "spoken": "C sub effective [p] equals [p] one"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$d^2$",
+      "spoken": "D squared"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$r^{-(1+\\sigma)}$",
+      "spoken": "R to the power (minus the quantity one plus sigma)"
+    },
+    {
+      "latex": "$sl(2,\\mathbb{R})$",
+      "spoken": "the Lie algebra S L two over the reals"
+    },
+    {
+      "latex": "$|\\sin(\\theta/2)|^3$",
+      "spoken": "the absolute value of the sine of (theta divided by two) [p] cubed"
+    },
+    {
+      "latex": "SU(N)",
+      "spoken": "S U of N"
+    },
+    {
+      "latex": "[[144,12,12]]",
+      "spoken": "one hundred forty-four twelve twelve"
+    },
+    {
+      "latex": "[[288,12,18]]",
+      "spoken": "two hundred eighty-eight twelve eighteen"
+    },
+    {
+      "latex": "[[300,60,14]]",
+      "spoken": "three hundred sixty fourteen"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "$T\\bar{T}$ deformation"
+    ],
+    [
+      "$\\mathcal{N}=4$ super Yang-Mills"
+    ],
+    [
+      "Binder cumulant"
+    ],
+    [
+      "Bose--Einstein condensates"
+    ],
+    [
+      "Cayley tree"
+    ],
+    [
+      "Feynman Integral Reduction"
+    ],
+    [
+      "Feynman integral reduction"
+    ],
+    [
+      "Finite-Size Scaling"
+    ],
+    [
+      "GHZ states"
+    ],
+    [
+      "Gaussian tomography"
+    ],
+    [
+      "Grassmann derivatives"
+    ],
+    [
+      "Greenberger-Horne-Zeilinger"
+    ],
+    [
+      "Guided Frontier"
+    ],
+    [
+      "Infinite Boundary Conditions"
+    ],
+    [
+      "Kardar-Parisi-Zhang physics"
+    ],
+    [
+      "Lieb--Robinson bounds"
+    ],
+    [
+      "Lieb-Robinson bounds"
+    ],
+    [
+      "Majorana chain"
+    ],
+    [
+      "Majorana-chain model"
+    ],
+    [
+      "Newton-polytope geometry"
+    ],
+    [
+      "Sympathetic Cooling"
+    ],
+    [
+      "Veneziano limit"
+    ],
+    [
+      "Wigner-function entry"
+    ],
+    [
+      "Zamolodchikov's $c$-function"
+    ],
+    [
+      "belief propagation (BP)"
+    ],
+    [
+      "conformal invariance"
+    ],
+    [
+      "critical-point quotient ring"
+    ],
+    [
+      "detector graph"
+    ],
+    [
+      "dissipative oscillator reset"
+    ],
+    [
+      "driven-dissipative polariton fluid"
+    ],
+    [
+      "effective kinetic theory"
+    ],
+    [
+      "electromagnetically induced transparency"
+    ],
+    [
+      "entanglement depth"
+    ],
+    [
+      "exceptional point (EP)"
+    ],
+    [
+      "exceptional-point crossover"
+    ],
+    [
+      "finite-size scaling"
+    ],
+    [
+      "gradient expansion"
+    ],
+    [
+      "infinite boundary conditions"
+    ],
+    [
+      "integration-by-parts identities"
+    ],
+    [
+      "large $N$ twisted volume reduction"
+    ],
+    [
+      "linearized collision operator"
+    ],
+    [
+      "logarithmic Jordan blocks"
+    ],
+    [
+      "logarithmic negativity"
+    ],
+    [
+      "long-range order"
+    ],
+    [
+      "magic states"
+    ],
+    [
+      "matrix product state"
+    ],
+    [
+      "measurement-induced phase transitions"
+    ],
+    [
+      "morphing surface code"
+    ],
+    [
+      "non-hydrodynamic excitations"
+    ],
+    [
+      "noncontextual ancillas"
+    ],
+    [
+      "nonlinear sigma model"
+    ],
+    [
+      "nonreciprocal majority-vote rule"
+    ],
+    [
+      "operator product expansions"
+    ],
+    [
+      "orientifold planar equivalence"
+    ],
+    [
+      "oscillatory exchange"
+    ],
+    [
+      "overdamped relaxation"
+    ],
+    [
+      "partition-function zero-freeness"
+    ],
+    [
+      "quantum belief propagation"
+    ],
+    [
+      "quantum fluids of light"
+    ],
+    [
+      "quantum low-density parity-check (qLDPC) memories"
+    ],
+    [
+      "renormalization-group eigenvalue"
+    ],
+    [
+      "self-avoiding walks"
+    ],
+    [
+      "shear viscosity"
+    ],
+    [
+      "single-coherence X states"
+    ],
+    [
+      "single-phonon injection"
+    ],
+    [
+      "spontaneous magnetization"
+    ],
+    [
+      "stabilizer measurements"
+    ],
+    [
+      "stress tensor"
+    ],
+    [
+      "stretched-exponential memory time"
+    ],
+    [
+      "surface code lattice surgery"
+    ],
+    [
+      "symmetry class DIII"
+    ],
+    [
+      "symplectic fermion"
+    ],
+    [
+      "twist-eater matrices"
+    ],
+    [
+      "twisted Eguchi-Kawai model"
+    ],
+    [
+      "universal conductance fluctuations"
+    ],
+    [
+      "vacuum entanglement"
+    ]
+  ]
+}
