@@ -23,7 +23,7 @@ def expressions(day):
 def is_source_bare_math(day, expression):
     """Allow exact bare assignments, group labels, and quantum code parameters."""
     if not re.fullmatch(r'(?:[A-Za-z][A-Za-z0-9_]*\s*=\s*-?\d+(?:\.\d+)?'
-                        r'|(?:SU|SO|Sp|U|O|USp|PSU|Spin)\([1-9]\d*\)'
+                        r'|(?:SU|SO|Sp|U|O|USp|PSU|Spin)\((?:[1-9]\d*|[A-Z])\)'
                         r'|\[\[[0-9]+,[ \t]*[0-9]+,[ \t]*[0-9]+\]\])', expression):
         return False
     pattern = re.compile(r'(?<![\w\\])' + re.escape(expression) + r'(?!\w|\.\d)')
@@ -36,11 +36,11 @@ def is_source_bare_math(day, expression):
     return False
 
 
-def source_pronunciations(day, pronunciations, on_rekey=None):
-    """Copy exact source keys for unique matches differing only in final prose punctuation.
+def source_pronunciations(day, pronunciations, on_rekey=None, on_skip=None):
+    """Align equation keys and discard unused optional bare readings.
 
-    Formula tokens, case, and delimiters remain unchanged. This does not invent
-    missing readings; make_script still requires complete exact coverage.
+    Only unique punctuation variants can supply a required reading. Keep
+    unresolved formula keys for make_script to validate.
     """
     if not isinstance(pronunciations, list):
         raise ValueError('Audio needs an equation pronunciation list')
@@ -66,7 +66,18 @@ def source_pronunciations(day, pronunciations, on_rekey=None):
             replacements[expression] = candidates[0]
             if on_rekey is not None:
                 on_rekey(expression, candidates[0])
-    return [{**entry, 'latex': replacements.get(entry['latex'], entry['latex'])} for entry in pronunciations]
+    aligned = [{**entry, 'latex': replacements.get(entry['latex'], entry['latex'])} for entry in pronunciations]
+    if not expected.issubset(entry['latex'] for entry in aligned):
+        return aligned
+
+    readings = []
+    for entry in aligned:
+        expression = entry['latex']
+        if not expression.strip() or re.search(r'[$\\]', expression) or is_source_bare_math(day, expression):
+            readings.append(entry)
+        elif on_skip is not None:
+            on_skip(expression)
+    return readings
 
 
 def phrase_map(phrase_groups):

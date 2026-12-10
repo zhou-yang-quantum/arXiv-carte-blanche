@@ -18,7 +18,7 @@ function decodeTexLetters(text) {
     .replace(/\\'(?:\{([A-Za-z])\}|([A-Za-z]))/g, (_, braced, letter) => ((braced ?? letter) + '\u0301').normalize('NFC'));
 }
 function speechPattern(substitutions) {
-  const bareNotation = /^(?:[A-Za-z][A-Za-z0-9_]*\s*=\s*-?\d+(?:\.\d+)?|(?:SU|SO|Sp|U|O|USp|PSU|Spin)\([1-9]\d*\)|\[\[[0-9]+,[ \t]*[0-9]+,[ \t]*[0-9]+\]\])$/;
+  const bareNotation = /^(?:[A-Za-z][A-Za-z0-9_]*\s*=\s*-?\d+(?:\.\d+)?|(?:SU|SO|Sp|U|O|USp|PSU|Spin)\((?:[1-9]\d*|[A-Z])\)|\[\[[0-9]+,[ \t]*[0-9]+,[ \t]*[0-9]+\]\])$/;
   const bare = [...substitutions.keys()].filter(key => bareNotation.test(key))
     .sort((a, b) => b.length - a.length).map(key => key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
   return new RegExp(reading.mathPattern.source + (bare.length ? '|(?<![\\p{L}\\p{N}_\\\\])(?:' + bare.join('|') + ')(?![\\p{L}\\p{N}_]|\\.[0-9])' : ''), 'gu');

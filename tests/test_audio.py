@@ -286,6 +286,21 @@ This is the final paragraph with A < B.
         with self.assertRaises(ValueError):
             make_script(self.day, source_pronunciations(self.day, []))
 
+    def test_draft_can_skip_an_unused_bare_reading_when_equations_are_covered(self):
+        self.day['papers'][0]['summary'] = 'An SU(N) theory has $x^2$ states.'
+        required = {'latex': '$x^2$', 'spoken': 'x squared'}
+        sourced = {'latex': 'SU(N)', 'spoken': 'S U of N'}
+        unused = {'latex': 'SU(3)', 'spoken': 'S U of three'}
+        extra_formula = {'latex': '$y^2$', 'spoken': 'y squared'}
+        skipped = []
+        corrected = source_pronunciations(self.day, [required, sourced, unused], on_skip=skipped.append)
+        self.assertEqual(corrected, [required, sourced])
+        self.assertEqual(skipped, ['SU(3)'])
+        make_script(self.day, corrected)
+        for invalid in ([sourced, unused], [required, sourced, extra_formula]):
+            with self.subTest(readings=invalid), self.assertRaises(ValueError):
+                make_script(self.day, source_pronunciations(self.day, invalid))
+
     @unittest.skipUnless(shutil.which('node'), 'Speech export requires Node.js')
     def test_exact_bare_equation_reading_is_validated_and_exported(self):
         self.day['papers'][0]['title'] = 'Spectral gaps above c=1'
@@ -329,11 +344,12 @@ This is the final paragraph with A < B.
         self.day['papers'] = self.day['papers'][:1]
         self.day['papers'][0]['title'] = 'Sourced SU(2) and Spin(10) instantons'
         self.day['papers'][0]['summary'] = 'Compare PSU(2), SU(20), SU(2)X, αSU(2), and SU(2).'
-        self.day['papers'][0]['abstract'] = 'We study the [[7,1,3]] and [[30, 8, 3]] codes.'
+        self.day['papers'][0]['abstract'] = 'We study the [[7,1,3]] and [[30, 8, 3]] codes for SU(N).'
         before = json.loads(json.dumps(self.day))
         script = make_script(self.day, [
             {'latex': 'SU(2)', 'spoken': 'S U two'},
             {'latex': 'Spin(10)', 'spoken': 'spin ten'},
+            {'latex': 'SU(N)', 'spoken': 'S U of N'},
             {'latex': '[[7,1,3]]', 'spoken': 'seven one three'},
             {'latex': '[[30, 8, 3]]', 'spoken': 'thirty eight three'},
         ])
@@ -348,7 +364,7 @@ This is the final paragraph with A < B.
             heading = next(x for x in exported['items'][0]['sections'] if x['name'] == 'heading')
             self.assertEqual(heading['text'], 'Sourced S U two and spin ten instantons')
             self.assertIn('Compare PSU(2), SU(20), SU(2)X, αSU(2), and S U two.', exported['text'])
-            self.assertIn('We study the seven one three and thirty eight three codes.', exported['text'])
+            self.assertIn('We study the seven one three and thirty eight three codes for S U of N.', exported['text'])
         self.assertEqual(self.day, before)
 
     def test_group_readings_require_exact_source_outside_delimited_math(self):

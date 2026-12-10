@@ -19,7 +19,7 @@ none or status is insufficient. This small list supplies an audio version by
 replacing only math; do not duplicate or paraphrase the digest's prose.
 
 Optional bare readings cover exact numeric assignments such as c=1, supported
-group labels such as SU(2) or Spin(10), and quantum code parameters such as
+group labels such as SU(2), SU(N), or Spin(10), and quantum code parameters such as
 [[7,1,3]]. Copy the exact source key, including its spacing, when it occurs
 outside delimited math. Copy the entire delimited expression when the notation
 occurs inside math. Use bare keys only for these forms.
