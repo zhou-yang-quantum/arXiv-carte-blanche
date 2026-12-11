@@ -1,0 +1,232 @@
+{
+  "version": 7,
+  "date": "2026-12-11",
+  "source_hash": "8bdb9feb9c5e896e67befe44e38b4cccc1ae59a6fea8bd24e32cb164c5d0de20",
+  "pronunciations": [
+    {
+      "latex": "$(L-1)$",
+      "spoken": "(L minus one)"
+    },
+    {
+      "latex": "$1$",
+      "spoken": "one"
+    },
+    {
+      "latex": "$1+1$",
+      "spoken": "one plus one"
+    },
+    {
+      "latex": "$1.1$",
+      "spoken": "one point one"
+    },
+    {
+      "latex": "$1.33$",
+      "spoken": "one point three three"
+    },
+    {
+      "latex": "$11.16$",
+      "spoken": "eleven point one six"
+    },
+    {
+      "latex": "$13.93$",
+      "spoken": "thirteen point nine three"
+    },
+    {
+      "latex": "$2+1$",
+      "spoken": "two plus one"
+    },
+    {
+      "latex": "$2.24$",
+      "spoken": "two point two four"
+    },
+    {
+      "latex": "$20.62$",
+      "spoken": "twenty point six two"
+    },
+    {
+      "latex": "$3.5$",
+      "spoken": "three point five"
+    },
+    {
+      "latex": "$3.9$",
+      "spoken": "three point nine"
+    },
+    {
+      "latex": "$3000$",
+      "spoken": "three thousand"
+    },
+    {
+      "latex": "$40$",
+      "spoken": "forty"
+    },
+    {
+      "latex": "$65$",
+      "spoken": "sixty-five"
+    },
+    {
+      "latex": "$8.20$",
+      "spoken": "eight point two zero"
+    },
+    {
+      "latex": "$95$",
+      "spoken": "ninety-five"
+    },
+    {
+      "latex": "$C_{\\phi^2\\phi^2\\phi^2}$",
+      "spoken": "C sub (phi squared phi squared phi squared)"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$NN$",
+      "spoken": "N N"
+    },
+    {
+      "latex": "$O(n)$",
+      "spoken": "big O of N"
+    },
+    {
+      "latex": "$R_c=-0.598\\pm0.008$",
+      "spoken": "R sub C [p] equals [p] minus zero point five nine eight [p] plus or minus zero point zero zero eight"
+    },
+    {
+      "latex": "$XXZ$",
+      "spoken": "X X Z"
+    },
+    {
+      "latex": "$Z$",
+      "spoken": "Z"
+    },
+    {
+      "latex": "$\\eta$",
+      "spoken": "eta"
+    },
+    {
+      "latex": "$\\eta=0.03635$",
+      "spoken": "eta [p] equals [p] zero point zero three six three five"
+    },
+    {
+      "latex": "$\\eta=0.246$",
+      "spoken": "eta [p] equals [p] zero point two four six"
+    },
+    {
+      "latex": "$\\frac{1}{2}$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$\\mathbb{E}[t_{\\mathrm{dec}}] = O(n)$",
+      "spoken": "the expectation of T sub dec [p] equals [p] big O of N"
+    },
+    {
+      "latex": "$\\mathbb{Z}_2$",
+      "spoken": "Z two"
+    },
+    {
+      "latex": "$\\nu$",
+      "spoken": "nu"
+    },
+    {
+      "latex": "$\\nu=0.6296$",
+      "spoken": "nu [p] equals [p] zero point six two nine six"
+    },
+    {
+      "latex": "$\\nu=0.985$",
+      "spoken": "nu [p] equals [p] zero point nine eight five"
+    },
+    {
+      "latex": "$\\nu=2$",
+      "spoken": "nu [p] equals [p] two"
+    },
+    {
+      "latex": "$\\nu=3,4$",
+      "spoken": "nu [p] equals [p] three or four"
+    },
+    {
+      "latex": "$\\phi^4$",
+      "spoken": "phi to the fourth power"
+    },
+    {
+      "latex": "$\\phi^k$",
+      "spoken": "phi to the K power"
+    },
+    {
+      "latex": "$\\times$",
+      "spoken": "times"
+    },
+    {
+      "latex": "$\\varepsilon$",
+      "spoken": "epsilon"
+    },
+    {
+      "latex": "$\\varepsilon^2$",
+      "spoken": "epsilon squared"
+    },
+    {
+      "latex": "$\\varepsilon^3$",
+      "spoken": "epsilon cubed"
+    },
+    {
+      "latex": "$\\varepsilon^5$",
+      "spoken": "epsilon to the fifth power"
+    },
+    {
+      "latex": "$\\varepsilon^6$",
+      "spoken": "epsilon to the sixth power"
+    },
+    {
+      "latex": "$^1$",
+      "spoken": "one"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$d=2$",
+      "spoken": "D [p] equals [p] two"
+    },
+    {
+      "latex": "$d=3$",
+      "spoken": "D [p] equals [p] three"
+    },
+    {
+      "latex": "$d=4$",
+      "spoken": "D [p] equals [p] four"
+    },
+    {
+      "latex": "$d=4-\\varepsilon$",
+      "spoken": "D [p] equals [p] four minus epsilon"
+    },
+    {
+      "latex": "$su(\\nu)$",
+      "spoken": "S U of nu"
+    },
+    {
+      "latex": "$t$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$t/\\ell^2$",
+      "spoken": "T divided by ell squared"
+    },
+    {
+      "latex": "$t^{-1/2}$",
+      "spoken": "T to the negative one half power"
+    },
+    {
+      "latex": "$t^{3/2}$",
+      "spoken": "T to the three halves power"
+    },
+    {
+      "latex": "SU(2)",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "U(1)",
+      "spoken": "U one"
+    }
+  ],
+  "phrase_groups": []
+}
