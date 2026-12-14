@@ -1,0 +1,475 @@
+{
+  "version": 7,
+  "date": "2026-12-14",
+  "source_hash": "a141fb5d75349dce78d905bd9899a35854a3808d4584e7ef0053108e303dfd4b",
+  "pronunciations": [
+    {
+      "latex": "$(1+1)$",
+      "spoken": "one plus one"
+    },
+    {
+      "latex": "$1.3$",
+      "spoken": "one point three"
+    },
+    {
+      "latex": "$1.3\\times10^{-3}$",
+      "spoken": "one point three [p] times ten to the minus three"
+    },
+    {
+      "latex": "$1.6\\times10^{3}$",
+      "spoken": "one point six [p] times ten cubed"
+    },
+    {
+      "latex": "$3d^3/2$",
+      "spoken": "three D cubed [p] divided by two"
+    },
+    {
+      "latex": "$5.9\\times10^{-7}$",
+      "spoken": "five point nine [p] times ten to the minus seven"
+    },
+    {
+      "latex": "$5\\times$",
+      "spoken": "five times"
+    },
+    {
+      "latex": "$C_{D} = \\frac{60}{\\pi^{4}}(c - \\partial_{s}^{2} F_{\\partial})$",
+      "spoken": "C sub D [p] equals [p] sixty divided by pi to the fourth [p] times the quantity C [p] minus the second derivative of F sub boundary with respect to S"
+    },
+    {
+      "latex": "$D_k < 1/2$",
+      "spoken": "D sub K [p] is less than one half"
+    },
+    {
+      "latex": "$D_k = 1/2$",
+      "spoken": "D sub K [p] equals one half"
+    },
+    {
+      "latex": "$D_k > 1/2$",
+      "spoken": "D sub K [p] is greater than one half"
+    },
+    {
+      "latex": "$D_k$",
+      "spoken": "D sub K"
+    },
+    {
+      "latex": "$F_{\\partial}$",
+      "spoken": "F sub boundary"
+    },
+    {
+      "latex": "$K$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N_f$",
+      "spoken": "N sub F"
+    },
+    {
+      "latex": "$N_f=2$",
+      "spoken": "N sub F [p] equals two"
+    },
+    {
+      "latex": "$O(4)$",
+      "spoken": "O four"
+    },
+    {
+      "latex": "$SU(N_f) \\times U(1)_m \\to SU(N_f/2) \\times SU(N_f/2) \\times U(1)_u$",
+      "spoken": "S U of N sub F [p] times U one sub M [p] goes to [p] S U of (N sub F divided by two) [p] times S U of (N sub F divided by two) [p] times U one sub U"
+    },
+    {
+      "latex": "$SU(N_f)$",
+      "spoken": "S U of N sub F"
+    },
+    {
+      "latex": "$S^1$",
+      "spoken": "S one"
+    },
+    {
+      "latex": "$S^3$",
+      "spoken": "S three"
+    },
+    {
+      "latex": "$S_q(K,t)$",
+      "spoken": "S sub Q of K, T"
+    },
+    {
+      "latex": "$U(1)_m$",
+      "spoken": "U one sub M"
+    },
+    {
+      "latex": "$U(1)_u$",
+      "spoken": "U one sub U"
+    },
+    {
+      "latex": "$U(2)$",
+      "spoken": "U two"
+    },
+    {
+      "latex": "$U(N)$",
+      "spoken": "U of N"
+    },
+    {
+      "latex": "$\\epsilon$",
+      "spoken": "epsilon"
+    },
+    {
+      "latex": "$\\eta=1$",
+      "spoken": "eta [p] equals one"
+    },
+    {
+      "latex": "$\\eta=2$",
+      "spoken": "eta [p] equals two"
+    },
+    {
+      "latex": "$\\hbar_{\\mathrm{eff}}$",
+      "spoken": "h bar sub effective"
+    },
+    {
+      "latex": "$\\hbar_{\\mathrm{eff}}\\ll\\epsilon$",
+      "spoken": "h bar sub effective [p] is much less than epsilon"
+    },
+    {
+      "latex": "$\\hbar_{\\mathrm{eff}}\\ll\\epsilon^{3/2}$",
+      "spoken": "h bar sub effective [p] is much less than epsilon to the three halves"
+    },
+    {
+      "latex": "$\\hbar_{\\mathrm{eff}}\\propto\\epsilon^{3/2}$",
+      "spoken": "h bar sub effective [p] is proportional to epsilon to the three halves"
+    },
+    {
+      "latex": "$\\log\\eta$",
+      "spoken": "log eta"
+    },
+    {
+      "latex": "$\\mathcal{N}=4$",
+      "spoken": "N [p] equals four"
+    },
+    {
+      "latex": "$\\partial_{s}^{2} F_{\\partial} + |\\partial_{s} F_{\\partial}| \\leq c$",
+      "spoken": "the second derivative of F sub boundary with respect to S [p] plus the absolute value of the first derivative of F sub boundary with respect to S [p] is less than or equal to C"
+    },
+    {
+      "latex": "$_3$",
+      "spoken": "sub three"
+    },
+    {
+      "latex": "$b_{1} = b_{2} - 8c/3$",
+      "spoken": "B sub one [p] equals [p] B sub two [p] minus eight C divided by three"
+    },
+    {
+      "latex": "$c$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$d=3$",
+      "spoken": "D [p] equals three"
+    },
+    {
+      "latex": "$e^2$",
+      "spoken": "E squared"
+    },
+    {
+      "latex": "$e^2L \\gg 1$",
+      "spoken": "E squared L [p] is much greater than one"
+    },
+    {
+      "latex": "$e^2L \\ll 1$",
+      "spoken": "E squared L [p] is much less than one"
+    },
+    {
+      "latex": "$e^2L$",
+      "spoken": "E squared L"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$n_{\\min}(K,q,t)=\\Theta\\left(\\left(1+\\frac{t}{q-1}\\right)S_q(K,t)\\right)$",
+      "spoken": "N sub minimum of K, Q, T [p] equals [p] big theta of the quantity (one plus T divided by the quantity Q minus one) [p] times S sub Q of K, T"
+    },
+    {
+      "latex": "$p=0.1\\%$",
+      "spoken": "P [p] equals zero point one percent"
+    },
+    {
+      "latex": "$q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$s = \\log g_{\\text{YM}}^{2}$",
+      "spoken": "S [p] equals [p] log of G sub Yang Mills squared"
+    },
+    {
+      "latex": "$t$",
+      "spoken": "T"
+    },
+    {
+      "latex": "${\\cal N}=4$",
+      "spoken": "N [p] equals four"
+    },
+    {
+      "latex": "$|T\\rangle$",
+      "spoken": "ket T"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "2D percolation universality class"
+    ],
+    [
+      "Anti-de Sitter Space"
+    ],
+    [
+      "Arnold's cat map"
+    ],
+    [
+      "Borel resummation"
+    ],
+    [
+      "Clifford Quantum Cellular Automata"
+    ],
+    [
+      "Clifford matchgate circuits"
+    ],
+    [
+      "Dirichlet and Neumann entangling cuts"
+    ],
+    [
+      "Gaiotto and Witten"
+    ],
+    [
+      "Gamma functions"
+    ],
+    [
+      "Gibbs state"
+    ],
+    [
+      "Gradual Patch Rotations"
+    ],
+    [
+      "Haar measure"
+    ],
+    [
+      "KMS states"
+    ],
+    [
+      "Krylov space"
+    ],
+    [
+      "Logical Hadamards"
+    ],
+    [
+      "Loschmidt echo"
+    ],
+    [
+      "Majorana operators"
+    ],
+    [
+      "Pauli monomial"
+    ],
+    [
+      "Rotated Surface Code"
+    ],
+    [
+      "SI1000 noise"
+    ],
+    [
+      "Schr\\\"odinger equation"
+    ],
+    [
+      "Strong-to-Weak Spontaneous Symmetry Breaking"
+    ],
+    [
+      "T-duality"
+    ],
+    [
+      "XY Floquet circuits"
+    ],
+    [
+      "Zamolodchikov metric"
+    ],
+    [
+      "avoided level crossing"
+    ],
+    [
+      "boundary Weyl anomaly coefficients"
+    ],
+    [
+      "boundary shape deformation"
+    ],
+    [
+      "chiral fermion parity"
+    ],
+    [
+      "circuit-level fault distance"
+    ],
+    [
+      "circuit-level, uniform depolarising noise"
+    ],
+    [
+      "complex-time contours"
+    ],
+    [
+      "conformal manifold of boundary conditions"
+    ],
+    [
+      "conformal perturbation theory"
+    ],
+    [
+      "core-halo structure"
+    ],
+    [
+      "displacement operator correlators"
+    ],
+    [
+      "dissipative thermal-state preparation"
+    ],
+    [
+      "driven Kerr resonators"
+    ],
+    [
+      "entropic certainty relation"
+    ],
+    [
+      "even-replica limit"
+    ],
+    [
+      "fermionic triality"
+    ],
+    [
+      "fidelity correlators"
+    ],
+    [
+      "first-order dissipative phase transition"
+    ],
+    [
+      "fixed-excitation bosonic codes"
+    ],
+    [
+      "frame potential"
+    ],
+    [
+      "half-BPS boundary conditions"
+    ],
+    [
+      "infinite-temperature state"
+    ],
+    [
+      "integer R\\'enyi entropies"
+    ],
+    [
+      "inverse participation ratios"
+    ],
+    [
+      "logarithmic negativity"
+    ],
+    [
+      "logical Hadamard gates"
+    ],
+    [
+      "magic state cultivation"
+    ],
+    [
+      "many-body chiral pinning"
+    ],
+    [
+      "many-body localization"
+    ],
+    [
+      "massive ODE/IM correspondence"
+    ],
+    [
+      "massless Dirac conformal field theory"
+    ],
+    [
+      "modified Villain lattice"
+    ],
+    [
+      "multi-bounce contributions"
+    ],
+    [
+      "multifractal (MF) states"
+    ],
+    [
+      "operator Schmidt rank"
+    ],
+    [
+      "ordinary partial-transpose moments"
+    ],
+    [
+      "permutation-invariant quantum error-correcting codes"
+    ],
+    [
+      "protected superconformal crossing"
+    ],
+    [
+      "quadratic Casimir"
+    ],
+    [
+      "quantum state $k$-designs"
+    ],
+    [
+      "reflection positivity"
+    ],
+    [
+      "scalar chiral ladders"
+    ],
+    [
+      "scaling Lee--Yang model"
+    ],
+    [
+      "self-dual compact boson"
+    ],
+    [
+      "singlet fermion mass"
+    ],
+    [
+      "square-root branch point"
+    ],
+    [
+      "strictly local dissipation"
+    ],
+    [
+      "supersymmetric Yang-Mills theory"
+    ],
+    [
+      "supersymmetric localization"
+    ],
+    [
+      "symmetric quantum Singleton bound"
+    ],
+    [
+      "symmetric subspace"
+    ],
+    [
+      "syndrome extraction"
+    ],
+    [
+      "thermodynamic Bethe ansatz"
+    ],
+    [
+      "thermodynamic limit"
+    ],
+    [
+      "third-order term of the exact Wigner equation"
+    ],
+    [
+      "tilt operators"
+    ],
+    [
+      "truncated Wigner approximation"
+    ]
+  ]
+}
