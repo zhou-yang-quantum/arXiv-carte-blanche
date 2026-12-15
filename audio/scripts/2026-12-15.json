@@ -1,0 +1,188 @@
+{
+  "version": 7,
+  "date": "2026-12-15",
+  "source_hash": "43ce14d4fc985e010b4367971bf6bec96c22aa7ab1e02ee944ca6dfbeba7bc08",
+  "pronunciations": [
+    {
+      "latex": "$(1+1)$",
+      "spoken": "one plus one"
+    },
+    {
+      "latex": "$(1+\\lambda)^n$",
+      "spoken": "the quantity one plus lambda, raised to the N"
+    },
+    {
+      "latex": "$(2)$",
+      "spoken": "two"
+    },
+    {
+      "latex": "$0.0444$",
+      "spoken": "zero point zero four four four"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one-half"
+    },
+    {
+      "latex": "$10^3$",
+      "spoken": "ten cubed"
+    },
+    {
+      "latex": "$2+1$",
+      "spoken": "two plus one"
+    },
+    {
+      "latex": "$2.6\\times10^{9}$",
+      "spoken": "two point six times ten to the ninth"
+    },
+    {
+      "latex": "$28\\times 28$",
+      "spoken": "twenty-eight by twenty-eight"
+    },
+    {
+      "latex": "$2n\\times2n$",
+      "spoken": "two N by two N"
+    },
+    {
+      "latex": "$3.7\\times10^{10}$",
+      "spoken": "three point seven times ten to the tenth"
+    },
+    {
+      "latex": "$3d$",
+      "spoken": "three D"
+    },
+    {
+      "latex": "$4$",
+      "spoken": "four"
+    },
+    {
+      "latex": "$61$",
+      "spoken": "sixty-one"
+    },
+    {
+      "latex": "$7.6\\times10^{8}$",
+      "spoken": "seven point six times ten to the eighth"
+    },
+    {
+      "latex": "$73\\%$",
+      "spoken": "seventy-three percent"
+    },
+    {
+      "latex": "$8.7\\times10^{10}$",
+      "spoken": "eight point seven times ten to the tenth"
+    },
+    {
+      "latex": "$F_\\pi=0.3991(41)$",
+      "spoken": "F sub pi [p] equals [p] zero point three nine nine one, with uncertainty zero point zero zero four one"
+    },
+    {
+      "latex": "$F_\\pi\\leq1/\\sqrt{2\\pi}$",
+      "spoken": "F sub pi [p] is less than or equal to [p] one divided by the square root of two pi"
+    },
+    {
+      "latex": "$F_{\\rm GMOR}=0.447(20)$",
+      "spoken": "F sub G M O R [p] equals [p] zero point four four seven, with uncertainty zero point zero two zero"
+    },
+    {
+      "latex": "$I^{(3)}(1/2)$",
+      "spoken": "I superscript three of one-half"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N_f=2$",
+      "spoken": "N sub F [p] equals [p] two"
+    },
+    {
+      "latex": "$N_f=3$",
+      "spoken": "N sub F [p] equals [p] three"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$T\\to0$",
+      "spoken": "T [p] tends to zero"
+    },
+    {
+      "latex": "$U(1)$",
+      "spoken": "U one"
+    },
+    {
+      "latex": "$\\lambda$",
+      "spoken": "lambda"
+    },
+    {
+      "latex": "$\\lambda>0$",
+      "spoken": "lambda [p] is greater than zero"
+    },
+    {
+      "latex": "$\\lambda^r$",
+      "spoken": "lambda to the R"
+    },
+    {
+      "latex": "$\\log d$",
+      "spoken": "log D"
+    },
+    {
+      "latex": "$\\log n$",
+      "spoken": "log N"
+    },
+    {
+      "latex": "$c$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$n=1$",
+      "spoken": "N [p] equals [p] one"
+    },
+    {
+      "latex": "$n\\geq2$",
+      "spoken": "N [p] is greater than or equal to two"
+    },
+    {
+      "latex": "$n\\rightarrow \\infty$",
+      "spoken": "N [p] tends to infinity"
+    },
+    {
+      "latex": "$q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$r$",
+      "spoken": "R"
+    },
+    {
+      "latex": "$r\\times r$",
+      "spoken": "R by R"
+    },
+    {
+      "latex": "$s_B(T)\\geq-I^{(3)}(1/2)-1.27c$",
+      "spoken": "S sub B of T [p] is greater than or equal to [p] minus I superscript three of one-half [p] minus one point two seven C"
+    },
+    {
+      "latex": "$u,v$",
+      "spoken": "U and V"
+    },
+    {
+      "latex": "SU(2)",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "SU(3)",
+      "spoken": "S U three"
+    }
+  ],
+  "phrase_groups": []
+}
