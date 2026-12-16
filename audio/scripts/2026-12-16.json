@@ -1,0 +1,430 @@
+{
+  "version": 7,
+  "date": "2026-12-16",
+  "source_hash": "0febec6ec30cc8accbab1e72258a384b52a571363918919fb7cd3451391cf2fa",
+  "pronunciations": [
+    {
+      "latex": "$1+1$",
+      "spoken": "one plus one"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$1/2+\\nu$",
+      "spoken": "one half [p] plus [p] nu"
+    },
+    {
+      "latex": "$1/m$",
+      "spoken": "one divided by M"
+    },
+    {
+      "latex": "$2 \\times 2$",
+      "spoken": "two by two"
+    },
+    {
+      "latex": "$2 \\times 3$",
+      "spoken": "two by three"
+    },
+    {
+      "latex": "$56\\%$",
+      "spoken": "fifty-six percent"
+    },
+    {
+      "latex": "$60\\%$",
+      "spoken": "sixty percent"
+    },
+    {
+      "latex": "$90^\\circ$",
+      "spoken": "ninety degrees"
+    },
+    {
+      "latex": "$>96\\%$",
+      "spoken": "greater than ninety-six percent"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$L-1$",
+      "spoken": "L [p] minus [p] one"
+    },
+    {
+      "latex": "$L=20$",
+      "spoken": "L [p] equals [p] twenty"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N_q$",
+      "spoken": "N sub Q"
+    },
+    {
+      "latex": "$Z$",
+      "spoken": "Z"
+    },
+    {
+      "latex": "$\\Delta=1/2$",
+      "spoken": "Delta [p] equals [p] one half"
+    },
+    {
+      "latex": "$\\cos(\\pi\\lambda)\\,\\delta(\\theta)$",
+      "spoken": "cosine of (pi lambda) [p] times [p] delta of theta"
+    },
+    {
+      "latex": "$\\exp(c\\sqrt{L})$",
+      "spoken": "the exponential of (C times the square root of L)"
+    },
+    {
+      "latex": "$\\frac{1}{n}H(A^n)$",
+      "spoken": "the entropy of A to the N [p] divided by N"
+    },
+    {
+      "latex": "$\\lambda$",
+      "spoken": "lambda"
+    },
+    {
+      "latex": "$\\mathbb R^3\\times S^1$",
+      "spoken": "R cubed [p] times [p] S one"
+    },
+    {
+      "latex": "$\\mathbb Z_{12}$",
+      "spoken": "Z sub twelve"
+    },
+    {
+      "latex": "$\\mathcal{N}=1$",
+      "spoken": "N [p] equals [p] one"
+    },
+    {
+      "latex": "$\\mathcal{N}=1,2$",
+      "spoken": "N [p] equals [p] one or two"
+    },
+    {
+      "latex": "$\\mathcal{N}=1,2,4$",
+      "spoken": "N [p] equals [p] one, two, or four"
+    },
+    {
+      "latex": "$\\mathcal{N}=2$",
+      "spoken": "N [p] equals [p] two"
+    },
+    {
+      "latex": "$\\mathcal{N}=2,4$",
+      "spoken": "N [p] equals [p] two or four"
+    },
+    {
+      "latex": "$\\mathcal{N}=4$",
+      "spoken": "N [p] equals [p] four"
+    },
+    {
+      "latex": "$\\mathrm{Q}$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$\\nu=0$",
+      "spoken": "nu [p] equals [p] zero"
+    },
+    {
+      "latex": "$\\nu=1/4$",
+      "spoken": "nu [p] equals [p] one quarter"
+    },
+    {
+      "latex": "$\\rho$",
+      "spoken": "rho"
+    },
+    {
+      "latex": "$\\rho^{2\\nu}$",
+      "spoken": "rho to the power (two nu)"
+    },
+    {
+      "latex": "$\\rho_{AB}$",
+      "spoken": "rho sub (A B)"
+    },
+    {
+      "latex": "$\\sim1000$",
+      "spoken": "approximately one thousand"
+    },
+    {
+      "latex": "$^+$",
+      "spoken": "plus"
+    },
+    {
+      "latex": "$^{40}$",
+      "spoken": "forty"
+    },
+    {
+      "latex": "$_{5/2}$",
+      "spoken": "sub five halves"
+    },
+    {
+      "latex": "$m\\geq 2$",
+      "spoken": "M [p] greater than or equal to [p] two"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "$Z$-basis spin-cat"
+    ],
+    [
+      "$^{40}$Ca$^+$ ion"
+    ],
+    [
+      "'t Hooft coupling"
+    ],
+    [
+      "Aharonov-Bohm S-matrix"
+    ],
+    [
+      "Anyonic Non-Invertible Subsystem Symmetries"
+    ],
+    [
+      "Bell inequality violation"
+    ],
+    [
+      "Bulk Strong Zero Modes"
+    ],
+    [
+      "Cartan scalar"
+    ],
+    [
+      "Cauchy interval"
+    ],
+    [
+      "Chern-Simons theory"
+    ],
+    [
+      "Chern-Simons-Matter Theory"
+    ],
+    [
+      "Conformal Wilson Lines"
+    ],
+    [
+      "D$_{5/2}$ manifold"
+    ],
+    [
+      "Dirac GFF"
+    ],
+    [
+      "Generalized free fields"
+    ],
+    [
+      "IBM–Algorithmiq"
+    ],
+    [
+      "Infinite-Randomness Criticality"
+    ],
+    [
+      "Jordan–Wigner string"
+    ],
+    [
+      "Kramers-Wannier duality"
+    ],
+    [
+      "Majorana zero modes"
+    ],
+    [
+      "Neural-network quantum states"
+    ],
+    [
+      "Ohmic environments"
+    ],
+    [
+      "Pauli error bias"
+    ],
+    [
+      "Polynomial Q-System"
+    ],
+    [
+      "Razborov Bell test"
+    ],
+    [
+      "Replica entanglement"
+    ],
+    [
+      "Schwinger--Keldysh effective field theories"
+    ],
+    [
+      "Schwinger–Keldysh construction"
+    ],
+    [
+      "Supersymmetric quasi-moduli"
+    ],
+    [
+      "Wronskian condition"
+    ],
+    [
+      "additive Gaussian noise channels"
+    ],
+    [
+      "advanced shift symmetry"
+    ],
+    [
+      "anomalous forward term"
+    ],
+    [
+      "anyon permutation symmetries"
+    ],
+    [
+      "anyonic non-invertible subsystem symmetries"
+    ],
+    [
+      "bias-preserving maximally-entangling gate"
+    ],
+    [
+      "bosonic Gaussian channels"
+    ],
+    [
+      "coherent information"
+    ],
+    [
+      "complete positivity"
+    ],
+    [
+      "conformal scalar GFF"
+    ],
+    [
+      "diagonal anyon condensation"
+    ],
+    [
+      "dual-photon potential"
+    ],
+    [
+      "dynamical compensator"
+    ],
+    [
+      "elliptic roots of unity"
+    ],
+    [
+      "entanglement cost"
+    ],
+    [
+      "fermion zero modes"
+    ],
+    [
+      "fractional information flow"
+    ],
+    [
+      "fully entangled fraction"
+    ],
+    [
+      "generalized free fields"
+    ],
+    [
+      "gravitational replica trick"
+    ],
+    [
+      "hybrid quantum-classical approach"
+    ],
+    [
+      "infinite-randomness critical point"
+    ],
+    [
+      "lag-corrected moment pooling"
+    ],
+    [
+      "local Clifford transformations"
+    ],
+    [
+      "magnetic-bion amplitude"
+    ],
+    [
+      "matrix-valued index"
+    ],
+    [
+      "multi-copy Bell nonlocality"
+    ],
+    [
+      "noisy amplifiers"
+    ],
+    [
+      "non-invertible crystalline symmetry"
+    ],
+    [
+      "nonfactorizable Hilbert space structures"
+    ],
+    [
+      "open quantum dynamics"
+    ],
+    [
+      "out-of-time-order correlator"
+    ],
+    [
+      "periodic spin-$1/2$ XYZ chain"
+    ],
+    [
+      "pinned superfluid"
+    ],
+    [
+      "quantum advantage"
+    ],
+    [
+      "quantum cellular automata"
+    ],
+    [
+      "quantum geometric tensor"
+    ],
+    [
+      "random transverse-field Ising chain"
+    ],
+    [
+      "reduced quantum register"
+    ],
+    [
+      "relaxed diffusion"
+    ],
+    [
+      "replica entanglement"
+    ],
+    [
+      "short-range entangled"
+    ],
+    [
+      "single-copy marginals"
+    ],
+    [
+      "strong-disorder renormalization group"
+    ],
+    [
+      "super Yang-Mills"
+    ],
+    [
+      "supersymmetric quasi-moduli"
+    ],
+    [
+      "sympathetic cooling"
+    ],
+    [
+      "thermal attenuators"
+    ],
+    [
+      "time-dependent variational Monte Carlo"
+    ],
+    [
+      "time-slice property"
+    ],
+    [
+      "timelike tube theorem"
+    ],
+    [
+      "transfer tensors"
+    ],
+    [
+      "transfer-matrix spectrum"
+    ],
+    [
+      "two-dimensional XY model"
+    ],
+    [
+      "unitarity bound"
+    ],
+    [
+      "variational force"
+    ],
+    [
+      "volume-law entanglement"
+    ]
+  ]
+}
