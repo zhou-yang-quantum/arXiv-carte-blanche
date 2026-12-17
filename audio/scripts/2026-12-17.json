@@ -1,0 +1,220 @@
+{
+  "version": 7,
+  "date": "2026-12-17",
+  "source_hash": "fe9c20b90759f00f3a0371e2d6df6b45192948f514a789e5da8841d4957c3930",
+  "pronunciations": [
+    {
+      "latex": "$0$",
+      "spoken": "zero"
+    },
+    {
+      "latex": "$1-F$",
+      "spoken": "one minus F"
+    },
+    {
+      "latex": "$1/N$",
+      "spoken": "one over N"
+    },
+    {
+      "latex": "$1/c$",
+      "spoken": "one over C"
+    },
+    {
+      "latex": "$16$",
+      "spoken": "sixteen"
+    },
+    {
+      "latex": "$1{+}1$",
+      "spoken": "one plus one"
+    },
+    {
+      "latex": "$2$",
+      "spoken": "two"
+    },
+    {
+      "latex": "$2{+}1$",
+      "spoken": "two plus one"
+    },
+    {
+      "latex": "$3+1$",
+      "spoken": "three plus one"
+    },
+    {
+      "latex": "$3.5^{+0.5}_{-0.5}\\times 10^{-4}$",
+      "spoken": "three point five [p] plus zero point five, minus zero point five [p] times ten to the minus four"
+    },
+    {
+      "latex": "$3{+}1$",
+      "spoken": "three plus one"
+    },
+    {
+      "latex": "$4.1^{+0.6}_{-0.5}\\times 10^{-4}$",
+      "spoken": "four point one [p] plus zero point six, minus zero point five [p] times ten to the minus four"
+    },
+    {
+      "latex": "$4\\times4\\times2$",
+      "spoken": "four times four times two"
+    },
+    {
+      "latex": "$512$",
+      "spoken": "five hundred twelve"
+    },
+    {
+      "latex": "$96$",
+      "spoken": "ninety-six"
+    },
+    {
+      "latex": "$C$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$C/(1-F)^2$",
+      "spoken": "C divided by the square of the quantity one minus F"
+    },
+    {
+      "latex": "$D_f=\\pi c\\,\\sigma_{T\\bar T}^2T^3/6$",
+      "spoken": "D sub F [p] equals [p] pi times C times sigma sub (T T bar) squared times T cubed [p] divided by six"
+    },
+    {
+      "latex": "$D_f\\propto(\\ln N)/N$",
+      "spoken": "D sub F [p] is proportional to [p] the natural logarithm of N divided by N"
+    },
+    {
+      "latex": "$F$",
+      "spoken": "F"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N(\\log N)^{1/2+o(1)}$",
+      "spoken": "N times log N raised to the power (one half plus little o of one)"
+    },
+    {
+      "latex": "$N_f$",
+      "spoken": "N sub F"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$T\\bar T$",
+      "spoken": "T T bar"
+    },
+    {
+      "latex": "$U(1)$",
+      "spoken": "U one"
+    },
+    {
+      "latex": "$\\Gamma$",
+      "spoken": "Gamma"
+    },
+    {
+      "latex": "$\\Lambda$",
+      "spoken": "Lambda"
+    },
+    {
+      "latex": "$\\Lambda_{3/5}^{T}=1.6^{+0.3}_{-0.2}$",
+      "spoken": "Lambda sub (three over five) superscript T [p] equals [p] one point six [p] plus zero point three, minus zero point two"
+    },
+    {
+      "latex": "$\\Lambda_{3/5}^{T}=1.8^{+0.4}_{-0.3}$",
+      "spoken": "Lambda sub (three over five) superscript T [p] equals [p] one point eight [p] plus zero point four, minus zero point three"
+    },
+    {
+      "latex": "$\\Lambda_{3/5}^{\\text{mem}}\\approx 2$",
+      "spoken": "Lambda sub (three over five) superscript memory [p] is approximately [p] two"
+    },
+    {
+      "latex": "$\\approx 4\\times10^{-3}$",
+      "spoken": "approximately four times ten to the minus three"
+    },
+    {
+      "latex": "$\\approx 8\\times 10^{-5}$",
+      "spoken": "approximately eight times ten to the minus five"
+    },
+    {
+      "latex": "$\\hbar\\omega\\ll k_BT$",
+      "spoken": "h bar omega [p] is much less than [p] K sub B times T"
+    },
+    {
+      "latex": "$\\mathbb{Z}_2$",
+      "spoken": "Z sub two"
+    },
+    {
+      "latex": "$\\mathrm{SU}(N_c)$",
+      "spoken": "S U of N sub C"
+    },
+    {
+      "latex": "$\\pi$",
+      "spoken": "pi"
+    },
+    {
+      "latex": "$\\pi=-\\partial_z(\\sigma(n)\\partial_zp)$",
+      "spoken": "pi [p] equals [p] minus the derivative with respect to Z of the quantity sigma of N times the derivative of P with respect to Z"
+    },
+    {
+      "latex": "$\\propto\\ln N$",
+      "spoken": "proportional to the natural logarithm of N"
+    },
+    {
+      "latex": "$\\sigma$",
+      "spoken": "sigma"
+    },
+    {
+      "latex": "$\\sigma_{T\\bar T}$",
+      "spoken": "sigma sub (T T bar)"
+    },
+    {
+      "latex": "$_2$",
+      "spoken": "sub two"
+    },
+    {
+      "latex": "$a$",
+      "spoken": "A"
+    },
+    {
+      "latex": "$c>0$",
+      "spoken": "C [p] is greater than [p] zero"
+    },
+    {
+      "latex": "$c\\sqrt n$",
+      "spoken": "C times the square root of N"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$p$",
+      "spoken": "P"
+    },
+    {
+      "latex": "$q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "D=1",
+      "spoken": "D equals one"
+    },
+    {
+      "latex": "\\(L\\times L\\)",
+      "spoken": "L times L"
+    },
+    {
+      "latex": "\\(O(\\log L)\\)",
+      "spoken": "big O of log L"
+    }
+  ],
+  "phrase_groups": []
+}
