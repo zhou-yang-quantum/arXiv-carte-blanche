@@ -1,0 +1,604 @@
+{
+  "version": 7,
+  "date": "2026-12-18",
+  "source_hash": "cafea9fefdce9661c6da766369dbf3dc8f14bac301b1f4785ca5b6694c9fdf4d",
+  "pronunciations": [
+    {
+      "latex": "$ \\mathrm{SO}(5) \\cong \\mathrm{Sp}(2)/\\mathbb{Z}_2$",
+      "spoken": "S O five [p] is isomorphic to [p] S P two modulo Z two"
+    },
+    {
+      "latex": "$1.89\\times10^4$",
+      "spoken": "one point eight nine times ten to the fourth"
+    },
+    {
+      "latex": "$10^{-10}$",
+      "spoken": "ten to the minus ten"
+    },
+    {
+      "latex": "$3+1$",
+      "spoken": "three plus one"
+    },
+    {
+      "latex": "$3.4 \\times 10^{-12}$",
+      "spoken": "three point four times ten to the minus twelve"
+    },
+    {
+      "latex": "$A$",
+      "spoken": "A"
+    },
+    {
+      "latex": "$B$",
+      "spoken": "B"
+    },
+    {
+      "latex": "$C$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$D$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N=2$",
+      "spoken": "N [p] equals [p] two"
+    },
+    {
+      "latex": "$N=4$",
+      "spoken": "N [p] equals [p] four"
+    },
+    {
+      "latex": "$N_{orb} = 193$",
+      "spoken": "N sub orb [p] equals [p] one hundred ninety-three"
+    },
+    {
+      "latex": "$O(2)$",
+      "spoken": "O two"
+    },
+    {
+      "latex": "$O(3)$",
+      "spoken": "O three"
+    },
+    {
+      "latex": "$Q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$R$",
+      "spoken": "R"
+    },
+    {
+      "latex": "$S$",
+      "spoken": "S"
+    },
+    {
+      "latex": "$S_Q$",
+      "spoken": "S sub Q"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$U(1)$",
+      "spoken": "U one"
+    },
+    {
+      "latex": "$X$",
+      "spoken": "X"
+    },
+    {
+      "latex": "$X/Z$",
+      "spoken": "X slash Z"
+    },
+    {
+      "latex": "$Y$",
+      "spoken": "Y"
+    },
+    {
+      "latex": "$Z$",
+      "spoken": "Z"
+    },
+    {
+      "latex": "$ZZ$",
+      "spoken": "Z Z"
+    },
+    {
+      "latex": "$[[170,10,17]]$",
+      "spoken": "one hundred seventy ten seventeen"
+    },
+    {
+      "latex": "$[[92,4,13]]$",
+      "spoken": "ninety-two four thirteen"
+    },
+    {
+      "latex": "$\\beta$",
+      "spoken": "beta"
+    },
+    {
+      "latex": "$\\cdot$",
+      "spoken": "times"
+    },
+    {
+      "latex": "$\\mathbb{Z}_2$",
+      "spoken": "Z two"
+    },
+    {
+      "latex": "$\\mathcal{O}(\\beta\\min(|\\partial A|,|\\partial C|)) e^{-R/\\xi_\\beta}$",
+      "spoken": "order of (beta times the minimum of the boundary size of A and the boundary size of C) [p] times e to the power (minus R divided by xi sub beta)"
+    },
+    {
+      "latex": "$\\mathrm{SO}(5)$",
+      "spoken": "S O five"
+    },
+    {
+      "latex": "$\\mathrm{SU}(3)$",
+      "spoken": "S U three"
+    },
+    {
+      "latex": "$\\mathrm{Sp}(2)$",
+      "spoken": "S P two"
+    },
+    {
+      "latex": "$\\mathrm{Sp}(N)$",
+      "spoken": "S P N"
+    },
+    {
+      "latex": "$\\sigma$",
+      "spoken": "sigma"
+    },
+    {
+      "latex": "$\\theta$",
+      "spoken": "theta"
+    },
+    {
+      "latex": "$\\xi_\\beta=\\mathcal{O}(\\beta)$",
+      "spoken": "xi sub beta [p] equals [p] order beta"
+    },
+    {
+      "latex": "$d = 12$",
+      "spoken": "D [p] equals [p] twelve"
+    },
+    {
+      "latex": "$d = O(1)$",
+      "spoken": "D [p] equals [p] order one"
+    },
+    {
+      "latex": "$k, d = \\Theta(n)$",
+      "spoken": "K and D [p] equal [p] big theta of N"
+    },
+    {
+      "latex": "$p = 10^{-3}$",
+      "spoken": "P [p] equals [p] ten to the minus three"
+    },
+    {
+      "latex": "$p=10^{-3}$",
+      "spoken": "P [p] equals [p] ten to the minus three"
+    },
+    {
+      "latex": "$q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$q^{-1}\\ln N$",
+      "spoken": "Q to the minus one times the natural logarithm of N"
+    },
+    {
+      "latex": "$t_{\\rm NG}$",
+      "spoken": "T sub N G"
+    },
+    {
+      "latex": "$t_{\\rm NG}\\sim q^{-1}$",
+      "spoken": "T sub N G [p] scales as [p] one divided by Q"
+    },
+    {
+      "latex": "$t_{\\rm sat}\\sim N/\\sqrt{q}$",
+      "spoken": "T sub sat [p] scales as [p] N divided by the square root of Q"
+    },
+    {
+      "latex": "${Q\\ge 4}$",
+      "spoken": "Q [p] greater than or equal to four"
+    },
+    {
+      "latex": "${Q\\ge 5}$",
+      "spoken": "Q [p] greater than or equal to five"
+    },
+    {
+      "latex": "$|T\\rangle$",
+      "spoken": "ket T"
+    },
+    {
+      "latex": "$|\\partial A|$",
+      "spoken": "the boundary size of A"
+    },
+    {
+      "latex": "$|\\partial C|$",
+      "spoken": "the boundary size of C"
+    },
+    {
+      "latex": "SO(5)",
+      "spoken": "S O five"
+    },
+    {
+      "latex": "SU(2)",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "SU(3)",
+      "spoken": "S U three"
+    },
+    {
+      "latex": "[[124,32,12]]",
+      "spoken": "one hundred twenty-four thirty-two twelve"
+    },
+    {
+      "latex": "[[236,61,22]]",
+      "spoken": "two hundred thirty-six sixty-one twenty-two"
+    },
+    {
+      "latex": "[[294,148,12]]",
+      "spoken": "two hundred ninety-four one hundred forty-eight twelve"
+    },
+    {
+      "latex": "[[72,12,8]]",
+      "spoken": "seventy-two twelve eight"
+    },
+    {
+      "latex": "\\(0.001\\leq g\\leq1.5\\)",
+      "spoken": "zero point zero zero one [p] is less than or equal to G [p] which is less than or equal to one point five"
+    },
+    {
+      "latex": "\\(10^{-6}\\)",
+      "spoken": "ten to the minus six"
+    },
+    {
+      "latex": "\\(10^{-8}\\)",
+      "spoken": "ten to the minus eight"
+    },
+    {
+      "latex": "\\(\\mathrm{SU}(2)\\)",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "\\(\\mathrm{SU}(3)\\)",
+      "spoken": "S U three"
+    },
+    {
+      "latex": "\\(g\\leq0.3\\)",
+      "spoken": "G [p] is less than or equal to zero point three"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "Abelian and non-Abelian two-block group-algebra codes"
+    ],
+    [
+      "Calderbank-Shor-Steane"
+    ],
+    [
+      "Clifford matchgate circuits"
+    ],
+    [
+      "Clifford trajectories"
+    ],
+    [
+      "Deconfined quantum critical points"
+    ],
+    [
+      "Deconfined quantum criticality"
+    ],
+    [
+      "False vacuum decay"
+    ],
+    [
+      "False-vacuum decay"
+    ],
+    [
+      "Fermionic Strong-to-Weak Symmetry Breaking"
+    ],
+    [
+      "Gate teleportation"
+    ],
+    [
+      "Gauss’s law"
+    ],
+    [
+      "Haah-Hastings-Kothari-Low decomposition"
+    ],
+    [
+      "Hadamard gates"
+    ],
+    [
+      "Hamiltonian lattice gauge theory"
+    ],
+    [
+      "Hilbert space fragmentation"
+    ],
+    [
+      "Kullback--Leibler divergence"
+    ],
+    [
+      "Kullback–Leibler divergence"
+    ],
+    [
+      "Li-Williamson"
+    ],
+    [
+      "Lieb-Robinson bound"
+    ],
+    [
+      "Majorana pairs"
+    ],
+    [
+      "Markov length"
+    ],
+    [
+      "Mixed electric-magnetic basis"
+    ],
+    [
+      "N\\'eel--VBS transition"
+    ],
+    [
+      "Néel–valence-bond-solid transition"
+    ],
+    [
+      "O'Brien-Fendley spin chain"
+    ],
+    [
+      "O’Brien–Fendley chain"
+    ],
+    [
+      "Pauli exclusion"
+    ],
+    [
+      "Poincar\\'e duality"
+    ],
+    [
+      "Poincaré duality"
+    ],
+    [
+      "Quantum LDPC Codes"
+    ],
+    [
+      "R\\'enyi-1 correlators"
+    ],
+    [
+      "R\\'enyi-2 order"
+    ],
+    [
+      "Rényi-1 correlators"
+    ],
+    [
+      "Symplectic Group-Algebra"
+    ],
+    [
+      "Trotterisation errors"
+    ],
+    [
+      "Wess--Zumino--Witten term"
+    ],
+    [
+      "Wess-Zumino-Witten term"
+    ],
+    [
+      "Wess–Zumino–Witten term"
+    ],
+    [
+      "Wilson--Fisher CFTs"
+    ],
+    [
+      "Wilson–Fisher models"
+    ],
+    [
+      "Yang--Mills theory"
+    ],
+    [
+      "Yang-Mills"
+    ],
+    [
+      "bare-ancilla schedules"
+    ],
+    [
+      "belief propagation"
+    ],
+    [
+      "belief-propagation messages"
+    ],
+    [
+      "bivariate bicycle codes"
+    ],
+    [
+      "circuit-level depolarising noise"
+    ],
+    [
+      "collective Ising spins"
+    ],
+    [
+      "conditional mutual information"
+    ],
+    [
+      "conformal field theories"
+    ],
+    [
+      "constant-depth local Clifford circuit"
+    ],
+    [
+      "correlated matching schemes"
+    ],
+    [
+      "detector error model"
+    ],
+    [
+      "dilatation operator"
+    ],
+    [
+      "electric Casimir"
+    ],
+    [
+      "entanglement bootstrap"
+    ],
+    [
+      "equivariant CSS codes"
+    ],
+    [
+      "escape distance"
+    ],
+    [
+      "fermionic Gaussian states"
+    ],
+    [
+      "fermionic non-Gaussianity"
+    ],
+    [
+      "fidelity correlator"
+    ],
+    [
+      "fixed-point annihilation"
+    ],
+    [
+      "fuzzy sphere"
+    ],
+    [
+      "fuzzy-sphere"
+    ],
+    [
+      "gate teleportation"
+    ],
+    [
+      "homological codes"
+    ],
+    [
+      "hook errors"
+    ],
+    [
+      "hybrid Monte Carlo"
+    ],
+    [
+      "in-place escape"
+    ],
+    [
+      "mirror-circuit calibration"
+    ],
+    [
+      "mixed-Pauli check matrices"
+    ],
+    [
+      "modular Hamiltonians"
+    ],
+    [
+      "multimode optical cavity"
+    ],
+    [
+      "neural-network quantum states"
+    ],
+    [
+      "non-Abelian gauge field"
+    ],
+    [
+      "non-Clifford simulations"
+    ],
+    [
+      "non-invertible matrix product operators"
+    ],
+    [
+      "non-invertible symmetries"
+    ],
+    [
+      "nonlinear sigma model"
+    ],
+    [
+      "operator decoherence renormalisation"
+    ],
+    [
+      "operator product expansion"
+    ],
+    [
+      "participation entropy"
+    ],
+    [
+      "participation-entropy equilibration"
+    ],
+    [
+      "posterior marginal matching"
+    ],
+    [
+      "prime-dimensional qudits"
+    ],
+    [
+      "quantum Golay patches"
+    ],
+    [
+      "quantum Markov conjecture"
+    ],
+    [
+      "quantum Markov network"
+    ],
+    [
+      "quantum low-density parity-check (qLDPC) codes"
+    ],
+    [
+      "quantum low-density parity-check codes"
+    ],
+    [
+      "quantum permutation groups"
+    ],
+    [
+      "renormalization group"
+    ],
+    [
+      "rigid backbone"
+    ],
+    [
+      "scaling dimensions"
+    ],
+    [
+      "single-qubit syndrome weight"
+    ],
+    [
+      "spin-glass formation"
+    ],
+    [
+      "squashed entanglement"
+    ],
+    [
+      "stress tensor"
+    ],
+    [
+      "strong-to-weak spontaneous symmetry breaking"
+    ],
+    [
+      "symplectic group-algebra (SGA) codes"
+    ],
+    [
+      "tensor-network simulations"
+    ],
+    [
+      "topological charges"
+    ],
+    [
+      "transversal CNOT layers"
+    ],
+    [
+      "transversal CNOTs"
+    ],
+    [
+      "tricritical Ising point"
+    ],
+    [
+      "ultrametric hierarchy"
+    ],
+    [
+      "variational Monte Carlo"
+    ],
+    [
+      "volume-law entanglement scale"
+    ],
+    [
+      "winding flux loops"
+    ]
+  ]
+}
