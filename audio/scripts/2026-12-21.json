@@ -1,0 +1,361 @@
+{
+  "version": 7,
+  "date": "2026-12-21",
+  "source_hash": "c7359c53dbad8e964304a91873e82a28e2a8dfdf7456deea0ff58b2f1938db86",
+  "pronunciations": [
+    {
+      "latex": "$(2L-1)|1$",
+      "spoken": "(two L minus one) [p] bar one"
+    },
+    {
+      "latex": "$1.55~\\mu$",
+      "spoken": "one point five five micro"
+    },
+    {
+      "latex": "$10^{-3}$",
+      "spoken": "ten to the minus three"
+    },
+    {
+      "latex": "$11/12$",
+      "spoken": "eleven twelfths"
+    },
+    {
+      "latex": "$4\\times10^{-6}$",
+      "spoken": "four times ten to the minus six"
+    },
+    {
+      "latex": "$8.57\\times10^{-4}$",
+      "spoken": "eight point five seven times ten to the minus four"
+    },
+    {
+      "latex": "$90\\%$",
+      "spoken": "ninety percent"
+    },
+    {
+      "latex": "$99.99\\%$",
+      "spoken": "ninety nine point nine nine percent"
+    },
+    {
+      "latex": "$J_1-J_2$",
+      "spoken": "J sub one minus J sub two"
+    },
+    {
+      "latex": "$N=2$",
+      "spoken": "N [p] equals [p] two"
+    },
+    {
+      "latex": "$N\\le 20$",
+      "spoken": "N [p] less than or equal to [p] twenty"
+    },
+    {
+      "latex": "$N\\le 31$",
+      "spoken": "N [p] less than or equal to [p] thirty one"
+    },
+    {
+      "latex": "$N\\le 80$",
+      "spoken": "N [p] less than or equal to [p] eighty"
+    },
+    {
+      "latex": "$O(a)$",
+      "spoken": "order A"
+    },
+    {
+      "latex": "$SO(9)$",
+      "spoken": "S O nine"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$\\Lambda=51$",
+      "spoken": "Lambda [p] equals [p] fifty one"
+    },
+    {
+      "latex": "$\\Sigma(36\\times 3)$",
+      "spoken": "Sigma of thirty six times three"
+    },
+    {
+      "latex": "$\\Sigma(36\\times3)$",
+      "spoken": "Sigma of thirty six times three"
+    },
+    {
+      "latex": "$\\alpha$",
+      "spoken": "alpha"
+    },
+    {
+      "latex": "$\\alpha\\sim n/2$",
+      "spoken": "alpha [p] scales as [p] N divided by two"
+    },
+    {
+      "latex": "$\\alpha\\sim n/\\log n$",
+      "spoken": "alpha [p] scales as [p] N divided by log N"
+    },
+    {
+      "latex": "$\\epsilon$",
+      "spoken": "epsilon"
+    },
+    {
+      "latex": "$\\eta$",
+      "spoken": "eta"
+    },
+    {
+      "latex": "$\\hat{m}=m_q+g^2a/8$",
+      "spoken": "M hat [p] equals [p] M sub Q [p] plus [p] G squared A divided by eight"
+    },
+    {
+      "latex": "$\\mathbb{Z}_2$",
+      "spoken": "Z two"
+    },
+    {
+      "latex": "$\\mathcal{N}=4$",
+      "spoken": "N equals four"
+    },
+    {
+      "latex": "$\\sigma$",
+      "spoken": "sigma"
+    },
+    {
+      "latex": "$d=27$",
+      "spoken": "D [p] equals [p] twenty seven"
+    },
+    {
+      "latex": "$d=4$",
+      "spoken": "D [p] equals [p] four"
+    },
+    {
+      "latex": "$g=0.5$",
+      "spoken": "G [p] equals [p] zero point five"
+    },
+    {
+      "latex": "$g=10^4$",
+      "spoken": "G [p] equals [p] ten to the fourth"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "N"
+    },
+    {
+      "latex": "SU(3)",
+      "spoken": "S U three"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "$1.55~\\mu$s"
+    ],
+    [
+      "$J_1-J_2$ spin chain"
+    ],
+    [
+      "$\\eta$-pairing eigenstates"
+    ],
+    [
+      "3d Ising CFT"
+    ],
+    [
+      "Area-Law Embedding"
+    ],
+    [
+      "BFSS bound state"
+    ],
+    [
+      "Casimir effect"
+    ],
+    [
+      "Casimir energy"
+    ],
+    [
+      "Clebsch-Gordan tensors"
+    ],
+    [
+      "D0-branes"
+    ],
+    [
+      "Gauss-law violations"
+    ],
+    [
+      "Gibbs-preserving operations"
+    ],
+    [
+      "Inverse Scattering Method"
+    ],
+    [
+      "Majumdar-Ghosh chain"
+    ],
+    [
+      "SNAP and displacement gates"
+    ],
+    [
+      "Schwinger model"
+    ],
+    [
+      "Stabilizer R\\'enyi entropies"
+    ],
+    [
+      "Symanzik effective Hamiltonian"
+    ],
+    [
+      "Symmetric Simple Exclusion Process"
+    ],
+    [
+      "Tunnelling of the third kind"
+    ],
+    [
+      "Volume-Law Chaos"
+    ],
+    [
+      "Wiener–Hopf factorization"
+    ],
+    [
+      "antipodal duality"
+    ],
+    [
+      "axial Ward identity"
+    ],
+    [
+      "co(QCMI)"
+    ],
+    [
+      "compact Lie group symmetries"
+    ],
+    [
+      "conformal bootstrap"
+    ],
+    [
+      "counter-rotating coupling"
+    ],
+    [
+      "density-matrix renormalization group"
+    ],
+    [
+      "dissipative quantum kicked top"
+    ],
+    [
+      "energy-energy correlators"
+    ],
+    [
+      "erasure errors"
+    ],
+    [
+      "exchange-only silicon processor"
+    ],
+    [
+      "extremal functional method"
+    ],
+    [
+      "factorised Pad\\'e approximant"
+    ],
+    [
+      "factorised Padé approximation"
+    ],
+    [
+      "fermion-decohered toric code"
+    ],
+    [
+      "half-filled Dicke states"
+    ],
+    [
+      "hybrid oscillator–qubit hardware"
+    ],
+    [
+      "inverse scattering method"
+    ],
+    [
+      "irreducible representations"
+    ],
+    [
+      "joint SNAP gate"
+    ],
+    [
+      "lattice gauge theory"
+    ],
+    [
+      "local operations and classical communication (LOCC)"
+    ],
+    [
+      "macroscopic fluctuation theory"
+    ],
+    [
+      "matrix bootstrap"
+    ],
+    [
+      "matrix-product operator"
+    ],
+    [
+      "matrix-product states"
+    ],
+    [
+      "maximally helicity-violating (MHV)"
+    ],
+    [
+      "multi-Regge kinematics"
+    ],
+    [
+      "multi-twist operators"
+    ],
+    [
+      "near-collinear operator product expansion (OPE)"
+    ],
+    [
+      "next-to-MHV (NMHV)"
+    ],
+    [
+      "non-Hermitian random matrices"
+    ],
+    [
+      "quantum geometric tensors"
+    ],
+    [
+      "scalar Yukawa theory"
+    ],
+    [
+      "singlet sector"
+    ],
+    [
+      "spacing-ratio statistics"
+    ],
+    [
+      "stabilizer Rényi order"
+    ],
+    [
+      "staggered fermions"
+    ],
+    [
+      "strong Mpemba effect"
+    ],
+    [
+      "strong self-anomalous (fermionic) one-form symmetries"
+    ],
+    [
+      "supersymmetric localisation"
+    ],
+    [
+      "symmetric simple exclusion process"
+    ],
+    [
+      "syndrome extraction"
+    ],
+    [
+      "time-evolving block decimation"
+    ],
+    [
+      "time-translation covariance"
+    ],
+    [
+      "topological entanglement of formation"
+    ],
+    [
+      "topological squashed entanglement"
+    ],
+    [
+      "trace anomaly"
+    ],
+    [
+      "tunnelling of the third kind"
+    ],
+    [
+      "unbalanced open Dicke model"
+    ]
+  ]
+}
