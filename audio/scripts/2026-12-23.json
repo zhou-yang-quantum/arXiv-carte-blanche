@@ -1,0 +1,479 @@
+{
+  "version": 7,
+  "date": "2026-12-23",
+  "source_hash": "199a751edb8a9759cd2d1b0655628b97d5ff7340a21b5efe46d1016c361657f7",
+  "pronunciations": [
+    {
+      "latex": "$0<\\gamma<1$",
+      "spoken": "zero [p] is less than [p] gamma [p] is less than [p] one"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$10^9$",
+      "spoken": "ten to the ninth"
+    },
+    {
+      "latex": "$10^{-10}$",
+      "spoken": "ten to the minus ten"
+    },
+    {
+      "latex": "$12$",
+      "spoken": "twelve"
+    },
+    {
+      "latex": "$2+1$",
+      "spoken": "two plus one"
+    },
+    {
+      "latex": "$B$",
+      "spoken": "B"
+    },
+    {
+      "latex": "$E_8$",
+      "spoken": "E sub eight"
+    },
+    {
+      "latex": "$H_0=\\sum_x h_x Z_x$",
+      "spoken": "H sub zero [p] equals [p] the sum over X of lowercase H sub X times Z sub X"
+    },
+    {
+      "latex": "$M$",
+      "spoken": "M"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N=\\infty$",
+      "spoken": "N [p] equals [p] infinity"
+    },
+    {
+      "latex": "$O(M^2)$",
+      "spoken": "big O of M squared"
+    },
+    {
+      "latex": "$SO(3)$",
+      "spoken": "S O of three"
+    },
+    {
+      "latex": "$SU(2)$",
+      "spoken": "S U of two"
+    },
+    {
+      "latex": "$SU(N)$",
+      "spoken": "S U of N"
+    },
+    {
+      "latex": "$SU(d)$",
+      "spoken": "S U of D"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$U(1)$",
+      "spoken": "U of one"
+    },
+    {
+      "latex": "$U(d)$",
+      "spoken": "U of D"
+    },
+    {
+      "latex": "$Z$",
+      "spoken": "Z"
+    },
+    {
+      "latex": "$ZZ$",
+      "spoken": "Z Z"
+    },
+    {
+      "latex": "$[[210,24,15]]$",
+      "spoken": "two hundred ten twenty-four fifteen"
+    },
+    {
+      "latex": "$[[306,54,18]]$",
+      "spoken": "three hundred six fifty-four eighteen"
+    },
+    {
+      "latex": "$[[510,54,24]]$",
+      "spoken": "five hundred ten fifty-four twenty-four"
+    },
+    {
+      "latex": "$[[8,3,2]]$",
+      "spoken": "eight three two"
+    },
+    {
+      "latex": "$\\Phi^4_3$",
+      "spoken": "phi to the fourth sub three"
+    },
+    {
+      "latex": "$\\alpha m_1$",
+      "spoken": "alpha times M sub one"
+    },
+    {
+      "latex": "$\\alpha=1/2$",
+      "spoken": "alpha [p] equals [p] one half"
+    },
+    {
+      "latex": "$\\alpha=2$",
+      "spoken": "alpha [p] equals [p] two"
+    },
+    {
+      "latex": "$\\epsilon_b=m_2/2=m_1\\cos(\\pi/5)$",
+      "spoken": "epsilon sub B [p] equals [p] M sub two divided by two [p] equals [p] M sub one times the cosine of (pi divided by five)"
+    },
+    {
+      "latex": "$\\exp[-O(t/\\log t)]$",
+      "spoken": "the exponential of minus big O of (T divided by the logarithm of T)"
+    },
+    {
+      "latex": "$\\lambda$",
+      "spoken": "lambda"
+    },
+    {
+      "latex": "$\\lambda>0$",
+      "spoken": "lambda [p] is greater than [p] zero"
+    },
+    {
+      "latex": "$\\lambda_{TTT}$",
+      "spoken": "lambda sub (T T T)"
+    },
+    {
+      "latex": "$\\lambda_{TT\\mathcal{O}_4}$",
+      "spoken": "lambda sub (T T O sub four)"
+    },
+    {
+      "latex": "$\\lambda_{TT\\mathcal{O}}$",
+      "spoken": "lambda sub (T T O)"
+    },
+    {
+      "latex": "$\\lambda_{TT\\mathcal{O}}^2$",
+      "spoken": "lambda sub (T T O) squared"
+    },
+    {
+      "latex": "$\\lambda_{\\mathcal{O}_4\\mathcal{O}_4\\mathcal{O}_4}$",
+      "spoken": "lambda sub (O sub four O sub four O sub four)"
+    },
+    {
+      "latex": "$\\lceil M/3\\rceil$",
+      "spoken": "the ceiling of (M divided by three)"
+    },
+    {
+      "latex": "$\\lesssim 10^{-9}$",
+      "spoken": "less than or approximately equal to ten to the minus nine"
+    },
+    {
+      "latex": "$\\mathbb{R}^3$",
+      "spoken": "R cubed"
+    },
+    {
+      "latex": "$\\mathcal{O}$",
+      "spoken": "O"
+    },
+    {
+      "latex": "$\\mathcal{O}_4$",
+      "spoken": "O sub four"
+    },
+    {
+      "latex": "$\\mathrm{poly}(d,\\log B,\\log(1/\\varepsilon))$",
+      "spoken": "a polynomial in D, the logarithm of B, and the logarithm of (one divided by epsilon)"
+    },
+    {
+      "latex": "$\\mu>\\mu_c(\\lambda)$",
+      "spoken": "mu [p] is greater than [p] mu sub C of lambda"
+    },
+    {
+      "latex": "$\\mu_c(\\lambda)$",
+      "spoken": "mu sub C of lambda"
+    },
+    {
+      "latex": "$\\sim 10^{-10}$",
+      "spoken": "approximately ten to the minus ten"
+    },
+    {
+      "latex": "$\\tau_4$",
+      "spoken": "tau sub four"
+    },
+    {
+      "latex": "$\\varepsilon$",
+      "spoken": "epsilon"
+    },
+    {
+      "latex": "$_2$",
+      "spoken": "sub two"
+    },
+    {
+      "latex": "$a/c$",
+      "spoken": "A divided by C"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$d=3$",
+      "spoken": "D [p] equals [p] three"
+    },
+    {
+      "latex": "$d=4$",
+      "spoken": "D [p] equals [p] four"
+    },
+    {
+      "latex": "$e^{-s^\\gamma}$",
+      "spoken": "E to the power (minus S to the gamma)"
+    },
+    {
+      "latex": "$g$",
+      "spoken": "G"
+    },
+    {
+      "latex": "$m_1$",
+      "spoken": "M sub one"
+    },
+    {
+      "latex": "$p=0.1\\%$",
+      "spoken": "P [p] equals [p] zero point one percent"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "Boundary-MPS contraction"
+    ],
+    [
+      "Clebsch-Gordan transforms"
+    ],
+    [
+      "Clebsch–Gordan coefficients"
+    ],
+    [
+      "Euclidean invariance"
+    ],
+    [
+      "Gaussian-dilatable channels"
+    ],
+    [
+      "Gottesman-Kitaev-Preskill"
+    ],
+    [
+      "Hamiltonian Schwinger-Dyson equations"
+    ],
+    [
+      "Hofman-Maldacena"
+    ],
+    [
+      "Hofman–Maldacena bounds"
+    ],
+    [
+      "Holley-Stroock method"
+    ],
+    [
+      "Ising field theories"
+    ],
+    [
+      "Ising interaction"
+    ],
+    [
+      "Iterative Deepening Local Search (IDLS) decoder"
+    ],
+    [
+      "Jordan--Wigner representation"
+    ],
+    [
+      "Jordan–Wigner path"
+    ],
+    [
+      "Kadanoff–Baym"
+    ],
+    [
+      "Kogut–Susskind Hamiltonian"
+    ],
+    [
+      "Limited Level Attraction Assumption"
+    ],
+    [
+      "Many-Body Localization"
+    ],
+    [
+      "Minimum-weight decoding"
+    ],
+    [
+      "Newton's method"
+    ],
+    [
+      "Non-Abelian lattice gauge simulation"
+    ],
+    [
+      "Osterwalder-Schrader axioms"
+    ],
+    [
+      "Quantum Fourier Transforms"
+    ],
+    [
+      "Riemannian optimization"
+    ],
+    [
+      "Sachdev--Ye--Kitaev models"
+    ],
+    [
+      "Sachdev–Ye–Kitaev models"
+    ],
+    [
+      "Schmidt coefficient"
+    ],
+    [
+      "Schur transform"
+    ],
+    [
+      "Schwinger–Dyson"
+    ],
+    [
+      "Stochastic quantization"
+    ],
+    [
+      "\\emph{free-fermions-in-disguise} (FFD) spin chain"
+    ],
+    [
+      "analytical statistical-mechanics description"
+    ],
+    [
+      "average null energy condition"
+    ],
+    [
+      "average null energy positivity"
+    ],
+    [
+      "boundary MPS approximation"
+    ],
+    [
+      "boundary partition functions"
+    ],
+    [
+      "charge-conserving random unitary circuits"
+    ],
+    [
+      "code-capacity guarantee"
+    ],
+    [
+      "compact Lie group"
+    ],
+    [
+      "conformal quantum mechanics"
+    ],
+    [
+      "critical six-vertex benchmarks"
+    ],
+    [
+      "dimension-jump CNOT"
+    ],
+    [
+      "finite-temperature quenches"
+    ],
+    [
+      "free-fermions-in-disguise chain"
+    ],
+    [
+      "heralded qubit loss"
+    ],
+    [
+      "limited level attraction"
+    ],
+    [
+      "local Clifford layer"
+    ],
+    [
+      "local stochastic noise"
+    ],
+    [
+      "local topological quantum order"
+    ],
+    [
+      "log-Sobolev inequality"
+    ],
+    [
+      "many-body localization (MBL)"
+    ],
+    [
+      "matrix product encodings"
+    ],
+    [
+      "matrix product states (MPS)"
+    ],
+    [
+      "non-Gaussian eigenbasis"
+    ],
+    [
+      "path-graph surgery"
+    ],
+    [
+      "quantum Fourier transforms"
+    ],
+    [
+      "quantum Howe transform"
+    ],
+    [
+      "quantum low-density parity-check (qLDPC) codes"
+    ],
+    [
+      "random matrix product codes"
+    ],
+    [
+      "random-field paramagnet"
+    ],
+    [
+      "replica statistical-mechanics description"
+    ],
+    [
+      "single-shot CCZ factories"
+    ],
+    [
+      "single-shot magic state factories"
+    ],
+    [
+      "stabilizer R\\'enyi entropy"
+    ],
+    [
+      "stabilizer Rényi entropies"
+    ],
+    [
+      "stochastic quantization time"
+    ],
+    [
+      "stress tensor OPE coefficients"
+    ],
+    [
+      "stress-tensor three-point couplings"
+    ],
+    [
+      "stretched-exponential two-body couplings"
+    ],
+    [
+      "stretched-exponentially-decaying interactions"
+    ],
+    [
+      "symmetric exclusion process"
+    ],
+    [
+      "symplectic lattices"
+    ],
+    [
+      "tensor network algorithms"
+    ],
+    [
+      "tensor-network calculations"
+    ],
+    [
+      "thermal coherent-information benchmark"
+    ],
+    [
+      "trace-norm distance"
+    ],
+    [
+      "univariate quadracycle"
+    ]
+  ]
+}
