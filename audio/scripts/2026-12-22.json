@@ -1,0 +1,466 @@
+{
+  "version": 7,
+  "date": "2026-12-22",
+  "source_hash": "e3ca9e68e39506c477613b6e86ac3f73058f11398e9b4392b4f3873639e03235",
+  "pronunciations": [
+    {
+      "latex": "$(2+1)$",
+      "spoken": "two plus one"
+    },
+    {
+      "latex": "$(\\ln\\ell)^{2d}$",
+      "spoken": "natural log of ell [p] raised to the power two D"
+    },
+    {
+      "latex": "$0.8\\%$",
+      "spoken": "zero point eight percent"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$3+1$",
+      "spoken": "three plus one"
+    },
+    {
+      "latex": "$99.9\\%$",
+      "spoken": "ninety-nine point nine percent"
+    },
+    {
+      "latex": "$C\\exp(-cu^{1/4})$",
+      "spoken": "C times the exponential of (minus little C times U to the one-quarter power)"
+    },
+    {
+      "latex": "$Cu^{-2/(D-2)}$",
+      "spoken": "C times U to the power minus two divided by (D minus two)"
+    },
+    {
+      "latex": "$D\\ge2$",
+      "spoken": "D [p] greater than or equal to [p] two"
+    },
+    {
+      "latex": "$D\\ge3$",
+      "spoken": "D [p] greater than or equal to [p] three"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$L^{1/2}$",
+      "spoken": "L to the one-half power"
+    },
+    {
+      "latex": "$L^{2/3}$",
+      "spoken": "L to the two-thirds power"
+    },
+    {
+      "latex": "$L^{D-2}$",
+      "spoken": "L to the power (D minus two)"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$R=3$",
+      "spoken": "R [p] equals [p] three"
+    },
+    {
+      "latex": "$S(\\mathbf k)$",
+      "spoken": "S of K"
+    },
+    {
+      "latex": "$S(\\mathbf k)^{-1}$",
+      "spoken": "the inverse of S of K"
+    },
+    {
+      "latex": "$SO(2)$",
+      "spoken": "S O two"
+    },
+    {
+      "latex": "$SU(2)$",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$T_{\\mathrm{eff}} = 1/\\ln[(1-p)/p]$",
+      "spoken": "T sub eff [p] equals [p] one divided by the natural log of (one minus P) divided by P"
+    },
+    {
+      "latex": "$U(1)$",
+      "spoken": "U one"
+    },
+    {
+      "latex": "$[[144,12,12]]$",
+      "spoken": "one hundred forty-four twelve twelve"
+    },
+    {
+      "latex": "$[[288,12,18]]$",
+      "spoken": "two hundred eighty-eight twelve eighteen"
+    },
+    {
+      "latex": "$[[9L^5,18L-9,L^2]]$",
+      "spoken": "nine L to the fifth [p] eighteen L minus nine [p] L squared"
+    },
+    {
+      "latex": "$\\Delta=\\Theta(L)$",
+      "spoken": "delta [p] equals [p] theta of L"
+    },
+    {
+      "latex": "$\\ell$",
+      "spoken": "ell"
+    },
+    {
+      "latex": "$\\log L$",
+      "spoken": "log L"
+    },
+    {
+      "latex": "$\\log T$",
+      "spoken": "log T"
+    },
+    {
+      "latex": "$\\log T\\le CL^{D-2}$",
+      "spoken": "log T [p] less than or equal to [p] C times L to the power (D minus two)"
+    },
+    {
+      "latex": "$\\log(1+T)\\le C\\log^4(2+N/k)$",
+      "spoken": "log of (one plus T) [p] less than or equal to [p] C times the fourth power of log of (two plus N divided by K)"
+    },
+    {
+      "latex": "$\\mathbb{T}^5$",
+      "spoken": "the five-dimensional torus"
+    },
+    {
+      "latex": "$\\mathbf{10}\\oplus\\overline{\\mathbf5}$",
+      "spoken": "ten [p] direct sum [p] five bar"
+    },
+    {
+      "latex": "$\\mathrm{SU}(5)$",
+      "spoken": "S U five"
+    },
+    {
+      "latex": "$\\nu = 1$",
+      "spoken": "nu [p] equals [p] one"
+    },
+    {
+      "latex": "$\\nu = 2$",
+      "spoken": "nu [p] equals [p] two"
+    },
+    {
+      "latex": "$\\phi^4$",
+      "spoken": "phi to the fourth"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$d<3$",
+      "spoken": "D [p] less than [p] three"
+    },
+    {
+      "latex": "$g=45$",
+      "spoken": "G [p] equals [p] forty-five"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$o(L^{2/3})$",
+      "spoken": "little O of L to the two-thirds power"
+    },
+    {
+      "latex": "$p$",
+      "spoken": "P"
+    },
+    {
+      "latex": "$u=1+\\log(1+T)$",
+      "spoken": "U [p] equals [p] one [p] plus [p] log of (one plus T)"
+    },
+    {
+      "latex": "SU(2)",
+      "spoken": "S U two"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "$SU(2)$ minimal BMN matrix model"
+    ],
+    [
+      "Bethe roots"
+    ],
+    [
+      "Bose--Hubbard chain"
+    ],
+    [
+      "Chiral Lattice Gauge Theories"
+    ],
+    [
+      "Constrained False-Vacuum Dynamics"
+    ],
+    [
+      "Davies-Metropolis bath"
+    ],
+    [
+      "Full-colour parton showers"
+    ],
+    [
+      "Gibbs-preserving Markovian noise"
+    ],
+    [
+      "Growing Tensor Network"
+    ],
+    [
+      "Hamiltonian Formulation"
+    ],
+    [
+      "Hamiltonian importance sampling"
+    ],
+    [
+      "Hamiltonian truncation"
+    ],
+    [
+      "Lindblad equation"
+    ],
+    [
+      "Mermin–Wagner obstruction"
+    ],
+    [
+      "No-Go Theorem"
+    ],
+    [
+      "Open Quantum Systems"
+    ],
+    [
+      "Ordered subwavelength atomic arrays"
+    ],
+    [
+      "Pfaffian formulas"
+    ],
+    [
+      "Prethermal Floquet dynamics"
+    ],
+    [
+      "Programmable Atomic Array"
+    ],
+    [
+      "Provable subsystem thermalization"
+    ],
+    [
+      "Site-resolved Fourier spectra"
+    ],
+    [
+      "Soft Parton Showers"
+    ],
+    [
+      "Standard Model gauge group"
+    ],
+    [
+      "Strong-to-Weak Spontaneous Symmetry Breaking"
+    ],
+    [
+      "Strong-to-weak spontaneous symmetry breaking"
+    ],
+    [
+      "Symmetry Aware Neural Quantum States"
+    ],
+    [
+      "Thermally stable fracton orders"
+    ],
+    [
+      "WKB-inspired envelope"
+    ],
+    [
+      "\\emph{bootstrapped homological product}"
+    ],
+    [
+      "\\emph{quintuple code}"
+    ],
+    [
+      "accumulated projection residual"
+    ],
+    [
+      "atomic phased-array antenna"
+    ],
+    [
+      "belief propagation"
+    ],
+    [
+      "bivariate bicycle codes"
+    ],
+    [
+      "bootstrapped homological product codes"
+    ],
+    [
+      "bright superradiant modes"
+    ],
+    [
+      "charge-conserving Liouvillian dynamics"
+    ],
+    [
+      "charge-fluctuation-suppressed initial states"
+    ],
+    [
+      "circuit-level noise"
+    ],
+    [
+      "commutant algebra"
+    ],
+    [
+      "commuting conserved charges"
+    ],
+    [
+      "computational-basis configuration"
+    ],
+    [
+      "conditional mutual information"
+    ],
+    [
+      "conformal bootstrap"
+    ],
+    [
+      "continuous tensor network states"
+    ],
+    [
+      "dark subradiant modes"
+    ],
+    [
+      "deterministic subradiant optical storage"
+    ],
+    [
+      "domain-wall initial configurations"
+    ],
+    [
+      "dominant saddle point"
+    ],
+    [
+      "drift-corrected tensor networks"
+    ],
+    [
+      "exterior products"
+    ],
+    [
+      "finite size scaling exponent"
+    ],
+    [
+      "free energy estimator"
+    ],
+    [
+      "free-space light cone"
+    ],
+    [
+      "full-colour parton shower simulations"
+    ],
+    [
+      "gauge-link Hamming distances"
+    ],
+    [
+      "graph-based projected entangled-pair states"
+    ],
+    [
+      "ground-state BPS equations"
+    ],
+    [
+      "leading-colour approximation"
+    ],
+    [
+      "local Davies dynamics"
+    ],
+    [
+      "local closed differential forms"
+    ],
+    [
+      "local pair-creation resonance"
+    ],
+    [
+      "local phase tomography"
+    ],
+    [
+      "local stabilizer redundancies"
+    ],
+    [
+      "local ultraviolet regulator"
+    ],
+    [
+      "macroscopically nonuniform initial states"
+    ],
+    [
+      "matrix product state"
+    ],
+    [
+      "maximum-likelihood decoding"
+    ],
+    [
+      "mirror fermions"
+    ],
+    [
+      "nearest-neighbor interaction"
+    ],
+    [
+      "nonlinear off-diagonal long-range order"
+    ],
+    [
+      "operator product coefficients"
+    ],
+    [
+      "ordered-statistics decoding"
+    ],
+    [
+      "pairing field"
+    ],
+    [
+      "perturbed BP-FEED"
+    ],
+    [
+      "prethermal plateau"
+    ],
+    [
+      "qLDPC codes"
+    ],
+    [
+      "quantum link model"
+    ],
+    [
+      "quantum resource-induced deep thermalization transitions"
+    ],
+    [
+      "replica limit"
+    ],
+    [
+      "resource-free unitary subgroup"
+    ],
+    [
+      "single-mode fiber"
+    ],
+    [
+      "spin-$1/2$ XXZ chain"
+    ],
+    [
+      "subextensively growing ground-state degeneracy"
+    ],
+    [
+      "symmetry charge structure factor"
+    ],
+    [
+      "time-dependent variational principle"
+    ],
+    [
+      "uniform single-site dissipation"
+    ],
+    [
+      "unit-weight shower histories"
+    ],
+    [
+      "variational Monte Carlo"
+    ],
+    [
+      "virtual no-emission evolution"
+    ]
+  ]
+}
