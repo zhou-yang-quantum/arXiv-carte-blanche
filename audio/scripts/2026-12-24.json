@@ -1,0 +1,252 @@
+{
+  "version": 7,
+  "date": "2026-12-24",
+  "source_hash": "0c6febd80c707487ae9a1082437a22f660807c6818862bc79ba4b9d5baeaf4fb",
+  "pronunciations": [
+    {
+      "latex": "$(0.518149,1.412625,3.829610,5.289986)$",
+      "spoken": "the tuple zero point five one eight one four nine, one point four one two six two five, three point eight two nine six one zero, five point two eight nine nine eight six"
+    },
+    {
+      "latex": "$(O_j) = X_{j+1}$",
+      "spoken": "of O sub J [p] equals [p] X sub (J plus one)"
+    },
+    {
+      "latex": "$(X_j) = O_j$",
+      "spoken": "of X sub J [p] equals [p] O sub J"
+    },
+    {
+      "latex": "$(\\Delta_\\sigma,\\Delta_\\varepsilon,\\Delta_{\\varepsilon'},\\Delta_{\\sigma'})=(0.518600,1.412647,3.830634,5.291665)$",
+      "spoken": "the tuple Delta sub sigma, Delta sub epsilon, Delta sub epsilon prime, Delta sub sigma prime [p] equals [p] the tuple zero point five one eight six zero zero, one point four one two six four seven, three point eight three zero six three four, five point two nine one six six five"
+    },
+    {
+      "latex": "$0.09\\%$",
+      "spoken": "zero point zero nine percent"
+    },
+    {
+      "latex": "$0.1 < \\lambda < 10$",
+      "spoken": "zero point one [p] is less than lambda [p] which is less than ten"
+    },
+    {
+      "latex": "$1+1$",
+      "spoken": "one plus one"
+    },
+    {
+      "latex": "$1\\%$",
+      "spoken": "one percent"
+    },
+    {
+      "latex": "$20\\times 20$",
+      "spoken": "twenty by twenty"
+    },
+    {
+      "latex": "$2\\%$",
+      "spoken": "two percent"
+    },
+    {
+      "latex": "$2^\\ell$",
+      "spoken": "two to the ell"
+    },
+    {
+      "latex": "$2^n$",
+      "spoken": "two to the n"
+    },
+    {
+      "latex": "$6$",
+      "spoken": "six"
+    },
+    {
+      "latex": "$8$",
+      "spoken": "eight"
+    },
+    {
+      "latex": "$C^*$",
+      "spoken": "C star"
+    },
+    {
+      "latex": "$G$",
+      "spoken": "G"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$O(\\log N)$",
+      "spoken": "big O of log N"
+    },
+    {
+      "latex": "$O(n)$",
+      "spoken": "O of n"
+    },
+    {
+      "latex": "$O_j = Z_jZ_{j+1}$",
+      "spoken": "O sub J [p] equals [p] Z sub J times Z sub (J plus one)"
+    },
+    {
+      "latex": "$O_j$",
+      "spoken": "O sub J"
+    },
+    {
+      "latex": "$R$",
+      "spoken": "R"
+    },
+    {
+      "latex": "$R_\\ell$",
+      "spoken": "R sub ell"
+    },
+    {
+      "latex": "$S^2\\times\\mathbb R$",
+      "spoken": "S two times the real line"
+    },
+    {
+      "latex": "$T\\to T_c$",
+      "spoken": "T [p] approaches [p] T sub c"
+    },
+    {
+      "latex": "$U(1)$",
+      "spoken": "U one"
+    },
+    {
+      "latex": "$Z$",
+      "spoken": "Z"
+    },
+    {
+      "latex": "$Z_{j-1}Z_jZ_{j+1}$",
+      "spoken": "Z sub (J minus one) times Z sub J times Z sub (J plus one)"
+    },
+    {
+      "latex": "$Z_{j-1}Z_{j+1}$",
+      "spoken": "Z sub (J minus one) times Z sub (J plus one)"
+    },
+    {
+      "latex": "$Z_{j-d}Z_{j+d}$",
+      "spoken": "Z sub (J minus d) times Z sub (J plus d)"
+    },
+    {
+      "latex": "$\\CP$",
+      "spoken": "complex projective space"
+    },
+    {
+      "latex": "$\\SL_2$",
+      "spoken": "S L two"
+    },
+    {
+      "latex": "$\\alpha'$",
+      "spoken": "alpha prime"
+    },
+    {
+      "latex": "$\\ell = 2$",
+      "spoken": "ell [p] equals [p] two"
+    },
+    {
+      "latex": "$\\ell = 7$",
+      "spoken": "ell [p] equals [p] seven"
+    },
+    {
+      "latex": "$\\ell = 7, 9, 15, 17, \\dots$",
+      "spoken": "ell [p] equals [p] seven, nine, fifteen, seventeen, and so on"
+    },
+    {
+      "latex": "$\\ell \\ge 2$",
+      "spoken": "ell [p] is greater than or equal to [p] two"
+    },
+    {
+      "latex": "$\\ell$",
+      "spoken": "ell"
+    },
+    {
+      "latex": "$\\eta^*=0.2738(1)$",
+      "spoken": "eta star [p] equals [p] zero point two seven three eight, with uncertainty one in the last digit"
+    },
+    {
+      "latex": "$\\mathbb{Z}_2$",
+      "spoken": "Z two"
+    },
+    {
+      "latex": "$\\mathfrak{sl}_2$",
+      "spoken": "S L two"
+    },
+    {
+      "latex": "$\\mathrm{SU}(2)$",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "$\\phi^4$",
+      "spoken": "phi to the fourth"
+    },
+    {
+      "latex": "$\\widehat{\\mathfrak{u}}(1)_2 \\times \\overline{\\widehat{\\mathfrak{u}}(1)_2}$",
+      "spoken": "affine U one at level two [p] times [p] the antichiral affine U one algebra at level two"
+    },
+    {
+      "latex": "$\\widehat{\\mathfrak{u}}(1)_2$",
+      "spoken": "affine U one at level two"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "d"
+    },
+    {
+      "latex": "$d\\ge2$",
+      "spoken": "d [p] is greater than or equal to [p] two"
+    },
+    {
+      "latex": "$d_c=4$",
+      "spoken": "d sub c [p] equals [p] four"
+    },
+    {
+      "latex": "$e^{\\Theta(\\sqrt N)}$",
+      "spoken": "e to the power theta of the square root of N"
+    },
+    {
+      "latex": "$g>0$",
+      "spoken": "g [p] is greater than [p] zero"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "n"
+    },
+    {
+      "latex": "$n=1$",
+      "spoken": "n [p] equals [p] one"
+    },
+    {
+      "latex": "$n^2$",
+      "spoken": "n squared"
+    },
+    {
+      "latex": "$n^2(\\ln n)^2$",
+      "spoken": "n squared times the square of the natural log of n"
+    },
+    {
+      "latex": "$n^2\\ln n$",
+      "spoken": "n squared times the natural log of n"
+    },
+    {
+      "latex": "$n^4$",
+      "spoken": "n to the fourth"
+    },
+    {
+      "latex": "$n^4(\\ln n)^4$",
+      "spoken": "n to the fourth times the fourth power of the natural log of n"
+    },
+    {
+      "latex": "SU(2)",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "\\(D(\\rho)\\)",
+      "spoken": "D of rho"
+    },
+    {
+      "latex": "\\(\\rho(x,t)\\)",
+      "spoken": "rho of x and t"
+    },
+    {
+      "latex": "\\(\\sigma(\\rho)\\)",
+      "spoken": "sigma of rho"
+    }
+  ],
+  "phrase_groups": []
+}
