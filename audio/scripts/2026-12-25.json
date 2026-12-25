@@ -1,0 +1,483 @@
+{
+  "version": 7,
+  "date": "2026-12-25",
+  "source_hash": "34f28ec2a738739fe1b539c1e680ec798eb7b085f167192baa66c00412c0c849",
+  "pronunciations": [
+    {
+      "latex": "$(ga)^4\\ln(ga)$",
+      "spoken": "the fourth power of the product G A [p] times the natural logarithm of the product G A"
+    },
+    {
+      "latex": "$-L_c$",
+      "spoken": "minus L sub C"
+    },
+    {
+      "latex": "$-L_q$",
+      "spoken": "minus L sub Q"
+    },
+    {
+      "latex": "$1/100$",
+      "spoken": "one hundredth"
+    },
+    {
+      "latex": "$1/N$",
+      "spoken": "one over N"
+    },
+    {
+      "latex": "$2/15$",
+      "spoken": "two fifteenths"
+    },
+    {
+      "latex": "$26-c$",
+      "spoken": "twenty-six minus C"
+    },
+    {
+      "latex": "$4\\times10^{-6}$",
+      "spoken": "four times ten to the minus six"
+    },
+    {
+      "latex": "$5\\times10^{-6}$",
+      "spoken": "five times ten to the minus six"
+    },
+    {
+      "latex": "$CCZ$",
+      "spoken": "controlled controlled Z"
+    },
+    {
+      "latex": "$CP^n=Sym^n(S^2)$",
+      "spoken": "complex projective N space [p] equals [p] the N-th symmetric product of the two-sphere"
+    },
+    {
+      "latex": "$CS$",
+      "spoken": "controlled S"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$L_c$",
+      "spoken": "L sub C"
+    },
+    {
+      "latex": "$L_q$",
+      "spoken": "L sub Q"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N^{1-\\epsilon}$",
+      "spoken": "N to the power (one minus epsilon)"
+    },
+    {
+      "latex": "$N_f$",
+      "spoken": "N sub F"
+    },
+    {
+      "latex": "$P$",
+      "spoken": "P"
+    },
+    {
+      "latex": "$SO(4)$",
+      "spoken": "S O four"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$X$",
+      "spoken": "X"
+    },
+    {
+      "latex": "$Z$",
+      "spoken": "Z"
+    },
+    {
+      "latex": "$\\Theta(N^{1/4})$",
+      "spoken": "theta of N to the one-quarter power"
+    },
+    {
+      "latex": "$\\epsilon>0$",
+      "spoken": "epsilon [p] is greater than [p] zero"
+    },
+    {
+      "latex": "$\\kappa\\in (8/3,8)$",
+      "spoken": "kappa [p] belongs to the open interval from eight thirds to eight"
+    },
+    {
+      "latex": "$\\kappa\\in (\\frac83,4)$",
+      "spoken": "kappa [p] belongs to the open interval from eight thirds to four"
+    },
+    {
+      "latex": "$\\langle JJ\\rangle$",
+      "spoken": "the J J two-point function"
+    },
+    {
+      "latex": "$\\langle TJJ\\rangle$",
+      "spoken": "the T J J three-point function"
+    },
+    {
+      "latex": "$\\langle TTT\\rangle$",
+      "spoken": "the T T T three-point function"
+    },
+    {
+      "latex": "$\\langle TT\\rangle$",
+      "spoken": "the T T two-point function"
+    },
+    {
+      "latex": "$\\log{P}\\sim -L^{1/2}$",
+      "spoken": "log P [p] scales as [p] minus the square root of L"
+    },
+    {
+      "latex": "$\\nu=1$",
+      "spoken": "nu [p] equals [p] one"
+    },
+    {
+      "latex": "$\\nu=1/2$",
+      "spoken": "nu [p] equals [p] one half"
+    },
+    {
+      "latex": "$\\sim L^2$",
+      "spoken": "scaling as L squared"
+    },
+    {
+      "latex": "$\\sim L^{3/2}$",
+      "spoken": "scaling as L to the three-halves power"
+    },
+    {
+      "latex": "$\\sqrt{2}-1$",
+      "spoken": "the square root of two [p] minus [p] one"
+    },
+    {
+      "latex": "$\\theta=\\pi$",
+      "spoken": "theta [p] equals [p] pi"
+    },
+    {
+      "latex": "$a$",
+      "spoken": "A"
+    },
+    {
+      "latex": "$c$",
+      "spoken": "C"
+    },
+    {
+      "latex": "$c=8/7$",
+      "spoken": "C [p] equals [p] eight sevenths"
+    },
+    {
+      "latex": "$c>1$",
+      "spoken": "C [p] is greater than [p] one"
+    },
+    {
+      "latex": "$c\\approx 1.1175253$",
+      "spoken": "C [p] is approximately [p] one point one one seven five two five three"
+    },
+    {
+      "latex": "$c\\leq 1$",
+      "spoken": "C [p] is less than or equal to [p] one"
+    },
+    {
+      "latex": "$c_\\beta>0$",
+      "spoken": "C sub beta [p] is greater than [p] zero"
+    },
+    {
+      "latex": "$d=\\Omega(N/\\log^3N)$",
+      "spoken": "D [p] equals [p] omega of N divided by the cube of log N"
+    },
+    {
+      "latex": "$d_X=\\Theta(N^{3/4})$",
+      "spoken": "D sub X [p] equals [p] theta of N to the three-quarters power"
+    },
+    {
+      "latex": "$d_Z=\\Theta(N^{1/4})$",
+      "spoken": "D sub Z [p] equals [p] theta of N to the one-quarter power"
+    },
+    {
+      "latex": "$g$",
+      "spoken": "G"
+    },
+    {
+      "latex": "$ga$",
+      "spoken": "G times A"
+    },
+    {
+      "latex": "$k+1$",
+      "spoken": "K plus one"
+    },
+    {
+      "latex": "$k=2$",
+      "spoken": "K [p] equals [p] two"
+    },
+    {
+      "latex": "$m_{\\rm c}/g=0.333\\,557\\,413\\,12(16)$",
+      "spoken": "M sub C divided by G [p] equals [p] zero point three three three five five seven four one three one two [p] with uncertainty one six in the last two digits"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "N"
+    },
+    {
+      "latex": "U(1)",
+      "spoken": "U one"
+    },
+    {
+      "latex": "\\(A,B,C\\)",
+      "spoken": "A [p] B [p] C"
+    },
+    {
+      "latex": "\\(\\Psi\\)",
+      "spoken": "psi"
+    },
+    {
+      "latex": "\\(\\alpha\\)",
+      "spoken": "alpha"
+    },
+    {
+      "latex": "\\(\\omega\\)",
+      "spoken": "omega"
+    },
+    {
+      "latex": "\\(\\pi_a,\\pi_b,\\pi_c\\)",
+      "spoken": "pi sub A [p] pi sub B [p] pi sub C"
+    },
+    {
+      "latex": "\\(c_-\\)",
+      "spoken": "C sub minus"
+    },
+    {
+      "latex": "\\(e^{2i\\alpha c_-}\\)",
+      "spoken": "E to the power (two I alpha C sub minus)"
+    },
+    {
+      "latex": "\\(n\\)",
+      "spoken": "N"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "'t Hooft coupling"
+    ],
+    [
+      "BPZ equations"
+    ],
+    [
+      "Cai--Jin--Sun--Wu"
+    ],
+    [
+      "Chern--Simons"
+    ],
+    [
+      "Chern–Simons"
+    ],
+    [
+      "Conformal Loop Ensembles"
+    ],
+    [
+      "Davies Lindbladians"
+    ],
+    [
+      "Davies generator"
+    ],
+    [
+      "Di\\'osi-Penrose"
+    ],
+    [
+      "Diósi–Penrose"
+    ],
+    [
+      "Glauber dynamics"
+    ],
+    [
+      "Higher Pontryagin powers"
+    ],
+    [
+      "Ising fusion rules"
+    ],
+    [
+      "Jordan blocks"
+    ],
+    [
+      "Kardar-Parisi-Zhang"
+    ],
+    [
+      "Laughlin parent Hamiltonians"
+    ],
+    [
+      "Majorana modes"
+    ],
+    [
+      "Matrix Product Operator Intertwiners"
+    ],
+    [
+      "Moore-Read"
+    ],
+    [
+      "Poisson-like"
+    ],
+    [
+      "Randall–Sundrum brane-world gravity"
+    ],
+    [
+      "Ribault--Santachiara"
+    ],
+    [
+      "Ribault–Santachiara"
+    ],
+    [
+      "Sachdev-Ye-Kitaev"
+    ],
+    [
+      "Schwinger model"
+    ],
+    [
+      "Tensor network renormalization"
+    ],
+    [
+      "Three-Dimensional Bosonization"
+    ],
+    [
+      "Toom's rule"
+    ],
+    [
+      "Virasoro chiral symmetry"
+    ],
+    [
+      "Virasoro conformal blocks"
+    ],
+    [
+      "Virasoro four-point bootstrap"
+    ],
+    [
+      "Wess-Zumino"
+    ],
+    [
+      "Wess–Zumino"
+    ],
+    [
+      "Zeeman-ramp protocol"
+    ],
+    [
+      "balanced symmetric product construction"
+    ],
+    [
+      "baryon-to-flux current map"
+    ],
+    [
+      "charge-conjugation-breaking transition"
+    ],
+    [
+      "chiral Dirac fermion"
+    ],
+    [
+      "chiral central charge"
+    ],
+    [
+      "classical expander codes"
+    ],
+    [
+      "compact unitary two-dimensional conformal field theories"
+    ],
+    [
+      "conformal collider bounds"
+    ],
+    [
+      "conformal loop ensembles"
+    ],
+    [
+      "diagonal Clifford hierarchy"
+    ],
+    [
+      "disk sewing"
+    ],
+    [
+      "double-logarithmic corrections"
+    ],
+    [
+      "emptiness formation probability"
+    ],
+    [
+      "entanglement negativity rate"
+    ],
+    [
+      "five-state parafermion"
+    ],
+    [
+      "fractional quantum Hall parent Hamiltonians"
+    ],
+    [
+      "higher Pontryagin powers"
+    ],
+    [
+      "hypergraph product codes"
+    ],
+    [
+      "imaginary-time hydrodynamic approach"
+    ],
+    [
+      "imaginary-time hydrodynamics"
+    ],
+    [
+      "intersection-preserving map"
+    ],
+    [
+      "matrix product operators (MPOs)"
+    ],
+    [
+      "measurement-and-feedback representation"
+    ],
+    [
+      "non-Abelian braiding statistics"
+    ],
+    [
+      "particle--hole excitations"
+    ],
+    [
+      "pure tripartite Gaussian state"
+    ],
+    [
+      "quantum Ising spin chain"
+    ],
+    [
+      "quantum Monte Carlo"
+    ],
+    [
+      "quantum focusing conjecture"
+    ],
+    [
+      "quantum low-density parity-check (qLDPC) codes"
+    ],
+    [
+      "restricted solid-on-solid"
+    ],
+    [
+      "signed replica permutations"
+    ],
+    [
+      "spectator-oscillator"
+    ],
+    [
+      "staggered and Wilson fermions"
+    ],
+    [
+      "stochastic six-vertex model"
+    ],
+    [
+      "strong subadditivity"
+    ],
+    [
+      "tensor network renormalization"
+    ],
+    [
+      "three-dimensional bosonization"
+    ],
+    [
+      "von Neumann entropy"
+    ],
+    [
+      "’t Hooft coupling"
+    ]
+  ]
+}
