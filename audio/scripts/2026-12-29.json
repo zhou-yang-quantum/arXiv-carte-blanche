@@ -1,0 +1,160 @@
+{
+  "version": 7,
+  "date": "2026-12-29",
+  "source_hash": "bc05c1e2cfe2ebca2dac7128cc6870af7d92718e0f74a7991101fae53eda1233",
+  "pronunciations": [
+    {
+      "latex": "$1/2$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$2\\pi/2^h$",
+      "spoken": "two pi divided by two to the H"
+    },
+    {
+      "latex": "$2^h$",
+      "spoken": "two to the H"
+    },
+    {
+      "latex": "$2h$",
+      "spoken": "two H"
+    },
+    {
+      "latex": "$AdS_3\\times S^3\\times T^4$",
+      "spoken": "anti de Sitter three [p] times [p] S three [p] times [p] T four"
+    },
+    {
+      "latex": "$AdS_5\\times S^5$",
+      "spoken": "anti de Sitter five [p] times [p] S five"
+    },
+    {
+      "latex": "$CCZ$",
+      "spoken": "controlled controlled Z"
+    },
+    {
+      "latex": "$CP^{2^{h-1}}$",
+      "spoken": "complex projective space of dimension two to the (H minus one)"
+    },
+    {
+      "latex": "$CS$",
+      "spoken": "controlled S"
+    },
+    {
+      "latex": "$C^m R_r$",
+      "spoken": "C to the M [p] R sub R"
+    },
+    {
+      "latex": "$D$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$D=7-2\\varepsilon$",
+      "spoken": "D [p] equals [p] seven minus two epsilon"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N=52$",
+      "spoken": "N [p] equals [p] fifty two"
+    },
+    {
+      "latex": "$R_h$",
+      "spoken": "R sub H"
+    },
+    {
+      "latex": "$S^5$",
+      "spoken": "S five"
+    },
+    {
+      "latex": "$T$",
+      "spoken": "T"
+    },
+    {
+      "latex": "$\\Omega(m)$",
+      "spoken": "big Omega of M"
+    },
+    {
+      "latex": "$\\Omega(m^3)$",
+      "spoken": "big Omega of M cubed"
+    },
+    {
+      "latex": "$\\ln t/ \\ln \\ln t$",
+      "spoken": "the natural logarithm of T [p] divided by [p] the natural logarithm of the natural logarithm of T"
+    },
+    {
+      "latex": "$\\mathcal N=4$",
+      "spoken": "N equals four"
+    },
+    {
+      "latex": "$\\mathcal{N}=4$",
+      "spoken": "N equals four"
+    },
+    {
+      "latex": "$\\mathcal{N}=8$",
+      "spoken": "N equals eight"
+    },
+    {
+      "latex": "$\\mathrm{tr}\\,\\phi^2$",
+      "spoken": "the trace of phi squared"
+    },
+    {
+      "latex": "$\\unicode{x2013}$",
+      "spoken": "dash"
+    },
+    {
+      "latex": "$d$",
+      "spoken": "D"
+    },
+    {
+      "latex": "$h \\geq 3$",
+      "spoken": "H [p] is greater than or equal to [p] three"
+    },
+    {
+      "latex": "$h$",
+      "spoken": "H"
+    },
+    {
+      "latex": "$k$",
+      "spoken": "K"
+    },
+    {
+      "latex": "$kd^2\\leq Cn$",
+      "spoken": "K times D squared [p] is less than or equal to [p] C times N"
+    },
+    {
+      "latex": "$m$",
+      "spoken": "M"
+    },
+    {
+      "latex": "$m+r=h$",
+      "spoken": "M plus R [p] equals [p] H"
+    },
+    {
+      "latex": "$m,r \\geq 1$",
+      "spoken": "M and R [p] are greater than or equal to [p] one"
+    },
+    {
+      "latex": "$n$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$p\\geq 4$",
+      "spoken": "P [p] is greater than or equal to [p] four"
+    },
+    {
+      "latex": "$t/\\beta$",
+      "spoken": "T divided by beta"
+    },
+    {
+      "latex": "SU(2)",
+      "spoken": "S U two"
+    },
+    {
+      "latex": "U(1)",
+      "spoken": "U one"
+    }
+  ],
+  "phrase_groups": []
+}
