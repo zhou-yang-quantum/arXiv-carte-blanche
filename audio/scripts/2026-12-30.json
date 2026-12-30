@@ -1,0 +1,464 @@
+{
+  "version": 7,
+  "date": "2026-12-30",
+  "source_hash": "2be7399bc10f075179fba21e800b953cbf7f7d39e518938a951cfd914e0ec794",
+  "pronunciations": [
+    {
+      "latex": "$0 < \\varepsilon < 1$",
+      "spoken": "zero [p] is less than [p] epsilon [p] is less than [p] one"
+    },
+    {
+      "latex": "$0.997$",
+      "spoken": "zero point nine nine seven"
+    },
+    {
+      "latex": "$1-\\varepsilon$",
+      "spoken": "one minus epsilon"
+    },
+    {
+      "latex": "$1/2$",
+      "spoken": "one half"
+    },
+    {
+      "latex": "$10\\%$",
+      "spoken": "ten percent"
+    },
+    {
+      "latex": "$20$",
+      "spoken": "twenty"
+    },
+    {
+      "latex": "$2^L$",
+      "spoken": "two to the L"
+    },
+    {
+      "latex": "$8\\times 8\\times 8$",
+      "spoken": "eight by eight by eight"
+    },
+    {
+      "latex": "$C_q$",
+      "spoken": "C sub Q"
+    },
+    {
+      "latex": "$D < 1/2$",
+      "spoken": "D [p] is less than [p] one half"
+    },
+    {
+      "latex": "$D < 1/s$",
+      "spoken": "D [p] is less than [p] one divided by S"
+    },
+    {
+      "latex": "$D > 1/2$",
+      "spoken": "D [p] is greater than [p] one half"
+    },
+    {
+      "latex": "$D > 1/s$",
+      "spoken": "D [p] is greater than [p] one divided by S"
+    },
+    {
+      "latex": "$D_q = 1/2$",
+      "spoken": "D sub Q [p] equals [p] one half"
+    },
+    {
+      "latex": "$D_q$",
+      "spoken": "D sub Q"
+    },
+    {
+      "latex": "$J\\bar{T}$",
+      "spoken": "J T bar"
+    },
+    {
+      "latex": "$L$",
+      "spoken": "L"
+    },
+    {
+      "latex": "$N$",
+      "spoken": "N"
+    },
+    {
+      "latex": "$N^D$",
+      "spoken": "N to the D"
+    },
+    {
+      "latex": "$N_A = N^{1/s}$",
+      "spoken": "N sub A [p] equals [p] N to the power (one divided by S)"
+    },
+    {
+      "latex": "$S_q \\simeq D \\log N - \\log q!/(q-1)$",
+      "spoken": "S sub Q [p] is approximately equal to [p] D times log of N [p] minus [p] the logarithm of (Q factorial) divided by (Q minus one)"
+    },
+    {
+      "latex": "$S_q \\simeq \\log N_A - \\log C_q/(q-1)$",
+      "spoken": "S sub Q [p] is approximately equal to [p] log of N sub A [p] minus [p] (log of C sub Q) divided by (Q minus one)"
+    },
+    {
+      "latex": "$T_F C_F$",
+      "spoken": "T sub F times C sub F"
+    },
+    {
+      "latex": "$XY$",
+      "spoken": "X Y"
+    },
+    {
+      "latex": "$\\approx 5$",
+      "spoken": "approximately five"
+    },
+    {
+      "latex": "$\\log N_A - 1/2$",
+      "spoken": "log of N sub A [p] minus [p] one half"
+    },
+    {
+      "latex": "$\\mathbb{E}\\, I_q \\simeq C_q N_A^{-(q-1)} + \\mathbb{E}\\, \\mathrm{IPR}_q$",
+      "spoken": "the expectation of I sub Q [p] is approximately equal to [p] C sub Q times N sub A to the power (minus the quantity Q minus one) [p] plus [p] the expectation of I P R sub Q"
+    },
+    {
+      "latex": "$\\sim 10^3-10^4$",
+      "spoken": "approximately (ten cubed) to (ten to the fourth)"
+    },
+    {
+      "latex": "$\\sim10^{10}-10^{12}$",
+      "spoken": "approximately (ten to the tenth) to (ten to the twelfth)"
+    },
+    {
+      "latex": "$\\simeq D \\log N$",
+      "spoken": "approximately equal to [p] D times log of N"
+    },
+    {
+      "latex": "$c_-$",
+      "spoken": "C sub minus"
+    },
+    {
+      "latex": "$c_\\varepsilon>0$",
+      "spoken": "C sub epsilon [p] is greater than [p] zero"
+    },
+    {
+      "latex": "$e^{-\\sqrt{L}}$",
+      "spoken": "e to the power (minus the square root of L)"
+    },
+    {
+      "latex": "$e^{-c_\\varepsilon L}$",
+      "spoken": "e to the power (minus C sub epsilon times L)"
+    },
+    {
+      "latex": "$e^{-h_L}$",
+      "spoken": "e to the power (minus H sub L)"
+    },
+    {
+      "latex": "$h_L \\to \\infty$",
+      "spoken": "H sub L [p] tends to [p] infinity"
+    },
+    {
+      "latex": "$h_L=o(L)$",
+      "spoken": "H sub L [p] equals [p] little O of L"
+    },
+    {
+      "latex": "$o(L)$",
+      "spoken": "little O of L"
+    },
+    {
+      "latex": "$q$",
+      "spoken": "Q"
+    },
+    {
+      "latex": "$s = 2$",
+      "spoken": "S [p] equals [p] two"
+    },
+    {
+      "latex": "U(1)",
+      "spoken": "U one"
+    }
+  ],
+  "phrase_groups": [
+    [
+      "BRST cohomology"
+    ],
+    [
+      "Baxter polynomials"
+    ],
+    [
+      "Bravyi-K\\\"onig theorem"
+    ],
+    [
+      "Calogero-Sutherland model"
+    ],
+    [
+      "Chiral Lieb-Liniger gas"
+    ],
+    [
+      "Chiral central charge"
+    ],
+    [
+      "Current-current deformations"
+    ],
+    [
+      "Dunkl and Cherednik operators"
+    ],
+    [
+      "Froissart bound"
+    ],
+    [
+      "Froissart--Martin bound"
+    ],
+    [
+      "Gibbs weights"
+    ],
+    [
+      "Haag-Ruelle creation operators"
+    ],
+    [
+      "Haag-Ruelle wave-packet preparation"
+    ],
+    [
+      "Haar-random states"
+    ],
+    [
+      "Laughlin states"
+    ],
+    [
+      "Lax-integrable setting"
+    ],
+    [
+      "Marchenko-Pastur law"
+    ],
+    [
+      "Page entanglement"
+    ],
+    [
+      "Poisson model"
+    ],
+    [
+      "R\\'enyi entropies"
+    ],
+    [
+      "Rule 54 quantum cellular automaton"
+    ],
+    [
+      "Rydberg-dressed Bose gases"
+    ],
+    [
+      "S-matrix bootstrap"
+    ],
+    [
+      "Schwinger-Parameter Geometry"
+    ],
+    [
+      "Schwinger-parameter space"
+    ],
+    [
+      "Ward identities"
+    ],
+    [
+      "XXZ chain"
+    ],
+    [
+      "Yang-Yang variational principle"
+    ],
+    [
+      "activation hierarchy"
+    ],
+    [
+      "alternating state-operator compression"
+    ],
+    [
+      "averaged total cross-section"
+    ],
+    [
+      "block encoding"
+    ],
+    [
+      "boson-truncation error bounds"
+    ],
+    [
+      "bosonization/fermionization"
+    ],
+    [
+      "bottom-up thermalization"
+    ],
+    [
+      "chain rules"
+    ],
+    [
+      "chiral central charge"
+    ],
+    [
+      "cleaning lemma"
+    ],
+    [
+      "conditional von Neumann entropy"
+    ],
+    [
+      "diffractive-cone shrinkage"
+    ],
+    [
+      "disturbance-detection task"
+    ],
+    [
+      "dynamical-pion chiral EFT"
+    ],
+    [
+      "eigenstate filtering"
+    ],
+    [
+      "entanglement Hamiltonian"
+    ],
+    [
+      "fully decomposable entanglement witness"
+    ],
+    [
+      "generalized quantum signal processing"
+    ],
+    [
+      "genuine multipartite entanglement"
+    ],
+    [
+      "higher-spin resonances"
+    ],
+    [
+      "holomorphic U(1) current"
+    ],
+    [
+      "holomorphic conformal field theories"
+    ],
+    [
+      "infrared subtraction"
+    ],
+    [
+      "interaction round-a-face circuits"
+    ],
+    [
+      "inverse participation ratio"
+    ],
+    [
+      "iterative state subtraction"
+    ],
+    [
+      "lattice Schwinger model"
+    ],
+    [
+      "linear combination of unitaries"
+    ],
+    [
+      "locality-preserving logical gates"
+    ],
+    [
+      "longitudinal momentum"
+    ],
+    [
+      "magnon relaxation"
+    ],
+    [
+      "master integrals"
+    ],
+    [
+      "modular flow"
+    ],
+    [
+      "momentum-dependent weights"
+    ],
+    [
+      "net soliton current"
+    ],
+    [
+      "non-Abelian topological codes"
+    ],
+    [
+      "nonnegative momentum modes"
+    ],
+    [
+      "nonthermal fixed points"
+    ],
+    [
+      "nuclear lattice effective field theories"
+    ],
+    [
+      "phase estimation"
+    ],
+    [
+      "product-formula methods"
+    ],
+    [
+      "quantum state tomography"
+    ],
+    [
+      "qubitization-based algorithms"
+    ],
+    [
+      "random permutation circuits"
+    ],
+    [
+      "relational dressings"
+    ],
+    [
+      "relative Clifford hierarchy"
+    ],
+    [
+      "right-moving diffeomorphisms"
+    ],
+    [
+      "roots of unity"
+    ],
+    [
+      "six-vertex brickwork circuit"
+    ],
+    [
+      "six-vertex reflection matrix"
+    ],
+    [
+      "small-angle kinetic theory"
+    ],
+    [
+      "smooth min- or max-entropy"
+    ],
+    [
+      "sparse and multifractal random states"
+    ],
+    [
+      "spectral filter"
+    ],
+    [
+      "squared magnetization"
+    ],
+    [
+      "stable invertible quasi-local algebras"
+    ],
+    [
+      "star-triangle relation"
+    ],
+    [
+      "static-pion chiral EFT"
+    ],
+    [
+      "string hypothesis"
+    ],
+    [
+      "strong subadditivity"
+    ],
+    [
+      "tensor networks"
+    ],
+    [
+      "thermodynamic Bethe ansatz"
+    ],
+    [
+      "three-copy GME"
+    ],
+    [
+      "transfer matrices"
+    ],
+    [
+      "transversal gates"
+    ],
+    [
+      "triple-Higgs production"
+    ],
+    [
+      "two-copy biseparable state"
+    ],
+    [
+      "ultraviolet renormalization"
+    ],
+    [
+      "unitary gauge"
+    ]
+  ]
+}
